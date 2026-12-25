@@ -897,6 +897,185 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
   const AUDIO_MAP_KEY = "lucas_bricks_audio_map_v1";
   let activeAudioSlot = null; // null | "words" | "story"
 
+
+  const DEFAULT_AUDIO_MAP = {
+  "br100nf-l2::u01": {
+    "words": "14ejgyMZ4LjoBW8laRJArFE7DCtdzpLVP",
+    "story": "1a5FSRbx4OcG7xHlZMmWC7Q_vLlGVx9XW"
+  },
+  "br100nf-l2::u02": {
+    "words": "1QyWs-3_fnZS2c_MrtxHug7J6PRjuHbbQ",
+    "story": "1bDfgn4BbwCHvqmF5U-jh9np4OUPkDuYa"
+  },
+  "br100nf-l2::u03": {
+    "words": "1FcH-ggzjEDzxf-5uiSyGnUPhCCrhi8Uf",
+    "story": "1PkYjSuFeD4gTou3hi2VWVT6lGueGK8rx"
+  },
+  "br100nf-l2::u04": {
+    "words": "161DAf8SYNVA1LzNVCO6-JbwxxE9SWAuc",
+    "story": "1Qe5QQk5-8Su7t5g0HgPi160CYOi1W0Uv"
+  },
+  "br100nf-l2::u05": {
+    "words": "157vOAlj_n5LBTDZVHyYK22WEZt_ebXbB",
+    "story": "1S0FMgcyDf7r9eCbt-FlvHLxZZRExL8H-"
+  },
+  "br100nf-l2::u06": {
+    "words": "1PxrZM8mD_I87HVJnpxfnuMAqFCd1R0us",
+    "story": "1JpbmCPKp0bfTkpWmKTRecK8NuEBFQ2BD"
+  },
+  "br100nf-l2::u07": {
+    "words": "113BQKVGobNsSb0GSsb31Fvl5jOUaUjLb",
+    "story": "1sj02M0c1SzhPxh4wEwQbc6UibUjXOCrh"
+  },
+  "br100nf-l2::u08": {
+    "words": "1hE7cNqPYpSwQWqF9R4I-f-ES1vBnPw_K",
+    "story": "1GZ5zK1o63URyyZZJKO_GaftA5s2fO9Gs"
+  },
+  "br100nf-l2::u09": {
+    "words": "1hgdfnuT2fKYfd5g0eoJ1AvWRHP1zWg_h",
+    "story": "1_H55S7M74hLAr0hxkchqm25_ry2-PIYs"
+  },
+  "br100nf-l2::u10": {
+    "words": "1xOKyU2HkQowsceVswrluYSuKvnny1rcT",
+    "story": "1LbnrnwJZt8L8Yzgxd-PFWs866s3y5vYk"
+  },
+  "br100nf-l2::u11": {
+    "words": "1r9hezocxjmrZItw6J6LyWC--iOjSYsUt",
+    "story": "1Gsc8hGtZzwrI6tZTpS-5cN55E1ZTDfoQ"
+  },
+  "br100nf-l2::u12": {
+    "words": "1of3tMemHUs3-Un3LxhoHzUZS_50vWmnZ",
+    "story": "1Ke5UVGGQMzBulUmv0az78rN_u7Ib9ujy"
+  },
+  "br100nf-l2::u13": {
+    "words": "1eTwKpEQweiiG1vCFXiEsTYDFkYZjjyEj",
+    "story": "1uKUzPzhJoiNL3fyi6fr7byr1AyfUX0Uc"
+  },
+  "br100nf-l2::u14": {
+    "words": "1n0IkjNaOJmOujJyuh9ZYQT7PS5M9ZFr4",
+    "story": "1kwLBQ0UQ7Gxn9Jg_LI6NRh8LUXWYEgVd"
+  },
+  "br100nf-l2::u15": {
+    "words": "11YbbPCBvZ2aeRQbQJol72pCcUI4OSKWi",
+    "story": "1AfI6Hq5tCW8xjJmzJUOPCN0dPPg4ltn9"
+  },
+  "br100nf-l2::u16": {
+    "words": "1B7KP_vpNDZGUx5nJkOWtfw8ITp_dpUAH",
+    "story": "1SLnKw_IiuU_R9uLMuYBXRlkOKKQdY50X"
+  },
+  "br100-l2::u01": {
+    "words": "16GWpRRu-OKjPNNmTaBcxOskL7Ju_QyHZ",
+    "story": "1Ooh8v5EWRBAm8hloa-SRMP60Clqbw-Kk"
+  },
+  "br100-l2::u02": {
+    "words": "16wkiOSvY_jqu1BKxKVVWwP3Pt-mM7FG0",
+    "story": "1qZO3RVROTIqbF54n2kYB24mAkGCgZAZl"
+  },
+  "br100-l2::u03": {
+    "words": "1HQMCyCrVCkwM4ka0GDRkdJ7TSe3N2DGr",
+    "story": "1aTPjyjdybstDKBs7TUpV-0F9xDWAj8jT"
+  },
+  "br100-l2::u04": {
+    "words": "1fGLgak8RnDPtf-Hjrs7G6hGDHCsFshj5",
+    "story": "1kh98V-UCjV2K0kMpWochtm4seuTATnZ6"
+  },
+  "br100-l2::u05": {
+    "words": "1DbZAjHN1wEG5jm5h19goZp6_Euv89NOL",
+    "story": "1WPp2AajlIVo9ge3IPDZNkOgmUDYp6nmD"
+  },
+  "br100-l2::u06": {
+    "words": "16Ub1YiDqtM5E4SU60cewXFgZBlcEXqP5",
+    "story": "1uw4rF5-563hxlVl-YeUc7QSoQrTMVr3n"
+  },
+  "br100-l2::u07": {
+    "words": "1-eVjhvG4fIcXTIIHqjvm2A_akxZNVEoG",
+    "story": "1y6TDBlZ-g4wJuOCebN4Gb_U24rIX5Ez_"
+  },
+  "br100-l2::u08": {
+    "words": "13O0gHeGM1WNErW3KI2NGli3IsnnifpdO",
+    "story": "1PFbCykDBZX7__t_Bz-OQkiMOBuvMOjzp"
+  },
+  "br100-l2::u09": {
+    "words": "1iO3VWR80LGRw8ITh-1ZE40E-coOCOJT4",
+    "story": "1tWQXWgSIm4f0opNKd5xCPQmOwdJTO--5"
+  },
+  "br100-l2::u10": {
+    "words": "1xai34isWRSyMRvi-_NvqMNnysUAOTp-T",
+    "story": "1LC9Y9na4G5sZaDlvENijG32FW8S6iRrT"
+  },
+  "br100-l2::u11": {
+    "words": "1Ztkq9Px-BhWsaN46XR5P_qMPDrJ6vpW-",
+    "story": "1mTnt_NBWPKOMqZPMUzhlTDwxtqaovONO"
+  },
+  "br100-l2::u12": {
+    "words": "1Y4rQFrtWkEeRUxtE5Ja1BOW7QAGnLUCR",
+    "story": "1TNXyXsJhGCb111l_uPFXTnfjpuYqOQ0d"
+  },
+  "br100-l2::u13": {
+    "words": "1Ve-ZS2lBl4twaAdaZnDvFXdQYXtKpORg",
+    "story": "1Ur9gjOtz--bPzE1MLNHoKrw6qYGdwfuQ"
+  },
+  "br100-l2::u14": {
+    "words": "1Ew5hHKFdkZTmqkBqwoCHUIDMwr-I8roW",
+    "story": "1FTYPcQx4qnpvZjwnsuLBqM1-9l2ZpxGE"
+  },
+  "br100-l2::u15": {
+    "words": "1GC3f_rs5gjkJDEQt71dN7kn6yGowqJLb",
+    "story": "1dgqsh6BODc7jYssMwkma0MIrSTWeyYBj"
+  },
+  "br100-l2::u16": {
+    "words": "1K2zmPxNjQr47x0BnIuXuVpd1tjm_FXMe",
+    "story": "1bXboo1Dr8oDEp_UuXBRJmEJCjJjmt7kp"
+  }
+};
+
+  function normalizeAudioKey(rawKey) {
+    const s = String(rawKey || "").trim().toLowerCase().replace(/\s+/g, "");
+    const m = s.match(/^(br100nf-l[23]|br100-l[23])(?:::|:|_|-)?u?0?(\d{1,2})$/);
+    if (m) {
+      return m[1] + "::u" + String(Number(m[2])).padStart(2, "0");
+    }
+    return String(rawKey || "").trim();
+  }
+
+  function parseLooseAudioMap(rawText) {
+    let s = String(rawText || "").trim();
+    if (!s) return null;
+    s = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "");
+    s = s.replace(/[\u201C\u201D]/g, '"').replace(/[\u2018\u2019]/g, "'");
+    let parsed = safeParse(s, null);
+    if (!parsed) {
+      const cleaned = s.replace(/,\s*([\}\]])/g, "$1");
+      parsed = safeParse(cleaned, null);
+    }
+    if (!parsed) return null;
+    if (parsed.audio && typeof parsed.audio === "object") parsed = parsed.audio;
+    if (Array.isArray(parsed)) {
+      const obj = {};
+      parsed.forEach((item) => {
+        if (item && item.key) obj[item.key] = { words: item.words || "", story: item.story || "" };
+      });
+      return obj;
+    }
+    return typeof parsed === "object" ? parsed : null;
+  }
+
+  function applyAudioMapEntries(parsedObj) {
+    const map = Object.assign({}, DEFAULT_AUDIO_MAP, loadAudioMap());
+    let applied = 0;
+    Object.keys(parsedObj).forEach((rawKey) => {
+      const val = parsedObj[rawKey];
+      if (!val || typeof val !== "object") return;
+      const normKey = normalizeAudioKey(rawKey);
+      const words = extractDriveFileId(val.words) || String(val.words || "").trim();
+      const story = extractDriveFileId(val.story) || String(val.story || "").trim();
+      map[normKey] = Object.assign({}, map[normKey] || {}, { words: words, story: story });
+      applied += 1;
+    });
+    saveAudioMap(map);
+    return applied;
+  }
+
   function loadAudioMap() {
     const m = safeParse(localStorage.getItem(AUDIO_MAP_KEY) || "{}", {});
     return m && typeof m === "object" ? m : {};
@@ -918,10 +1097,11 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
     const map = loadAudioMap();
     const key = getUnitKey(book.id, unit.id);
     const localCfg = map[key] || {};
+    const defaultCfg = DEFAULT_AUDIO_MAP[key] || {};
     const unitCfg = unit.audio || {};
     return {
-      words: localCfg.words || unitCfg.words || "",
-      story: localCfg.story || unitCfg.story || ""
+      words: localCfg.words || unitCfg.words || defaultCfg.words || "",
+      story: localCfg.story || unitCfg.story || defaultCfg.story || ""
     };
   }
 
@@ -1766,7 +1946,7 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       const map = loadAudioMap();
       const rows = (book && book.units ? book.units : []).map((u) => {
         const key = getUnitKey(book.id, u.id);
-        const cur = map[key] || (u.audio || {});
+        const cur = Object.assign({}, DEFAULT_AUDIO_MAP[key] || {}, u.audio || {}, map[key] || {});
         return `
           <tr>
             <td><strong>U${String(u.num).padStart(2,"0")}</strong> ${escHtml(u.title)}</td>
@@ -1784,6 +1964,7 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
                 📂 오디오 매핑 JSON 일괄 불러오기
                 <input type="file" id="audio-json-file-input" accept=".json,application/json" style="display:none;" />
               </label>
+              <button type="button" class="btn-light touch-btn" id="restore-default-audio-btn">기본 L2 매핑 복원</button>
               <button type="button" class="btn-green touch-btn" id="save-audio-map-btn">저장하기</button>
             </div>
           </div>
@@ -1801,27 +1982,26 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       `;
     } else if (btn.id === "apply-audio-bulk-btn") {
       const txt = (document.getElementById("audio-bulk-paste").value || "").trim();
-      if (!txt) { showToast("붙여넣을 JSON 또는 목록이 없습니다."); return; }
-      const parsed = safeParse(txt, null);
-      const map = loadAudioMap();
-      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
-        Object.keys(parsed).forEach((k) => {
-          const val = parsed[k];
-          if (val && typeof val === "object") {
-            map[k] = Object.assign({}, map[k] || {}, {
-              words: (val.words || "").trim(),
-              story: (val.story || "").trim()
-            });
-          }
-        });
-        saveAudioMap(map);
-        showToast("JSON 오디오 매핑을 일괄 적용했습니다!");
-        render();
-        btn.click ? null : null;
-        document.getElementById("open-audio-mapper-btn").click();
-      } else {
-        showToast("유효한 JSON 객체 형식으로 붙여넣어 주세요.");
+      const parsed = parseLooseAudioMap(txt);
+      if (!parsed) {
+        showToast("JSON 형식을 읽을 수 없습니다. 중괄호 { }와 따옴표를 확인해 주세요.");
+        return;
       }
+      const applied = applyAudioMapEntries(parsed);
+      if (!applied) {
+        showToast("적용할 유닛 항목이 없습니다.");
+        return;
+      }
+      showToast(applied + "개 유닛 오디오를 일괄 적용했습니다!");
+      render();
+      const mbtn = document.getElementById("open-audio-mapper-btn");
+      if (mbtn) mbtn.click();
+    } else if (btn.id === "restore-default-audio-btn") {
+      saveAudioMap(Object.assign({}, DEFAULT_AUDIO_MAP));
+      showToast("L2 32개 유닛 기본 MP3 매핑을 복원했습니다!");
+      render();
+      const mbtn = document.getElementById("open-audio-mapper-btn");
+      if (mbtn) mbtn.click();
     } else if (btn.id === "save-audio-map-btn") {
       const map = loadAudioMap();
       document.querySelectorAll("[data-aud-key]").forEach((inp) => {
@@ -1854,19 +2034,10 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       if (!file) return;
       const reader = new FileReader();
       reader.onload = () => {
-        const parsed = safeParse(String(reader.result || ""), null);
-        if (!parsed || typeof parsed !== "object") { showToast("오디오 JSON 형식이 올바르지 않습니다."); return; }
-        const map = loadAudioMap();
-        Object.keys(parsed).forEach((k) => {
-          const val = parsed[k];
-          if (val && typeof val === "object") {
-            map[k] = Object.assign({}, map[k] || {}, {
-              words: (val.words || "").trim(),
-              story: (val.story || "").trim()
-            });
-          }
-        });
-        saveAudioMap(map);
+        const parsed = parseLooseAudioMap(String(reader.result || ""));
+        if (!parsed) { showToast("오디오 JSON 형식이 올바르지 않습니다."); return; }
+        const applied = applyAudioMapEntries(parsed);
+        if (!applied) { showToast("적용할 유닛 항목이 없습니다."); return; }
         showToast("오디오 JSON 파일을 일괄 적용했습니다!");
         render();
         const mbtn = document.getElementById("open-audio-mapper-btn");
