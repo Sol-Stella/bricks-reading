@@ -5,6 +5,6 @@
 // ('BR100NF-L2 U01' / 'BR100-L2 U01' 형식으로 기록되어 기존 시트와 공유해도 자동 구분됩니다!)
 
 window.APP_CONFIG = {
-  webhookUrl: "hhttps://script.google.com/macros/s/AKfycby_i4tLvtrAu9pAIyasJ5YQ-bArQK1ndNys67K_17GCgt8qJ21icruA_5l0MakElJMU/exec",
+  webhookUrl: "https://script.google.com/macros/s/AKfycby_i4tLvtrAu9pAIyasJ5YQ-bArQK1ndNys67K_17GCgt8qJ21icruA_5l0MakElJMU/exec",
   parentPin: "7777"
 };
