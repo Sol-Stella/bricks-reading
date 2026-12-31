@@ -399,6 +399,24 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
 }
 .choice-btn.is-saved-wrong .choice-letter { background: #F59E0B; color: #FFFFFF; }
 .choice-btn.is-dimmed { opacity: 0.52; }
+.choice-btn.is-prev-wrong {
+  opacity: 0.45;
+  background: #F1F5F9;
+  border-style: dashed;
+  border-color: #CBD5E1;
+  color: #64748B;
+}
+.choice-btn.is-prev-wrong .choice-letter {
+  background: #E2E8F0;
+  color: #64748B;
+}
+.quick-tap-alert {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px; margin-bottom: 12px;
+  background: #FEF3C7; border: 1.5px solid #F59E0B; color: #92400E;
+  font-size: 13px; font-weight: 800;
+}
+
 
 .feedback-bar {
   margin-top: 18px; border-radius: 16px; padding: 14px 16px;
@@ -1235,7 +1253,9 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       clueShown: false,
       roundDone: false,
       qStartTime: Date.now(),
-      roundOutcomes: {}
+      roundOutcomes: {},
+      wrongHistory: {},
+      tooFastWarned: false
     };
   }
 
@@ -1251,6 +1271,7 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
     ui.quiz.roundDone = false;
     ui.quiz.qStartTime = Date.now();
     ui.quiz.roundOutcomes = {};
+    ui.quiz.tooFastWarned = false;
     render();
   }
 
@@ -1264,8 +1285,17 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
     const qObj = unit.questions.find((x) => x.q === qNum);
     if (!qObj) return;
 
+    const elapsedMs = Date.now() - qz.qStartTime;
+    // Prevent hasty clicking (< 1.5s) once per question
+    if (elapsedMs < 1500 && !qz.tooFastWarned) {
+      qz.tooFastWarned = true;
+      showToast("Read the sentence once more! (천천히 다시 읽어 보세요)");
+      render();
+      return;
+    }
+
     const isRight = letter === qObj.ans;
-    const elapsedSec = Math.max(1, Math.round((Date.now() - qz.qStartTime) / 1000));
+    const elapsedSec = Math.max(1, Math.round(elapsedMs / 1000));
     const isFirstRound = qz.round === 1;
 
     qz.answeredChoice = letter;
@@ -1279,6 +1309,9 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
     } else {
       qz.missedThisRound.push(qNum);
       qz.roundOutcomes[qNum] = "saved";
+      if (!qz.wrongHistory) qz.wrongHistory = {};
+      if (!Array.isArray(qz.wrongHistory[qNum])) qz.wrongHistory[qNum] = [];
+      if (!qz.wrongHistory[qNum].includes(letter)) qz.wrongHistory[qNum].push(letter);
     }
 
     recordLogRow({
@@ -1315,6 +1348,7 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       qz.answeredRight = null;
       qz.clueShown = qz.round >= 3;
       qz.qStartTime = Date.now();
+      qz.tooFastWarned = false;
     } else {
       qz.roundDone = true;
     }
@@ -1641,17 +1675,21 @@ button { cursor: pointer; border: none; background: none; touch-action: manipula
       else if (!isAnswered) clueHtml = '<button type="button" class="clue-toggle-btn touch-btn" data-action="show-clue">💡 Need a Clue?</button>';
     }
 
+    const prevWrongList = (qz.wrongHistory && qz.wrongHistory[qNum]) || [];
     const choicesHtml = qObj.choices.map((ch, idx) => {
       const L = letters[idx];
+      const wasWrongBefore = qz.round >= 2 && prevWrongList.includes(L);
       let cls = "choice-btn touch-btn";
       if (isAnswered) {
         if (L === qz.answeredChoice) cls += qz.answeredRight ? " is-correct" : " is-saved-wrong";
         else cls += " is-dimmed";
+      } else if (wasWrongBefore) {
+        cls += " is-prev-wrong";
       }
       return `
         <button type="button" class="${cls}" data-pick-choice="${L}" ${isAnswered ? "disabled" : ""}>
           <span class="choice-letter">${L}</span>
-          <span>${escHtml(ch)}</span>
+          <span>${escHtml(ch)}${(!isAnswered && wasWrongBefore) ? ' <span style="font-size:12px; font-weight:800; color:#94A3B8;">(tried before)</span>' : ""}</span>
         </button>
       `;
     }).join("");
