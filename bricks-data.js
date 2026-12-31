@@ -3,6 +3,8 @@
 // index.html을 수정하지 않고 아래 window.BRICKS_BOOKS 배열 끝에 책 객체를 추가하거나,
 // 앱 우측 상단 [어머님용 기록장(⚙️) → ➕ 책 · 유닛 추가]에서 JSON을 불러온 뒤
 // 'bricks-data.js 내보내기'로 파일을 내려받아 GitHub 저장소에 덮어쓰시면 됩니다.
+// Lucas's Bricks Reading Vocab — Modular Books Data Catalog (GitHub Pages)
+// Exported from Parent Log (2026-12-31T10:46:52.826Z)
 
 window.BRICKS_BOOKS = [
   {
@@ -9622,6 +9624,9626 @@ window.BRICKS_BOOKS = [
           }
         ],
         "logVol": "BR100-L2 U16"
+      }
+    ]
+  },
+  {
+    "id": "br100nf-l3",
+    "logPrefix": "BR100NF-L3",
+    "title": "Bricks Reading 100 Nonfiction · Level 3",
+    "shortTitle": "100 Nonfiction L3",
+    "level": "Level 3",
+    "badgeColor": "mint",
+    "units": [
+      {
+        "num": 1,
+        "id": "u01",
+        "logVol": "BR100NF-L3 U01",
+        "title": "A Ladybug's Life",
+        "theme": "mint",
+        "intro": "Explore A Ladybug's Life in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "jelly bean",
+            "pos": "n.",
+            "meaning": "a small, colorful candy shaped like a bean",
+            "example": "Ladybug eggs look like tiny jelly beans on a leaf.",
+            "hint": "Also: candy shape"
+          },
+          {
+            "num": 2,
+            "word": "break open",
+            "pos": "phr.",
+            "meaning": "to crack and open from the inside",
+            "example": "The eggs break open after a few warm days.",
+            "hint": "Also: hatch"
+          },
+          {
+            "num": 3,
+            "word": "larva",
+            "pos": "n.",
+            "meaning": "a young insect stage that hatches from an egg",
+            "example": "A hungry larva crawls out to eat garden pests.",
+            "hint": "Also: baby bug"
+          },
+          {
+            "num": 4,
+            "word": "tiny",
+            "pos": "adj.",
+            "meaning": "very small in size",
+            "example": "A tiny bug can hide under one green leaf.",
+            "hint": "Opp: huge"
+          },
+          {
+            "num": 5,
+            "word": "stick",
+            "pos": "v.",
+            "meaning": "to hold fast to a surface",
+            "example": "Eggs stick to the underside of a leaf.",
+            "hint": "Also: stay attached"
+          },
+          {
+            "num": 6,
+            "word": "pupa",
+            "pos": "n.",
+            "meaning": "the resting stage before an insect becomes an adult",
+            "example": "Inside the pupa, the larva changes into a beetle.",
+            "hint": "Also: resting stage"
+          },
+          {
+            "num": 7,
+            "word": "spot",
+            "pos": "n.",
+            "meaning": "a small round mark or dot",
+            "example": "Most ladybugs have black spots on their shells.",
+            "hint": "Also: dot"
+          },
+          {
+            "num": 8,
+            "word": "lay",
+            "pos": "v.",
+            "meaning": "to produce and leave eggs",
+            "example": "Mother ladybugs lay eggs near aphids.",
+            "hint": "Also: deposit eggs"
+          },
+          {
+            "num": 9,
+            "word": "ladybug",
+            "pos": "n.",
+            "meaning": "a small round beetle that helps gardens",
+            "example": "The ladybug eats insects that harm plants.",
+            "hint": "Group: beetle"
+          },
+          {
+            "num": 10,
+            "word": "life",
+            "pos": "n.",
+            "meaning": "the time from birth to growing up and living",
+            "example": "A ladybug's life has four main stages.",
+            "hint": "Also: living cycle"
+          },
+          {
+            "num": 11,
+            "word": "leaf",
+            "pos": "n.",
+            "meaning": "a flat green part that grows on a plant",
+            "example": "A single leaf can hold a whole egg cluster.",
+            "hint": "Also: plant part"
+          },
+          {
+            "num": 12,
+            "word": "spring",
+            "pos": "n.",
+            "meaning": "the warm season after winter when plants grow",
+            "example": "Ladybugs wake up in spring to find food.",
+            "hint": "Also: season"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "jelly bean",
+            "type": "Paraphrase",
+            "context": "In A Ladybug's Life, <u>jelly bean</u> helps us understand the main idea.",
+            "prompt": "What does <u>jelly bean</u> mean?",
+            "choices": [
+              "a small, colorful candy shaped like a bean",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: candy shape"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "break open",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of A Ladybug's Life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "stick",
+              "break open",
+              "lay",
+              "leaf"
+            ],
+            "ans": "B",
+            "clue": "Also: hatch"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "larva",
+            "type": "Synonym",
+            "context": "Scientists use <u>larva</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>larva</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a young insect stage that hatches from an egg",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: baby bug"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "tiny",
+            "type": "Inference",
+            "context": "Notice how <u>tiny</u> matters in A Ladybug's Life.",
+            "prompt": "Why is <u>tiny</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "very small in size"
+            ],
+            "ans": "D",
+            "clue": "Opp: huge"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "stick",
+            "type": "Opposite",
+            "context": "Compare <u>stick</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>stick</u>?",
+            "choices": [
+              "to hold fast to a surface",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: stay attached"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "pupa",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "jelly bean",
+              "ladybug",
+              "spring",
+              "pupa"
+            ],
+            "ans": "D",
+            "clue": "Also: resting stage"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "spot",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>spot</u> right away.",
+            "prompt": "What is <u>spot</u>?",
+            "choices": [
+              "a small round mark or dot",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: dot"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "lay",
+            "type": "Inference",
+            "context": "Think about what happens when <u>lay</u> takes place.",
+            "prompt": "What does <u>lay</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to produce and leave eggs",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: deposit eggs"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "ladybug",
+            "type": "Direct",
+            "context": "In A Ladybug's Life, <u>ladybug</u> is a key topic.",
+            "prompt": "What is <u>ladybug</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a small round beetle that helps gardens"
+            ],
+            "ans": "D",
+            "clue": "Group: beetle"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "life",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading A Ladybug's Life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "life",
+              "break open",
+              "tiny",
+              "spot"
+            ],
+            "ans": "A",
+            "clue": "Also: living cycle"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "leaf",
+            "type": "Synonym",
+            "context": "Authors connect <u>leaf</u> to the unit's facts.",
+            "prompt": "Another way to say <u>leaf</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a flat green part that grows on a plant",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: plant part"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "spring",
+            "type": "Inference",
+            "context": "At the end of A Ladybug's Life, <u>spring</u> makes sense.",
+            "prompt": "How does <u>spring</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "the warm season after winter when plants grow",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: season"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "id": "u02",
+        "logVol": "BR100NF-L3 U02",
+        "title": "Small but Smart Insects",
+        "theme": "sky",
+        "intro": "Explore Small but Smart Insects in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "spray",
+            "pos": "v.",
+            "meaning": "to shoot out liquid in tiny drops",
+            "example": "Some beetles spray a bad smell to stay safe.",
+            "hint": "Also: squirt"
+          },
+          {
+            "num": 2,
+            "word": "awful",
+            "pos": "adj.",
+            "meaning": "very bad, unpleasant, or shocking",
+            "example": "The awful smell keeps hungry birds away.",
+            "hint": "Syn: terrible"
+          },
+          {
+            "num": 3,
+            "word": "pretend",
+            "pos": "v.",
+            "meaning": "to act like something that is not true",
+            "example": "Insects can pretend to be twigs or leaves.",
+            "hint": "Also: fake"
+          },
+          {
+            "num": 4,
+            "word": "twig",
+            "pos": "n.",
+            "meaning": "a thin, small branch on a tree",
+            "example": "A stick insect looks just like a twig.",
+            "hint": "Also: small branch"
+          },
+          {
+            "num": 5,
+            "word": "sting",
+            "pos": "v.",
+            "meaning": "to poke with a sharp stinger for defense",
+            "example": "Bees sting only when their nest is in danger.",
+            "hint": "Also: sharp poke"
+          },
+          {
+            "num": 6,
+            "word": "venom",
+            "pos": "n.",
+            "meaning": "liquid poison made by some animals",
+            "example": "Venom helps protect a bug from attackers.",
+            "hint": "Also: poison"
+          },
+          {
+            "num": 7,
+            "word": "chemical",
+            "pos": "n.",
+            "meaning": "a substance made by nature or labs",
+            "example": "One beetle mixes chemicals to stay safe.",
+            "hint": "Also: substance"
+          },
+          {
+            "num": 8,
+            "word": "blind",
+            "pos": "adj.",
+            "meaning": "unable to see",
+            "example": "Some cave bugs live in the dark without sight.",
+            "hint": "Opp: seeing"
+          },
+          {
+            "num": 9,
+            "word": "smart",
+            "pos": "adj.",
+            "meaning": "quick to solve problems or stay safe",
+            "example": "Smart tricks help small bugs survive.",
+            "hint": "Syn: clever"
+          },
+          {
+            "num": 10,
+            "word": "strong",
+            "pos": "adj.",
+            "meaning": "having great power or force",
+            "example": "Ants are strong enough to lift heavy crumbs.",
+            "hint": "Opp: weak"
+          },
+          {
+            "num": 11,
+            "word": "stay away",
+            "pos": "phr.",
+            "meaning": "to keep a safe distance from something",
+            "example": "Predators stay away from bright warning colors.",
+            "hint": "Also: keep clear"
+          },
+          {
+            "num": 12,
+            "word": "acid",
+            "pos": "n.",
+            "meaning": "a sharp liquid that can burn or sour",
+            "example": "Some insects shoot acid to scare foes.",
+            "hint": "Also: sour liquid"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "spray",
+            "type": "Paraphrase",
+            "context": "In Small but Smart Insects, <u>spray</u> helps us understand the main idea.",
+            "prompt": "What does <u>spray</u> mean?",
+            "choices": [
+              "to shoot out liquid in tiny drops",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: squirt"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "awful",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Small but Smart Insects.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "sting",
+              "awful",
+              "blind",
+              "stay away"
+            ],
+            "ans": "B",
+            "clue": "Syn: terrible"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "pretend",
+            "type": "Synonym",
+            "context": "Scientists use <u>pretend</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>pretend</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "to act like something that is not true",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: fake"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "twig",
+            "type": "Inference",
+            "context": "Notice how <u>twig</u> matters in Small but Smart Insects.",
+            "prompt": "Why is <u>twig</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a thin, small branch on a tree"
+            ],
+            "ans": "D",
+            "clue": "Also: small branch"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "sting",
+            "type": "Opposite",
+            "context": "Compare <u>sting</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>sting</u>?",
+            "choices": [
+              "to poke with a sharp stinger for defense",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: sharp poke"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "venom",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "spray",
+              "smart",
+              "acid",
+              "venom"
+            ],
+            "ans": "D",
+            "clue": "Also: poison"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "chemical",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>chemical</u> right away.",
+            "prompt": "What is <u>chemical</u>?",
+            "choices": [
+              "a substance made by nature or labs",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: substance"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "blind",
+            "type": "Inference",
+            "context": "Think about what happens when <u>blind</u> takes place.",
+            "prompt": "What does <u>blind</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "unable to see",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: seeing"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "smart",
+            "type": "Direct",
+            "context": "In Small but Smart Insects, <u>smart</u> is a key topic.",
+            "prompt": "What is <u>smart</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "quick to solve problems or stay safe"
+            ],
+            "ans": "D",
+            "clue": "Syn: clever"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "strong",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Small but Smart Insects.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "strong",
+              "awful",
+              "twig",
+              "chemical"
+            ],
+            "ans": "A",
+            "clue": "Opp: weak"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "stay away",
+            "type": "Synonym",
+            "context": "Authors connect <u>stay away</u> to the unit's facts.",
+            "prompt": "Another way to say <u>stay away</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to keep a safe distance from something",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: keep clear"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "acid",
+            "type": "Inference",
+            "context": "At the end of Small but Smart Insects, <u>acid</u> makes sense.",
+            "prompt": "How does <u>acid</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a sharp liquid that can burn or sour",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: sour liquid"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "id": "u03",
+        "logVol": "BR100NF-L3 U03",
+        "title": "What to Wear to Work",
+        "theme": "peach",
+        "intro": "Explore What to Wear to Work in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "fabric",
+            "pos": "n.",
+            "meaning": "cloth woven for making clothes",
+            "example": "Work uniforms use tough fabric that resists tears.",
+            "hint": "Also: cloth"
+          },
+          {
+            "num": 2,
+            "word": "apron",
+            "pos": "n.",
+            "meaning": "a cover worn in front to keep clothes clean",
+            "example": "A baker ties an apron before touching flour.",
+            "hint": "Also: kitchen cover"
+          },
+          {
+            "num": 3,
+            "word": "diver",
+            "pos": "n.",
+            "meaning": "a person who swims deep underwater",
+            "example": "A diver checks gear before going under the sea.",
+            "hint": "Also: ocean worker"
+          },
+          {
+            "num": 4,
+            "word": "wetsuit",
+            "pos": "n.",
+            "meaning": "a snug suit that keeps divers warm in water",
+            "example": "A wetsuit traps a thin layer of warm water.",
+            "hint": "Also: diving suit"
+          },
+          {
+            "num": 5,
+            "word": "layer",
+            "pos": "n.",
+            "meaning": "one thickness on top of another",
+            "example": "Cold-weather workers wear more than one layer.",
+            "hint": "Also: thickness"
+          },
+          {
+            "num": 6,
+            "word": "goggles",
+            "pos": "n.",
+            "meaning": "tight glasses that protect eyes from water or dust",
+            "example": "Swimmers and builders wear goggles over their eyes.",
+            "hint": "Also: eye shields"
+          },
+          {
+            "num": 7,
+            "word": "construction",
+            "pos": "n.",
+            "meaning": "the work of building houses, roads, or bridges",
+            "example": "Construction crews need hard hats every day.",
+            "hint": "Also: building work"
+          },
+          {
+            "num": 8,
+            "word": "vest",
+            "pos": "n.",
+            "meaning": "a sleeveless coat worn over a shirt",
+            "example": "A bright vest makes workers easy to spot.",
+            "hint": "Also: safety jacket"
+          },
+          {
+            "num": 9,
+            "word": "firefighter",
+            "pos": "n.",
+            "meaning": "a worker who puts out fires and rescues people",
+            "example": "A firefighter wears thick gear near hot flames.",
+            "hint": "Also: fire rescuer"
+          },
+          {
+            "num": 10,
+            "word": "fireproof",
+            "pos": "adj.",
+            "meaning": "able to resist burning or high heat",
+            "example": "Fireproof suits block heat from reaching skin.",
+            "hint": "Also: heat-safe"
+          },
+          {
+            "num": 11,
+            "word": "clothes",
+            "pos": "n.",
+            "meaning": "items people wear on their bodies",
+            "example": "Jobs often need special clothes for safety.",
+            "hint": "Also: outfits"
+          },
+          {
+            "num": 12,
+            "word": "chef",
+            "pos": "n.",
+            "meaning": "a trained cook who prepares meals",
+            "example": "A chef wears a clean jacket in the kitchen.",
+            "hint": "Also: cook"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "fabric",
+            "type": "Paraphrase",
+            "context": "In What to Wear to Work, <u>fabric</u> helps us understand the main idea.",
+            "prompt": "What does <u>fabric</u> mean?",
+            "choices": [
+              "cloth woven for making clothes",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: cloth"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "apron",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of What to Wear to Work.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "layer",
+              "apron",
+              "vest",
+              "clothes"
+            ],
+            "ans": "B",
+            "clue": "Also: kitchen cover"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "diver",
+            "type": "Synonym",
+            "context": "Scientists use <u>diver</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>diver</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a person who swims deep underwater",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: ocean worker"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "wetsuit",
+            "type": "Inference",
+            "context": "Notice how <u>wetsuit</u> matters in What to Wear to Work.",
+            "prompt": "Why is <u>wetsuit</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a snug suit that keeps divers warm in water"
+            ],
+            "ans": "D",
+            "clue": "Also: diving suit"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "layer",
+            "type": "Opposite",
+            "context": "Compare <u>layer</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>layer</u>?",
+            "choices": [
+              "one thickness on top of another",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: thickness"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "goggles",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "fabric",
+              "firefighter",
+              "chef",
+              "goggles"
+            ],
+            "ans": "D",
+            "clue": "Also: eye shields"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "construction",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>construction</u> right away.",
+            "prompt": "What is <u>construction</u>?",
+            "choices": [
+              "the work of building houses, roads, or bridges",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: building work"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "vest",
+            "type": "Inference",
+            "context": "Think about what happens when <u>vest</u> takes place.",
+            "prompt": "What does <u>vest</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a sleeveless coat worn over a shirt",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: safety jacket"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "firefighter",
+            "type": "Direct",
+            "context": "In What to Wear to Work, <u>firefighter</u> is a key topic.",
+            "prompt": "What is <u>firefighter</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a worker who puts out fires and rescues people"
+            ],
+            "ans": "D",
+            "clue": "Also: fire rescuer"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "fireproof",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading What to Wear to Work.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "fireproof",
+              "apron",
+              "wetsuit",
+              "construction"
+            ],
+            "ans": "A",
+            "clue": "Also: heat-safe"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "clothes",
+            "type": "Synonym",
+            "context": "Authors connect <u>clothes</u> to the unit's facts.",
+            "prompt": "Another way to say <u>clothes</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "items people wear on their bodies",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: outfits"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "chef",
+            "type": "Inference",
+            "context": "At the end of What to Wear to Work, <u>chef</u> makes sense.",
+            "prompt": "How does <u>chef</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a trained cook who prepares meals",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: cook"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "id": "u04",
+        "logVol": "BR100NF-L3 U04",
+        "title": "Shoes around the World",
+        "theme": "lavender",
+        "intro": "Explore Shoes around the World in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "Japan",
+            "pos": "n.",
+            "meaning": "a country in East Asia",
+            "example": "Traditional shoes in Japan are easy to slip off.",
+            "hint": "Also: country"
+          },
+          {
+            "num": 2,
+            "word": "sole",
+            "pos": "n.",
+            "meaning": "the bottom part of a shoe that touches the ground",
+            "example": "A thick sole protects feet from sharp rocks.",
+            "hint": "Also: shoe bottom"
+          },
+          {
+            "num": 3,
+            "word": "dust",
+            "pos": "n.",
+            "meaning": "tiny dry bits of dirt in the air or on floors",
+            "example": "Covered shoes block dust on dry paths.",
+            "hint": "Also: fine dirt"
+          },
+          {
+            "num": 4,
+            "word": "Spain",
+            "pos": "n.",
+            "meaning": "a country in southwestern Europe",
+            "example": "Walkers in Spain wear sturdy shoes on stone streets.",
+            "hint": "Also: country"
+          },
+          {
+            "num": 5,
+            "word": "comfortable",
+            "pos": "adj.",
+            "meaning": "feeling cozy, relaxed, and easy to wear",
+            "example": "Good walking shoes stay comfortable all day.",
+            "hint": "Opp: uncomfortable"
+          },
+          {
+            "num": 6,
+            "word": "northern",
+            "pos": "adj.",
+            "meaning": "located toward the north",
+            "example": "Northern towns need warm boots in winter.",
+            "hint": "Opp: southern"
+          },
+          {
+            "num": 7,
+            "word": "reindeer",
+            "pos": "n.",
+            "meaning": "a deer that lives in cold northern lands",
+            "example": "Reindeer hooves grip snow and icy ground.",
+            "hint": "Also: Arctic deer"
+          },
+          {
+            "num": 8,
+            "word": "ankle",
+            "pos": "n.",
+            "meaning": "the joint connecting your foot to your leg",
+            "example": "Tall boots support the ankle on rocky trails.",
+            "hint": "Also: leg joint"
+          },
+          {
+            "num": 9,
+            "word": "world",
+            "pos": "n.",
+            "meaning": "the Earth and all places where people live",
+            "example": "People around the world wear shoes for their weather.",
+            "hint": "Also: globe"
+          },
+          {
+            "num": 10,
+            "word": "wear",
+            "pos": "v.",
+            "meaning": "to put shoes or clothes on your body",
+            "example": "We wear sandals in hot summer weather.",
+            "hint": "Also: have on"
+          },
+          {
+            "num": 11,
+            "word": "grass",
+            "pos": "n.",
+            "meaning": "green blades covering lawns and fields",
+            "example": "Soft grass feels cool under bare feet.",
+            "hint": "Also: lawn blades"
+          },
+          {
+            "num": 12,
+            "word": "light",
+            "pos": "adj.",
+            "meaning": "not heavy and easy to carry",
+            "example": "Light shoes help runners move fast.",
+            "hint": "Opp: heavy"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "Japan",
+            "type": "Paraphrase",
+            "context": "In Shoes around the World, <u>Japan</u> helps us understand the main idea.",
+            "prompt": "What does <u>Japan</u> mean?",
+            "choices": [
+              "a country in East Asia",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: country"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "sole",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Shoes around the World.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "comfortable",
+              "sole",
+              "ankle",
+              "grass"
+            ],
+            "ans": "B",
+            "clue": "Also: shoe bottom"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "dust",
+            "type": "Synonym",
+            "context": "Scientists use <u>dust</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>dust</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "tiny dry bits of dirt in the air or on floors",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: fine dirt"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "Spain",
+            "type": "Inference",
+            "context": "Notice how <u>Spain</u> matters in Shoes around the World.",
+            "prompt": "Why is <u>Spain</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a country in southwestern Europe"
+            ],
+            "ans": "D",
+            "clue": "Also: country"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "comfortable",
+            "type": "Opposite",
+            "context": "Compare <u>comfortable</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>comfortable</u>?",
+            "choices": [
+              "feeling cozy, relaxed, and easy to wear",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Opp: uncomfortable"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "northern",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "Japan",
+              "world",
+              "light",
+              "northern"
+            ],
+            "ans": "D",
+            "clue": "Opp: southern"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "reindeer",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>reindeer</u> right away.",
+            "prompt": "What is <u>reindeer</u>?",
+            "choices": [
+              "a deer that lives in cold northern lands",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: Arctic deer"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "ankle",
+            "type": "Inference",
+            "context": "Think about what happens when <u>ankle</u> takes place.",
+            "prompt": "What does <u>ankle</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "the joint connecting your foot to your leg",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: leg joint"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "world",
+            "type": "Direct",
+            "context": "In Shoes around the World, <u>world</u> is a key topic.",
+            "prompt": "What is <u>world</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "the Earth and all places where people live"
+            ],
+            "ans": "D",
+            "clue": "Also: globe"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "wear",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Shoes around the World.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "wear",
+              "sole",
+              "Spain",
+              "reindeer"
+            ],
+            "ans": "A",
+            "clue": "Also: have on"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "grass",
+            "type": "Synonym",
+            "context": "Authors connect <u>grass</u> to the unit's facts.",
+            "prompt": "Another way to say <u>grass</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "green blades covering lawns and fields",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: lawn blades"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "light",
+            "type": "Inference",
+            "context": "At the end of Shoes around the World, <u>light</u> makes sense.",
+            "prompt": "How does <u>light</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "not heavy and easy to carry",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: heavy"
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "id": "u05",
+        "logVol": "BR100NF-L3 U05",
+        "title": "Bones and Muscles",
+        "theme": "mint",
+        "intro": "Explore Bones and Muscles in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "muscle",
+            "pos": "n.",
+            "meaning": "body tissue that pulls bones to make you move",
+            "example": "Each muscle stretches and tightens when you jump.",
+            "hint": "Also: mover tissue"
+          },
+          {
+            "num": 2,
+            "word": "stand up",
+            "pos": "phr.",
+            "meaning": "to rise onto your feet",
+            "example": "Leg muscles help you stand up from a chair.",
+            "hint": "Opp: sit down"
+          },
+          {
+            "num": 3,
+            "word": "rib",
+            "pos": "n.",
+            "meaning": "a curved bone around the chest",
+            "example": "Ribs form a cage around your heart and lungs.",
+            "hint": "Also: chest bone"
+          },
+          {
+            "num": 4,
+            "word": "heart",
+            "pos": "n.",
+            "meaning": "the organ that pumps blood through your body",
+            "example": "Your heart beats faster when you run.",
+            "hint": "Also: blood pump"
+          },
+          {
+            "num": 5,
+            "word": "brain",
+            "pos": "n.",
+            "meaning": "the control center inside your head",
+            "example": "The brain sends messages to your muscles.",
+            "hint": "Also: thinking organ"
+          },
+          {
+            "num": 6,
+            "word": "pull",
+            "pos": "v.",
+            "meaning": "to draw something closer toward you",
+            "example": "Muscles pull on bones to bend your arm.",
+            "hint": "Opp: push"
+          },
+          {
+            "num": 7,
+            "word": "lift",
+            "pos": "v.",
+            "meaning": "to raise something up off the ground",
+            "example": "Arms lift a backpack onto your shoulders.",
+            "hint": "Opp: lower"
+          },
+          {
+            "num": 8,
+            "word": "frown",
+            "pos": "v.",
+            "meaning": "to pull your brows together when worried or mad",
+            "example": "Face muscles move when you frown.",
+            "hint": "Opp: smile"
+          },
+          {
+            "num": 9,
+            "word": "bone",
+            "pos": "n.",
+            "meaning": "hard body part that forms a skeleton",
+            "example": "Bones give your body a firm shape.",
+            "hint": "Also: skeleton part"
+          },
+          {
+            "num": 10,
+            "word": "important",
+            "pos": "adj.",
+            "meaning": "having great value or meaning",
+            "example": "Bones are important for protecting organs.",
+            "hint": "Syn: vital"
+          },
+          {
+            "num": 11,
+            "word": "skull",
+            "pos": "n.",
+            "meaning": "the bone case that protects the brain",
+            "example": "A hard skull guards the brain from bumps.",
+            "hint": "Also: head bone"
+          },
+          {
+            "num": 12,
+            "word": "smile",
+            "pos": "v.",
+            "meaning": "to curve your mouth up to show happiness",
+            "example": "Smiling uses muscles around your mouth.",
+            "hint": "Opp: frown"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "muscle",
+            "type": "Paraphrase",
+            "context": "In Bones and Muscles, <u>muscle</u> helps us understand the main idea.",
+            "prompt": "What does <u>muscle</u> mean?",
+            "choices": [
+              "body tissue that pulls bones to make you move",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: mover tissue"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "stand up",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Bones and Muscles.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "brain",
+              "stand up",
+              "frown",
+              "skull"
+            ],
+            "ans": "B",
+            "clue": "Opp: sit down"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "rib",
+            "type": "Synonym",
+            "context": "Scientists use <u>rib</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>rib</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a curved bone around the chest",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: chest bone"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "heart",
+            "type": "Inference",
+            "context": "Notice how <u>heart</u> matters in Bones and Muscles.",
+            "prompt": "Why is <u>heart</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "the organ that pumps blood through your body"
+            ],
+            "ans": "D",
+            "clue": "Also: blood pump"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "brain",
+            "type": "Opposite",
+            "context": "Compare <u>brain</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>brain</u>?",
+            "choices": [
+              "the control center inside your head",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: thinking organ"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "pull",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "muscle",
+              "bone",
+              "smile",
+              "pull"
+            ],
+            "ans": "D",
+            "clue": "Opp: push"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "lift",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>lift</u> right away.",
+            "prompt": "What is <u>lift</u>?",
+            "choices": [
+              "to raise something up off the ground",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: lower"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "frown",
+            "type": "Inference",
+            "context": "Think about what happens when <u>frown</u> takes place.",
+            "prompt": "What does <u>frown</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to pull your brows together when worried or mad",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: smile"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "bone",
+            "type": "Direct",
+            "context": "In Bones and Muscles, <u>bone</u> is a key topic.",
+            "prompt": "What is <u>bone</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "hard body part that forms a skeleton"
+            ],
+            "ans": "D",
+            "clue": "Also: skeleton part"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "important",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Bones and Muscles.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "important",
+              "stand up",
+              "heart",
+              "lift"
+            ],
+            "ans": "A",
+            "clue": "Syn: vital"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "skull",
+            "type": "Synonym",
+            "context": "Authors connect <u>skull</u> to the unit's facts.",
+            "prompt": "Another way to say <u>skull</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "the bone case that protects the brain",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: head bone"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "smile",
+            "type": "Inference",
+            "context": "At the end of Bones and Muscles, <u>smile</u> makes sense.",
+            "prompt": "How does <u>smile</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to curve your mouth up to show happiness",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: frown"
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "id": "u06",
+        "logVol": "BR100NF-L3 U06",
+        "title": "Breathe In and Out",
+        "theme": "sky",
+        "intro": "Explore Breathe In and Out in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "breathe",
+            "pos": "v.",
+            "meaning": "to take air in and push air out",
+            "example": "We breathe slowly when we rest.",
+            "hint": "Also: inhale/exhale"
+          },
+          {
+            "num": 2,
+            "word": "second",
+            "pos": "n.",
+            "meaning": "a very short unit of time",
+            "example": "A quick breath takes only a few seconds.",
+            "hint": "Also: time unit"
+          },
+          {
+            "num": 3,
+            "word": "oxygen",
+            "pos": "n.",
+            "meaning": "a gas in air that bodies need to live",
+            "example": "Your blood carries oxygen from your lungs.",
+            "hint": "Also: life gas"
+          },
+          {
+            "num": 4,
+            "word": "mouth",
+            "pos": "n.",
+            "meaning": "the opening in your face for eating and speaking",
+            "example": "Air can enter through your nose or mouth.",
+            "hint": "Also: face opening"
+          },
+          {
+            "num": 5,
+            "word": "chest",
+            "pos": "n.",
+            "meaning": "the front part of your body below the neck",
+            "example": "Your chest rises as lungs fill with air.",
+            "hint": "Also: upper front"
+          },
+          {
+            "num": 6,
+            "word": "lung",
+            "pos": "n.",
+            "meaning": "one of two organs that take in air",
+            "example": "Each lung expands when you breathe in.",
+            "hint": "Also: air organ"
+          },
+          {
+            "num": 7,
+            "word": "blood",
+            "pos": "n.",
+            "meaning": "the red liquid that travels inside your body",
+            "example": "Blood picks up oxygen inside the lungs.",
+            "hint": "Also: body liquid"
+          },
+          {
+            "num": 8,
+            "word": "normal",
+            "pos": "adj.",
+            "meaning": "usual, regular, and expected",
+            "example": "A normal breath is steady and calm.",
+            "hint": "Syn: usual"
+          },
+          {
+            "num": 9,
+            "word": "almost",
+            "pos": "adv.",
+            "meaning": "very close to a number or finish",
+            "example": "The tank is almost full of fresh air.",
+            "hint": "Also: nearly"
+          },
+          {
+            "num": 10,
+            "word": "happen",
+            "pos": "v.",
+            "meaning": "to take place or occur",
+            "example": "Breathing happens all day without trying.",
+            "hint": "Also: occur"
+          },
+          {
+            "num": 11,
+            "word": "take",
+            "pos": "v.",
+            "meaning": "to bring something in or carry it",
+            "example": "Lungs take fresh air into the body.",
+            "hint": "Also: receive"
+          },
+          {
+            "num": 12,
+            "word": "size",
+            "pos": "n.",
+            "meaning": "how big or small something is",
+            "example": "Lungs change size as you breathe.",
+            "hint": "Also: measurement"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "breathe",
+            "type": "Paraphrase",
+            "context": "In Breathe In and Out, <u>breathe</u> helps us understand the main idea.",
+            "prompt": "What does <u>breathe</u> mean?",
+            "choices": [
+              "to take air in and push air out",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: inhale/exhale"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "second",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Breathe In and Out.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "chest",
+              "second",
+              "normal",
+              "take"
+            ],
+            "ans": "B",
+            "clue": "Also: time unit"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "oxygen",
+            "type": "Synonym",
+            "context": "Scientists use <u>oxygen</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>oxygen</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a gas in air that bodies need to live",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: life gas"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "mouth",
+            "type": "Inference",
+            "context": "Notice how <u>mouth</u> matters in Breathe In and Out.",
+            "prompt": "Why is <u>mouth</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "the opening in your face for eating and speaking"
+            ],
+            "ans": "D",
+            "clue": "Also: face opening"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "chest",
+            "type": "Opposite",
+            "context": "Compare <u>chest</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>chest</u>?",
+            "choices": [
+              "the front part of your body below the neck",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: upper front"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "lung",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "breathe",
+              "almost",
+              "size",
+              "lung"
+            ],
+            "ans": "D",
+            "clue": "Also: air organ"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "blood",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>blood</u> right away.",
+            "prompt": "What is <u>blood</u>?",
+            "choices": [
+              "the red liquid that travels inside your body",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: body liquid"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "normal",
+            "type": "Inference",
+            "context": "Think about what happens when <u>normal</u> takes place.",
+            "prompt": "What does <u>normal</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "usual, regular, and expected",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Syn: usual"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "almost",
+            "type": "Direct",
+            "context": "In Breathe In and Out, <u>almost</u> is a key topic.",
+            "prompt": "What is <u>almost</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "very close to a number or finish"
+            ],
+            "ans": "D",
+            "clue": "Also: nearly"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "happen",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Breathe In and Out.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "happen",
+              "second",
+              "mouth",
+              "blood"
+            ],
+            "ans": "A",
+            "clue": "Also: occur"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "take",
+            "type": "Synonym",
+            "context": "Authors connect <u>take</u> to the unit's facts.",
+            "prompt": "Another way to say <u>take</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to bring something in or carry it",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: receive"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "size",
+            "type": "Inference",
+            "context": "At the end of Breathe In and Out, <u>size</u> makes sense.",
+            "prompt": "How does <u>size</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "how big or small something is",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: measurement"
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "id": "u07",
+        "logVol": "BR100NF-L3 U07",
+        "title": "African Musical Instruments",
+        "theme": "peach",
+        "intro": "Explore African Musical Instruments in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "instrument",
+            "pos": "n.",
+            "meaning": "a tool made to play music",
+            "example": "A drum is a rhythm instrument.",
+            "hint": "Also: music tool"
+          },
+          {
+            "num": 2,
+            "word": "string",
+            "pos": "n.",
+            "meaning": "a thin cord pulled tight to make notes",
+            "example": "Plucking a string makes a clear sound.",
+            "hint": "Also: instrument cord"
+          },
+          {
+            "num": 3,
+            "word": "gourd",
+            "pos": "n.",
+            "meaning": "a hard-shelled fruit dried for crafts or music",
+            "example": "Makers turn a dried gourd into a rattle.",
+            "hint": "Also: dried shell"
+          },
+          {
+            "num": 4,
+            "word": "musician",
+            "pos": "n.",
+            "meaning": "a person who plays music",
+            "example": "The musician taps a steady beat.",
+            "hint": "Also: player"
+          },
+          {
+            "num": 5,
+            "word": "percussion",
+            "pos": "n.",
+            "meaning": "instruments played by hitting or shaking",
+            "example": "Drums and shakers are percussion tools.",
+            "hint": "Also: beat makers"
+          },
+          {
+            "num": 6,
+            "word": "hollow",
+            "pos": "adj.",
+            "meaning": "having an empty space inside",
+            "example": "A hollow log echoes when you tap it.",
+            "hint": "Opp: solid"
+          },
+          {
+            "num": 7,
+            "word": "blow",
+            "pos": "v.",
+            "meaning": "to push air out through lips or a tube",
+            "example": "Players blow into flutes to make notes.",
+            "hint": "Also: push air"
+          },
+          {
+            "num": 8,
+            "word": "reed",
+            "pos": "n.",
+            "meaning": "a thin strip that vibrates when blown",
+            "example": "Air over a reed creates a buzzing tone.",
+            "hint": "Also: wind strip"
+          },
+          {
+            "num": 9,
+            "word": "musical",
+            "pos": "adj.",
+            "meaning": "related to songs, rhythm, or sound",
+            "example": "Clapping in time feels musical.",
+            "hint": "Also: melodic"
+          },
+          {
+            "num": 10,
+            "word": "half",
+            "pos": "n.",
+            "meaning": "one of two equal parts",
+            "example": "Cut a gourd in half to shape a bowl.",
+            "hint": "Also: 1/2"
+          },
+          {
+            "num": 11,
+            "word": "finger",
+            "pos": "n.",
+            "meaning": "one of the parts on your hand",
+            "example": "Finger tips cover holes to change pitch.",
+            "hint": "Also: hand digit"
+          },
+          {
+            "num": 12,
+            "word": "sound",
+            "pos": "v.",
+            "meaning": "to seem a certain way when heard",
+            "example": "Wooden drums sound warm and deep.",
+            "hint": "Also: hear like"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "instrument",
+            "type": "Paraphrase",
+            "context": "In African Musical Instruments, <u>instrument</u> helps us understand the main idea.",
+            "prompt": "What does <u>instrument</u> mean?",
+            "choices": [
+              "a tool made to play music",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: music tool"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "string",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of African Musical Instruments.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "percussion",
+              "string",
+              "reed",
+              "finger"
+            ],
+            "ans": "B",
+            "clue": "Also: instrument cord"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "gourd",
+            "type": "Synonym",
+            "context": "Scientists use <u>gourd</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>gourd</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a hard-shelled fruit dried for crafts or music",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: dried shell"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "musician",
+            "type": "Inference",
+            "context": "Notice how <u>musician</u> matters in African Musical Instruments.",
+            "prompt": "Why is <u>musician</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a person who plays music"
+            ],
+            "ans": "D",
+            "clue": "Also: player"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "percussion",
+            "type": "Opposite",
+            "context": "Compare <u>percussion</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>percussion</u>?",
+            "choices": [
+              "instruments played by hitting or shaking",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: beat makers"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "hollow",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "instrument",
+              "musical",
+              "sound",
+              "hollow"
+            ],
+            "ans": "D",
+            "clue": "Opp: solid"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "blow",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>blow</u> right away.",
+            "prompt": "What is <u>blow</u>?",
+            "choices": [
+              "to push air out through lips or a tube",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: push air"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "reed",
+            "type": "Inference",
+            "context": "Think about what happens when <u>reed</u> takes place.",
+            "prompt": "What does <u>reed</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a thin strip that vibrates when blown",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: wind strip"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "musical",
+            "type": "Direct",
+            "context": "In African Musical Instruments, <u>musical</u> is a key topic.",
+            "prompt": "What is <u>musical</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "related to songs, rhythm, or sound"
+            ],
+            "ans": "D",
+            "clue": "Also: melodic"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "half",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading African Musical Instruments.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "half",
+              "string",
+              "musician",
+              "blow"
+            ],
+            "ans": "A",
+            "clue": "Also: 1/2"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "finger",
+            "type": "Synonym",
+            "context": "Authors connect <u>finger</u> to the unit's facts.",
+            "prompt": "Another way to say <u>finger</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "one of the parts on your hand",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: hand digit"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "sound",
+            "type": "Inference",
+            "context": "At the end of African Musical Instruments, <u>sound</u> makes sense.",
+            "prompt": "How does <u>sound</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to seem a certain way when heard",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: hear like"
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "id": "u08",
+        "logVol": "BR100NF-L3 U08",
+        "title": "Who Leads an Orchestra?",
+        "theme": "lavender",
+        "intro": "Explore Who Leads an Orchestra? in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "orchestra",
+            "pos": "n.",
+            "meaning": "a large group of musicians playing together",
+            "example": "An orchestra blends strings, winds, and drums.",
+            "hint": "Also: music group"
+          },
+          {
+            "num": 2,
+            "word": "lead",
+            "pos": "v.",
+            "meaning": "to guide a group so everyone stays together",
+            "example": "One leader helps the band start on time.",
+            "hint": "Also: guide"
+          },
+          {
+            "num": 3,
+            "word": "conductor",
+            "pos": "n.",
+            "meaning": "the person who directs an orchestra",
+            "example": "The conductor sets the speed of the song.",
+            "hint": "Also: director"
+          },
+          {
+            "num": 4,
+            "word": "sheet music",
+            "pos": "n.",
+            "meaning": "printed pages with musical notes",
+            "example": "Players read sheet music on stands.",
+            "hint": "Also: note pages"
+          },
+          {
+            "num": 5,
+            "word": "loud",
+            "pos": "adj.",
+            "meaning": "making a strong, big sound",
+            "example": "Brass horns can sound very loud.",
+            "hint": "Opp: quiet"
+          },
+          {
+            "num": 6,
+            "word": "baton",
+            "pos": "n.",
+            "meaning": "a thin stick used by a conductor",
+            "example": "A light baton makes hand moves easy to see.",
+            "hint": "Also: leader stick"
+          },
+          {
+            "num": 7,
+            "word": "right",
+            "pos": "adj.",
+            "meaning": "on the side opposite to left",
+            "example": "The conductor lifts the right hand to cue.",
+            "hint": "Opp: left"
+          },
+          {
+            "num": 8,
+            "word": "raise",
+            "pos": "v.",
+            "meaning": "to lift something higher",
+            "example": "Raise your bow before the first note.",
+            "hint": "Opp: lower"
+          },
+          {
+            "num": 9,
+            "word": "someone",
+            "pos": "pro.",
+            "meaning": "an unknown or unnamed person",
+            "example": "Someone must keep the whole group in sync.",
+            "hint": "Also: a person"
+          },
+          {
+            "num": 10,
+            "word": "guess",
+            "pos": "v.",
+            "meaning": "to form an answer without being sure",
+            "example": "Can you guess which section plays next?",
+            "hint": "Also: estimate"
+          },
+          {
+            "num": 11,
+            "word": "learn",
+            "pos": "v.",
+            "meaning": "to gain a new skill or fact",
+            "example": "Kids learn to listen to every section.",
+            "hint": "Also: study"
+          },
+          {
+            "num": 12,
+            "word": "ready",
+            "pos": "adj.",
+            "meaning": "prepared to start right now",
+            "example": "Everyone sits ready when the baton rises.",
+            "hint": "Opp: unready"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "orchestra",
+            "type": "Paraphrase",
+            "context": "In Who Leads an Orchestra?, <u>orchestra</u> helps us understand the main idea.",
+            "prompt": "What does <u>orchestra</u> mean?",
+            "choices": [
+              "a large group of musicians playing together",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: music group"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "lead",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Who Leads an Orchestra?.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "loud",
+              "lead",
+              "raise",
+              "learn"
+            ],
+            "ans": "B",
+            "clue": "Also: guide"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "conductor",
+            "type": "Synonym",
+            "context": "Scientists use <u>conductor</u> to describe this stage.",
+            "prompt": "Which choice is closest to <u>conductor</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "the person who directs an orchestra",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: director"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "sheet music",
+            "type": "Inference",
+            "context": "Notice how <u>sheet music</u> matters in Who Leads an Orchestra?.",
+            "prompt": "Why is <u>sheet music</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "printed pages with musical notes"
+            ],
+            "ans": "D",
+            "clue": "Also: note pages"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "loud",
+            "type": "Opposite",
+            "context": "Compare <u>loud</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>loud</u>?",
+            "choices": [
+              "making a strong, big sound",
+              "coming apart or falling loose",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Opp: quiet"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "baton",
+            "type": "Blank",
+            "context": "The text explains how _____ works in nature or daily life.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "orchestra",
+              "someone",
+              "ready",
+              "baton"
+            ],
+            "ans": "D",
+            "clue": "Also: leader stick"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "right",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>right</u> right away.",
+            "prompt": "What is <u>right</u>?",
+            "choices": [
+              "on the side opposite to left",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: left"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "raise",
+            "type": "Inference",
+            "context": "Think about what happens when <u>raise</u> takes place.",
+            "prompt": "What does <u>raise</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to lift something higher",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: lower"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "someone",
+            "type": "Direct",
+            "context": "In Who Leads an Orchestra?, <u>someone</u> is a key topic.",
+            "prompt": "What is <u>someone</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "an unknown or unnamed person"
+            ],
+            "ans": "D",
+            "clue": "Also: a person"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "guess",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Who Leads an Orchestra?.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "guess",
+              "lead",
+              "sheet music",
+              "right"
+            ],
+            "ans": "A",
+            "clue": "Also: estimate"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "learn",
+            "type": "Synonym",
+            "context": "Authors connect <u>learn</u> to the unit's facts.",
+            "prompt": "Another way to say <u>learn</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to gain a new skill or fact",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: study"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "ready",
+            "type": "Inference",
+            "context": "At the end of Who Leads an Orchestra?, <u>ready</u> makes sense.",
+            "prompt": "How does <u>ready</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "prepared to start right now",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: unready"
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "id": "u09",
+        "logVol": "BR100NF-L3 U09",
+        "title": "Stress Less!",
+        "theme": "mint",
+        "intro": "Explore Stress Less! in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "anxious",
+            "pos": "adj.",
+            "meaning": "feeling worried or nervous",
+            "example": "Students can feel anxious before a big test.",
+            "hint": "Syn: nervous"
+          },
+          {
+            "num": 2,
+            "word": "exam",
+            "pos": "n.",
+            "meaning": "an important test at school",
+            "example": "We studied hard for the science exam.",
+            "hint": "Also: test"
+          },
+          {
+            "num": 3,
+            "word": "contest",
+            "pos": "n.",
+            "meaning": "a game or race to find a winner",
+            "example": "She won a medal at the spelling contest.",
+            "hint": "Also: competition"
+          },
+          {
+            "num": 4,
+            "word": "cause",
+            "pos": "v.",
+            "meaning": "to make something happen",
+            "example": "Lack of sleep can cause tired eyes.",
+            "hint": "Also: lead to"
+          },
+          {
+            "num": 5,
+            "word": "stomachache",
+            "pos": "n.",
+            "meaning": "pain in your belly",
+            "example": "Eating too fast gave him a stomachache.",
+            "hint": "Also: belly pain"
+          },
+          {
+            "num": 6,
+            "word": "headache",
+            "pos": "n.",
+            "meaning": "pain in your head",
+            "example": "Resting in a quiet room helps a headache.",
+            "hint": "Also: head pain"
+          },
+          {
+            "num": 7,
+            "word": "relax",
+            "pos": "v.",
+            "meaning": "to rest and let worry fade",
+            "example": "Deep breaths help kids relax.",
+            "hint": "Opp: stress"
+          },
+          {
+            "num": 8,
+            "word": "take a walk",
+            "pos": "phr.",
+            "meaning": "to go outside and walk for fresh air",
+            "example": "We take a walk after dinner.",
+            "hint": "Also: stroll"
+          },
+          {
+            "num": 9,
+            "word": "sign",
+            "pos": "n.",
+            "meaning": "a clue that something is happening",
+            "example": "Yawning is a sign of tiredness.",
+            "hint": "Also: clue"
+          },
+          {
+            "num": 10,
+            "word": "worry",
+            "pos": "v.",
+            "meaning": "to think about bad things that might happen",
+            "example": "Try not to worry before you do your best.",
+            "hint": "Syn: fret"
+          },
+          {
+            "num": 11,
+            "word": "problem",
+            "pos": "n.",
+            "meaning": "something hard that needs a fix",
+            "example": "Talking with a parent solves many problems.",
+            "hint": "Also: issue"
+          },
+          {
+            "num": 12,
+            "word": "manage",
+            "pos": "v.",
+            "meaning": "to handle or control something well",
+            "example": "Kids can learn to manage daily stress.",
+            "hint": "Also: handle"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "anxious",
+            "type": "Paraphrase",
+            "context": "In Stress Less!, <u>anxious</u> helps us understand the main idea.",
+            "prompt": "What does <u>anxious</u> mean?",
+            "choices": [
+              "feeling worried or nervous",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Syn: nervous"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "exam",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Stress Less!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "stomachache",
+              "exam",
+              "take a walk",
+              "problem"
+            ],
+            "ans": "B",
+            "clue": "Also: test"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "contest",
+            "type": "Synonym",
+            "context": "Readers use <u>contest</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>contest</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a game or race to find a winner",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: competition"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "cause",
+            "type": "Inference",
+            "context": "Notice how <u>cause</u> matters in Stress Less!.",
+            "prompt": "Why is <u>cause</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to make something happen"
+            ],
+            "ans": "D",
+            "clue": "Also: lead to"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "stomachache",
+            "type": "Opposite",
+            "context": "Compare <u>stomachache</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>stomachache</u>?",
+            "choices": [
+              "pain in your belly",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: belly pain"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "headache",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "anxious",
+              "sign",
+              "manage",
+              "headache"
+            ],
+            "ans": "D",
+            "clue": "Also: head pain"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "relax",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>relax</u> right away.",
+            "prompt": "What is <u>relax</u>?",
+            "choices": [
+              "to rest and let worry fade",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: stress"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "take a walk",
+            "type": "Inference",
+            "context": "Think about what happens when <u>take a walk</u> takes place.",
+            "prompt": "What does <u>take a walk</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to go outside and walk for fresh air",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: stroll"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "sign",
+            "type": "Direct",
+            "context": "In Stress Less!, <u>sign</u> is a key topic.",
+            "prompt": "What is <u>sign</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a clue that something is happening"
+            ],
+            "ans": "D",
+            "clue": "Also: clue"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "worry",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Stress Less!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "worry",
+              "exam",
+              "cause",
+              "relax"
+            ],
+            "ans": "A",
+            "clue": "Syn: fret"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "problem",
+            "type": "Synonym",
+            "context": "Authors connect <u>problem</u> to the unit's facts.",
+            "prompt": "Another way to say <u>problem</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "something hard that needs a fix",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: issue"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "manage",
+            "type": "Inference",
+            "context": "At the end of Stress Less!, <u>manage</u> makes sense.",
+            "prompt": "How does <u>manage</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to handle or control something well",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: handle"
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "id": "u10",
+        "logVol": "BR100NF-L3 U10",
+        "title": "Don't Catch the Flu!",
+        "theme": "sky",
+        "intro": "Explore Don't Catch the Flu! in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "spread",
+            "pos": "v.",
+            "meaning": "to move from person to person or place to place",
+            "example": "Washing hands stops germs from spreading.",
+            "hint": "Also: pass on"
+          },
+          {
+            "num": 2,
+            "word": "cough",
+            "pos": "v.",
+            "meaning": "to push air out of your throat with a sharp sound",
+            "example": "Cover your mouth when you cough.",
+            "hint": "Also: bark sound"
+          },
+          {
+            "num": 3,
+            "word": "sore throat",
+            "pos": "n.",
+            "meaning": "pain or scratchiness in the throat",
+            "example": "Warm tea soothes a sore throat.",
+            "hint": "Also: throat pain"
+          },
+          {
+            "num": 4,
+            "word": "fever",
+            "pos": "n.",
+            "meaning": "a body temperature higher than normal",
+            "example": "A thermometer checks for a fever.",
+            "hint": "Also: high heat"
+          },
+          {
+            "num": 5,
+            "word": "chill",
+            "pos": "n.",
+            "meaning": "a shivering feeling of cold",
+            "example": "A blanket helps when you get a chill.",
+            "hint": "Also: shiver"
+          },
+          {
+            "num": 6,
+            "word": "treat",
+            "pos": "v.",
+            "meaning": "to care for someone who is sick",
+            "example": "Doctors treat colds with rest and fluids.",
+            "hint": "Also: care for"
+          },
+          {
+            "num": 7,
+            "word": "medicine",
+            "pos": "n.",
+            "meaning": "something taken to help heal illness",
+            "example": "Always ask an adult before taking medicine.",
+            "hint": "Also: remedy"
+          },
+          {
+            "num": 8,
+            "word": "vaccine",
+            "pos": "n.",
+            "meaning": "a shot or dose that helps bodies fight disease",
+            "example": "A flu vaccine prepares your body.",
+            "hint": "Also: shot"
+          },
+          {
+            "num": 9,
+            "word": "flu",
+            "pos": "n.",
+            "meaning": "a strong sickness that causes fever and aches",
+            "example": "Rest at home if you catch the flu.",
+            "hint": "Also: illness"
+          },
+          {
+            "num": 10,
+            "word": "weak",
+            "pos": "adj.",
+            "meaning": "having little strength",
+            "example": "Being sick can make your legs feel weak.",
+            "hint": "Opp: strong"
+          },
+          {
+            "num": 11,
+            "word": "sickness",
+            "pos": "n.",
+            "meaning": "an illness or poor health",
+            "example": "Good sleep helps fight sickness.",
+            "hint": "Syn: illness"
+          },
+          {
+            "num": 12,
+            "word": "avoid",
+            "pos": "v.",
+            "meaning": "to stay away from something harmful",
+            "example": "Avoid touching your eyes with unwashed hands.",
+            "hint": "Opp: face"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "spread",
+            "type": "Paraphrase",
+            "context": "In Don't Catch the Flu!, <u>spread</u> helps us understand the main idea.",
+            "prompt": "What does <u>spread</u> mean?",
+            "choices": [
+              "to move from person to person or place to place",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: pass on"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "cough",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Don't Catch the Flu!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "chill",
+              "cough",
+              "vaccine",
+              "sickness"
+            ],
+            "ans": "B",
+            "clue": "Also: bark sound"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "sore throat",
+            "type": "Synonym",
+            "context": "Readers use <u>sore throat</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>sore throat</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "pain or scratchiness in the throat",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: throat pain"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "fever",
+            "type": "Inference",
+            "context": "Notice how <u>fever</u> matters in Don't Catch the Flu!.",
+            "prompt": "Why is <u>fever</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a body temperature higher than normal"
+            ],
+            "ans": "D",
+            "clue": "Also: high heat"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "chill",
+            "type": "Opposite",
+            "context": "Compare <u>chill</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>chill</u>?",
+            "choices": [
+              "a shivering feeling of cold",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: shiver"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "treat",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "spread",
+              "flu",
+              "avoid",
+              "treat"
+            ],
+            "ans": "D",
+            "clue": "Also: care for"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "medicine",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>medicine</u> right away.",
+            "prompt": "What is <u>medicine</u>?",
+            "choices": [
+              "something taken to help heal illness",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: remedy"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "vaccine",
+            "type": "Inference",
+            "context": "Think about what happens when <u>vaccine</u> takes place.",
+            "prompt": "What does <u>vaccine</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a shot or dose that helps bodies fight disease",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: shot"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "flu",
+            "type": "Direct",
+            "context": "In Don't Catch the Flu!, <u>flu</u> is a key topic.",
+            "prompt": "What is <u>flu</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a strong sickness that causes fever and aches"
+            ],
+            "ans": "D",
+            "clue": "Also: illness"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "weak",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Don't Catch the Flu!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "weak",
+              "cough",
+              "fever",
+              "medicine"
+            ],
+            "ans": "A",
+            "clue": "Opp: strong"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "sickness",
+            "type": "Synonym",
+            "context": "Authors connect <u>sickness</u> to the unit's facts.",
+            "prompt": "Another way to say <u>sickness</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "an illness or poor health",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Syn: illness"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "avoid",
+            "type": "Inference",
+            "context": "At the end of Don't Catch the Flu!, <u>avoid</u> makes sense.",
+            "prompt": "How does <u>avoid</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to stay away from something harmful",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: face"
+          }
+        ]
+      },
+      {
+        "num": 11,
+        "id": "u11",
+        "logVol": "BR100NF-L3 U11",
+        "title": "Amazing Animal Senses",
+        "theme": "peach",
+        "intro": "Explore Amazing Animal Senses in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "amazing",
+            "pos": "adj.",
+            "meaning": "surprising and wonderful",
+            "example": "Owls have amazing hearing in the dark.",
+            "hint": "Syn: wonderful"
+          },
+          {
+            "num": 2,
+            "word": "Earth",
+            "pos": "n.",
+            "meaning": "our home planet",
+            "example": "Animals across Earth use different senses.",
+            "hint": "Also: planet"
+          },
+          {
+            "num": 3,
+            "word": "human",
+            "pos": "n.",
+            "meaning": "a person",
+            "example": "Humans rely mostly on sight and hearing.",
+            "hint": "Also: person"
+          },
+          {
+            "num": 4,
+            "word": "taste",
+            "pos": "n.",
+            "meaning": "the sense that tells sweet from sour",
+            "example": "Butterflies taste with their feet.",
+            "hint": "Also: flavor sense"
+          },
+          {
+            "num": 5,
+            "word": "poison",
+            "pos": "n.",
+            "meaning": "a harmful substance that can make animals sick",
+            "example": "Bright frogs warn foes about poison.",
+            "hint": "Also: toxin"
+          },
+          {
+            "num": 6,
+            "word": "touch",
+            "pos": "n.",
+            "meaning": "the sense of feeling through skin",
+            "example": "Whiskers help cats use touch.",
+            "hint": "Also: feel sense"
+          },
+          {
+            "num": 7,
+            "word": "hair",
+            "pos": "n.",
+            "meaning": "thin strands covering skin or fur",
+            "example": "Tiny hairs sense air moving.",
+            "hint": "Also: strands"
+          },
+          {
+            "num": 8,
+            "word": "run away",
+            "pos": "phr.",
+            "meaning": "to move fast to escape danger",
+            "example": "Deer run away when they hear footsteps.",
+            "hint": "Also: flee"
+          },
+          {
+            "num": 9,
+            "word": "sense",
+            "pos": "n.",
+            "meaning": "a way to notice the world, like sight or smell",
+            "example": "Dogs have a sharp sense of smell.",
+            "hint": "Also: ability"
+          },
+          {
+            "num": 10,
+            "word": "best",
+            "pos": "adj.",
+            "meaning": "of the highest quality",
+            "example": "Eagles have some of the best eyesight.",
+            "hint": "Opp: worst"
+          },
+          {
+            "num": 11,
+            "word": "times",
+            "pos": "n.",
+            "meaning": "used to show multiplying or repeated amounts",
+            "example": "Some dogs smell many times better than us.",
+            "hint": "Also: multiplied"
+          },
+          {
+            "num": 12,
+            "word": "spider",
+            "pos": "n.",
+            "meaning": "an eight-legged creature that spins webs",
+            "example": "A spider feels vibrations on its web.",
+            "hint": "Group: arachnid"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "amazing",
+            "type": "Paraphrase",
+            "context": "In Amazing Animal Senses, <u>amazing</u> helps us understand the main idea.",
+            "prompt": "What does <u>amazing</u> mean?",
+            "choices": [
+              "surprising and wonderful",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Syn: wonderful"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "Earth",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Amazing Animal Senses.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "poison",
+              "Earth",
+              "run away",
+              "times"
+            ],
+            "ans": "B",
+            "clue": "Also: planet"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "human",
+            "type": "Synonym",
+            "context": "Readers use <u>human</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>human</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a person",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: person"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "taste",
+            "type": "Inference",
+            "context": "Notice how <u>taste</u> matters in Amazing Animal Senses.",
+            "prompt": "Why is <u>taste</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "the sense that tells sweet from sour"
+            ],
+            "ans": "D",
+            "clue": "Also: flavor sense"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "poison",
+            "type": "Opposite",
+            "context": "Compare <u>poison</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>poison</u>?",
+            "choices": [
+              "a harmful substance that can make animals sick",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: toxin"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "touch",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "amazing",
+              "sense",
+              "spider",
+              "touch"
+            ],
+            "ans": "D",
+            "clue": "Also: feel sense"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "hair",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>hair</u> right away.",
+            "prompt": "What is <u>hair</u>?",
+            "choices": [
+              "thin strands covering skin or fur",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: strands"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "run away",
+            "type": "Inference",
+            "context": "Think about what happens when <u>run away</u> takes place.",
+            "prompt": "What does <u>run away</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to move fast to escape danger",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: flee"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "sense",
+            "type": "Direct",
+            "context": "In Amazing Animal Senses, <u>sense</u> is a key topic.",
+            "prompt": "What is <u>sense</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a way to notice the world, like sight or smell"
+            ],
+            "ans": "D",
+            "clue": "Also: ability"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "best",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Amazing Animal Senses.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "best",
+              "Earth",
+              "taste",
+              "hair"
+            ],
+            "ans": "A",
+            "clue": "Opp: worst"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "times",
+            "type": "Synonym",
+            "context": "Authors connect <u>times</u> to the unit's facts.",
+            "prompt": "Another way to say <u>times</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "used to show multiplying or repeated amounts",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: multiplied"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "spider",
+            "type": "Inference",
+            "context": "At the end of Amazing Animal Senses, <u>spider</u> makes sense.",
+            "prompt": "How does <u>spider</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "an eight-legged creature that spins webs",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Group: arachnid"
+          }
+        ]
+      },
+      {
+        "num": 12,
+        "id": "u12",
+        "logVol": "BR100NF-L3 U12",
+        "title": "Animals Vote",
+        "theme": "lavender",
+        "intro": "Explore Animals Vote in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "decide",
+            "pos": "v.",
+            "meaning": "to make a choice after thinking",
+            "example": "Bees decide where to build a new hive.",
+            "hint": "Syn: choose"
+          },
+          {
+            "num": 2,
+            "word": "vote",
+            "pos": "v.",
+            "meaning": "to pick a choice in a group decision",
+            "example": "Group members vote by giving signals.",
+            "hint": "Also: cast a choice"
+          },
+          {
+            "num": 3,
+            "word": "hunt",
+            "pos": "v.",
+            "meaning": "to search for and catch food",
+            "example": "Wild dogs vote before they hunt.",
+            "hint": "Also: track prey"
+          },
+          {
+            "num": 4,
+            "word": "group",
+            "pos": "n.",
+            "meaning": "a number of animals or people together",
+            "example": "A group stays safer when it agrees.",
+            "hint": "Also: team"
+          },
+          {
+            "num": 5,
+            "word": "special",
+            "pos": "adj.",
+            "meaning": "different and extra important",
+            "example": "Scout bees share special dances.",
+            "hint": "Syn: unique"
+          },
+          {
+            "num": 6,
+            "word": "hive",
+            "pos": "n.",
+            "meaning": "a home where bees live together",
+            "example": "The swarm looks for a hollow hive.",
+            "hint": "Also: bee home"
+          },
+          {
+            "num": 7,
+            "word": "look for",
+            "pos": "phr.",
+            "meaning": "to search to find something",
+            "example": "Animals look for safe places to rest.",
+            "hint": "Also: search"
+          },
+          {
+            "num": 8,
+            "word": "visit",
+            "pos": "v.",
+            "meaning": "to go see a place or person",
+            "example": "Scouts visit trees to test them.",
+            "hint": "Also: check out"
+          },
+          {
+            "num": 9,
+            "word": "sound",
+            "pos": "n.",
+            "meaning": "something you can hear",
+            "example": "Signals can be dances or sounds.",
+            "hint": "Also: noise"
+          },
+          {
+            "num": 10,
+            "word": "place",
+            "pos": "n.",
+            "meaning": "a spot or location",
+            "example": "Moving to a new place takes teamwork.",
+            "hint": "Also: spot"
+          },
+          {
+            "num": 11,
+            "word": "another",
+            "pos": "adj.",
+            "meaning": "one more or a different one",
+            "example": "They check another tree if needed.",
+            "hint": "Also: extra"
+          },
+          {
+            "num": 12,
+            "word": "build",
+            "pos": "v.",
+            "meaning": "to make something by putting parts together",
+            "example": "Workers build wax combs inside.",
+            "hint": "Also: construct"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "decide",
+            "type": "Paraphrase",
+            "context": "In Animals Vote, <u>decide</u> helps us understand the main idea.",
+            "prompt": "What does <u>decide</u> mean?",
+            "choices": [
+              "to make a choice after thinking",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Syn: choose"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "vote",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Animals Vote.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "special",
+              "vote",
+              "visit",
+              "another"
+            ],
+            "ans": "B",
+            "clue": "Also: cast a choice"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "hunt",
+            "type": "Synonym",
+            "context": "Readers use <u>hunt</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>hunt</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "to search for and catch food",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: track prey"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "group",
+            "type": "Inference",
+            "context": "Notice how <u>group</u> matters in Animals Vote.",
+            "prompt": "Why is <u>group</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a number of animals or people together"
+            ],
+            "ans": "D",
+            "clue": "Also: team"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "special",
+            "type": "Opposite",
+            "context": "Compare <u>special</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>special</u>?",
+            "choices": [
+              "different and extra important",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Syn: unique"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "hive",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "decide",
+              "sound",
+              "build",
+              "hive"
+            ],
+            "ans": "D",
+            "clue": "Also: bee home"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "look for",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>look for</u> right away.",
+            "prompt": "What is <u>look for</u>?",
+            "choices": [
+              "to search to find something",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: search"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "visit",
+            "type": "Inference",
+            "context": "Think about what happens when <u>visit</u> takes place.",
+            "prompt": "What does <u>visit</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to go see a place or person",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: check out"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "sound",
+            "type": "Direct",
+            "context": "In Animals Vote, <u>sound</u> is a key topic.",
+            "prompt": "What is <u>sound</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "something you can hear"
+            ],
+            "ans": "D",
+            "clue": "Also: noise"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "place",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Animals Vote.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "place",
+              "vote",
+              "group",
+              "look for"
+            ],
+            "ans": "A",
+            "clue": "Also: spot"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "another",
+            "type": "Synonym",
+            "context": "Authors connect <u>another</u> to the unit's facts.",
+            "prompt": "Another way to say <u>another</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "one more or a different one",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: extra"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "build",
+            "type": "Inference",
+            "context": "At the end of Animals Vote, <u>build</u> makes sense.",
+            "prompt": "How does <u>build</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to make something by putting parts together",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: construct"
+          }
+        ]
+      },
+      {
+        "num": 13,
+        "id": "u13",
+        "logVol": "BR100NF-L3 U13",
+        "title": "Try These Special Rides!",
+        "theme": "mint",
+        "intro": "Explore Try These Special Rides! in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "transportation",
+            "pos": "n.",
+            "meaning": "ways to move people or goods",
+            "example": "Boats and bikes are transportation.",
+            "hint": "Also: transit"
+          },
+          {
+            "num": 2,
+            "word": "flat",
+            "pos": "adj.",
+            "meaning": "smooth and level with no bumps",
+            "example": "A flat raft glides across calm water.",
+            "hint": "Opp: bumpy"
+          },
+          {
+            "num": 3,
+            "word": "oar",
+            "pos": "n.",
+            "meaning": "a long pole used to row a boat",
+            "example": "Rowers pull an oar to move forward.",
+            "hint": "Also: rowing pole"
+          },
+          {
+            "num": 4,
+            "word": "narrow",
+            "pos": "adj.",
+            "meaning": "not wide from side to side",
+            "example": "A narrow canal fits small boats.",
+            "hint": "Opp: wide"
+          },
+          {
+            "num": 5,
+            "word": "wheel",
+            "pos": "n.",
+            "meaning": "a round part that turns to roll",
+            "example": "Each wheel spins smoothly on pavement.",
+            "hint": "Also: rolling disc"
+          },
+          {
+            "num": 6,
+            "word": "pedal",
+            "pos": "n.",
+            "meaning": "a lever pushed by feet to move a bike",
+            "example": "Push each pedal in a circle.",
+            "hint": "Also: foot lever"
+          },
+          {
+            "num": 7,
+            "word": "front",
+            "pos": "n.",
+            "meaning": "the side facing forward",
+            "example": "A headlight shines from the front.",
+            "hint": "Opp: back"
+          },
+          {
+            "num": 8,
+            "word": "slide",
+            "pos": "v.",
+            "meaning": "to glide smoothly over snow or ice",
+            "example": "Sleds slide fast down hills.",
+            "hint": "Also: glide"
+          },
+          {
+            "num": 9,
+            "word": "road",
+            "pos": "n.",
+            "meaning": "a paved path for cars and trucks",
+            "example": "Signs guide drivers along the road.",
+            "hint": "Also: highway"
+          },
+          {
+            "num": 10,
+            "word": "street",
+            "pos": "n.",
+            "meaning": "a town road with buildings beside it",
+            "example": "Bikes share quiet streets.",
+            "hint": "Also: avenue"
+          },
+          {
+            "num": 11,
+            "word": "bicycle",
+            "pos": "n.",
+            "meaning": "a two-wheeled vehicle powered by pedaling",
+            "example": "A bicycle is green transportation.",
+            "hint": "Also: bike"
+          },
+          {
+            "num": 12,
+            "word": "engine",
+            "pos": "n.",
+            "meaning": "a machine that gives power to move",
+            "example": "Some boats run without an engine.",
+            "hint": "Also: motor"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "transportation",
+            "type": "Paraphrase",
+            "context": "In Try These Special Rides!, <u>transportation</u> helps us understand the main idea.",
+            "prompt": "What does <u>transportation</u> mean?",
+            "choices": [
+              "ways to move people or goods",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: transit"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "flat",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Try These Special Rides!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "wheel",
+              "flat",
+              "slide",
+              "bicycle"
+            ],
+            "ans": "B",
+            "clue": "Opp: bumpy"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "oar",
+            "type": "Synonym",
+            "context": "Readers use <u>oar</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>oar</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a long pole used to row a boat",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: rowing pole"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "narrow",
+            "type": "Inference",
+            "context": "Notice how <u>narrow</u> matters in Try These Special Rides!.",
+            "prompt": "Why is <u>narrow</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "not wide from side to side"
+            ],
+            "ans": "D",
+            "clue": "Opp: wide"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "wheel",
+            "type": "Opposite",
+            "context": "Compare <u>wheel</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>wheel</u>?",
+            "choices": [
+              "a round part that turns to roll",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: rolling disc"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "pedal",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "transportation",
+              "road",
+              "engine",
+              "pedal"
+            ],
+            "ans": "D",
+            "clue": "Also: foot lever"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "front",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>front</u> right away.",
+            "prompt": "What is <u>front</u>?",
+            "choices": [
+              "the side facing forward",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: back"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "slide",
+            "type": "Inference",
+            "context": "Think about what happens when <u>slide</u> takes place.",
+            "prompt": "What does <u>slide</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to glide smoothly over snow or ice",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: glide"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "road",
+            "type": "Direct",
+            "context": "In Try These Special Rides!, <u>road</u> is a key topic.",
+            "prompt": "What is <u>road</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a paved path for cars and trucks"
+            ],
+            "ans": "D",
+            "clue": "Also: highway"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "street",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Try These Special Rides!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "street",
+              "flat",
+              "narrow",
+              "front"
+            ],
+            "ans": "A",
+            "clue": "Also: avenue"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "bicycle",
+            "type": "Synonym",
+            "context": "Authors connect <u>bicycle</u> to the unit's facts.",
+            "prompt": "Another way to say <u>bicycle</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a two-wheeled vehicle powered by pedaling",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: bike"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "engine",
+            "type": "Inference",
+            "context": "At the end of Try These Special Rides!, <u>engine</u> makes sense.",
+            "prompt": "How does <u>engine</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a machine that gives power to move",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: motor"
+          }
+        ]
+      },
+      {
+        "num": 14,
+        "id": "u14",
+        "logVol": "BR100NF-L3 U14",
+        "title": "Future Cars",
+        "theme": "sky",
+        "intro": "Explore Future Cars in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "drive",
+            "pos": "v.",
+            "meaning": "to steer and control a vehicle",
+            "example": "Future cars may drive with smart sensors.",
+            "hint": "Also: steer"
+          },
+          {
+            "num": 2,
+            "word": "future",
+            "pos": "n.",
+            "meaning": "the time that has not happened yet",
+            "example": "Engineers test ideas for the future.",
+            "hint": "Opp: past"
+          },
+          {
+            "num": 3,
+            "word": "power",
+            "pos": "n.",
+            "meaning": "energy used to make things work",
+            "example": "Batteries store power for trips.",
+            "hint": "Also: energy"
+          },
+          {
+            "num": 4,
+            "word": "charge",
+            "pos": "v.",
+            "meaning": "to put electric energy into a battery",
+            "example": "Plug in the car to charge overnight.",
+            "hint": "Also: refill power"
+          },
+          {
+            "num": 5,
+            "word": "mix",
+            "pos": "n.",
+            "meaning": "a blend of different things",
+            "example": "Some cars use a mix of fuels.",
+            "hint": "Also: blend"
+          },
+          {
+            "num": 6,
+            "word": "airplane",
+            "pos": "n.",
+            "meaning": "a flying vehicle with wings",
+            "example": "Airplanes travel far across oceans.",
+            "hint": "Also: plane"
+          },
+          {
+            "num": 7,
+            "word": "sensor",
+            "pos": "n.",
+            "meaning": "a tool that notices light, sound, or objects",
+            "example": "A sensor spots cars nearby.",
+            "hint": "Also: detector"
+          },
+          {
+            "num": 8,
+            "word": "information",
+            "pos": "n.",
+            "meaning": "facts or details you learn",
+            "example": "Screens share helpful trip information.",
+            "hint": "Also: data"
+          },
+          {
+            "num": 9,
+            "word": "electric",
+            "pos": "adj.",
+            "meaning": "powered by electricity",
+            "example": "Electric motors run very quietly.",
+            "hint": "Also: battery-run"
+          },
+          {
+            "num": 10,
+            "word": "pollution",
+            "pos": "n.",
+            "meaning": "dirty waste that harms air or water",
+            "example": "Cleaner cars cut air pollution.",
+            "hint": "Also: harm"
+          },
+          {
+            "num": 11,
+            "word": "anywhere",
+            "pos": "adv.",
+            "meaning": "in or to any place",
+            "example": "Maps can guide you almost anywhere.",
+            "hint": "Also: any place"
+          },
+          {
+            "num": 12,
+            "word": "quickly",
+            "pos": "adv.",
+            "meaning": "at a fast speed",
+            "example": "Chargers fill batteries quickly.",
+            "hint": "Opp: slowly"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "drive",
+            "type": "Paraphrase",
+            "context": "In Future Cars, <u>drive</u> helps us understand the main idea.",
+            "prompt": "What does <u>drive</u> mean?",
+            "choices": [
+              "to steer and control a vehicle",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: steer"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "future",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Future Cars.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "mix",
+              "future",
+              "information",
+              "anywhere"
+            ],
+            "ans": "B",
+            "clue": "Opp: past"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "power",
+            "type": "Synonym",
+            "context": "Readers use <u>power</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>power</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "energy used to make things work",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: energy"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "charge",
+            "type": "Inference",
+            "context": "Notice how <u>charge</u> matters in Future Cars.",
+            "prompt": "Why is <u>charge</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to put electric energy into a battery"
+            ],
+            "ans": "D",
+            "clue": "Also: refill power"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "mix",
+            "type": "Opposite",
+            "context": "Compare <u>mix</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>mix</u>?",
+            "choices": [
+              "a blend of different things",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: blend"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "airplane",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "drive",
+              "electric",
+              "quickly",
+              "airplane"
+            ],
+            "ans": "D",
+            "clue": "Also: plane"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "sensor",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>sensor</u> right away.",
+            "prompt": "What is <u>sensor</u>?",
+            "choices": [
+              "a tool that notices light, sound, or objects",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: detector"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "information",
+            "type": "Inference",
+            "context": "Think about what happens when <u>information</u> takes place.",
+            "prompt": "What does <u>information</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "facts or details you learn",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: data"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "electric",
+            "type": "Direct",
+            "context": "In Future Cars, <u>electric</u> is a key topic.",
+            "prompt": "What is <u>electric</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "powered by electricity"
+            ],
+            "ans": "D",
+            "clue": "Also: battery-run"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "pollution",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Future Cars.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "pollution",
+              "future",
+              "charge",
+              "sensor"
+            ],
+            "ans": "A",
+            "clue": "Also: harm"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "anywhere",
+            "type": "Synonym",
+            "context": "Authors connect <u>anywhere</u> to the unit's facts.",
+            "prompt": "Another way to say <u>anywhere</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "in or to any place",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: any place"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "quickly",
+            "type": "Inference",
+            "context": "At the end of Future Cars, <u>quickly</u> makes sense.",
+            "prompt": "How does <u>quickly</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "at a fast speed",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: slowly"
+          }
+        ]
+      },
+      {
+        "num": 15,
+        "id": "u15",
+        "logVol": "BR100NF-L3 U15",
+        "title": "Plants in the Sahara",
+        "theme": "peach",
+        "intro": "Explore Plants in the Sahara in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "stem",
+            "pos": "n.",
+            "meaning": "the main stalk of a plant",
+            "example": "A thick stem holds water inside.",
+            "hint": "Also: stalk"
+          },
+          {
+            "num": 2,
+            "word": "store",
+            "pos": "v.",
+            "meaning": "to keep something for later use",
+            "example": "Cacti store water after rain.",
+            "hint": "Also: save"
+          },
+          {
+            "num": 3,
+            "word": "cactus",
+            "pos": "n.",
+            "meaning": "a prickly desert plant",
+            "example": "A cactus survives long dry spells.",
+            "hint": "Group: desert plant"
+          },
+          {
+            "num": 4,
+            "word": "lose",
+            "pos": "v.",
+            "meaning": "to fail to keep something",
+            "example": "Small leaves help plants lose less water.",
+            "hint": "Opp: keep"
+          },
+          {
+            "num": 5,
+            "word": "shallow",
+            "pos": "adj.",
+            "meaning": "not deep from top to bottom",
+            "example": "Shallow roots catch quick rain.",
+            "hint": "Opp: deep"
+          },
+          {
+            "num": 6,
+            "word": "root",
+            "pos": "n.",
+            "meaning": "the underground part of a plant",
+            "example": "Roots pull water from soil.",
+            "hint": "Also: base"
+          },
+          {
+            "num": 7,
+            "word": "deep",
+            "pos": "adj.",
+            "meaning": "going far down from the surface",
+            "example": "Deep roots reach hidden moisture.",
+            "hint": "Opp: shallow"
+          },
+          {
+            "num": 8,
+            "word": "underground",
+            "pos": "adj.",
+            "meaning": "below the surface of the earth",
+            "example": "Underground roots stay cool.",
+            "hint": "Opp: above ground"
+          },
+          {
+            "num": 9,
+            "word": "desert",
+            "pos": "n.",
+            "meaning": "a very dry, sandy region",
+            "example": "The Sahara is a huge desert.",
+            "hint": "Also: dry land"
+          },
+          {
+            "num": 10,
+            "word": "without",
+            "pos": "pre.",
+            "meaning": "not having something",
+            "example": "Desert plants live without daily rain.",
+            "hint": "Opp: with"
+          },
+          {
+            "num": 11,
+            "word": "help",
+            "pos": "v.",
+            "meaning": "to make something easier to do",
+            "example": "Spines help protect the plant.",
+            "hint": "Syn: assist"
+          },
+          {
+            "num": 12,
+            "word": "take in",
+            "pos": "phr.",
+            "meaning": "to absorb or pull inside",
+            "example": "Roots take in water fast.",
+            "hint": "Also: absorb"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "stem",
+            "type": "Paraphrase",
+            "context": "In Plants in the Sahara, <u>stem</u> helps us understand the main idea.",
+            "prompt": "What does <u>stem</u> mean?",
+            "choices": [
+              "the main stalk of a plant",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: stalk"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "store",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Plants in the Sahara.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "shallow",
+              "store",
+              "underground",
+              "help"
+            ],
+            "ans": "B",
+            "clue": "Also: save"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "cactus",
+            "type": "Synonym",
+            "context": "Readers use <u>cactus</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>cactus</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a prickly desert plant",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Group: desert plant"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "lose",
+            "type": "Inference",
+            "context": "Notice how <u>lose</u> matters in Plants in the Sahara.",
+            "prompt": "Why is <u>lose</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to fail to keep something"
+            ],
+            "ans": "D",
+            "clue": "Opp: keep"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "shallow",
+            "type": "Opposite",
+            "context": "Compare <u>shallow</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>shallow</u>?",
+            "choices": [
+              "not deep from top to bottom",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Opp: deep"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "root",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "stem",
+              "desert",
+              "take in",
+              "root"
+            ],
+            "ans": "D",
+            "clue": "Also: base"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "deep",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>deep</u> right away.",
+            "prompt": "What is <u>deep</u>?",
+            "choices": [
+              "going far down from the surface",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: shallow"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "underground",
+            "type": "Inference",
+            "context": "Think about what happens when <u>underground</u> takes place.",
+            "prompt": "What does <u>underground</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "below the surface of the earth",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: above ground"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "desert",
+            "type": "Direct",
+            "context": "In Plants in the Sahara, <u>desert</u> is a key topic.",
+            "prompt": "What is <u>desert</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a very dry, sandy region"
+            ],
+            "ans": "D",
+            "clue": "Also: dry land"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "without",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Plants in the Sahara.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "without",
+              "store",
+              "lose",
+              "deep"
+            ],
+            "ans": "A",
+            "clue": "Opp: with"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "help",
+            "type": "Synonym",
+            "context": "Authors connect <u>help</u> to the unit's facts.",
+            "prompt": "Another way to say <u>help</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to make something easier to do",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Syn: assist"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "take in",
+            "type": "Inference",
+            "context": "At the end of Plants in the Sahara, <u>take in</u> makes sense.",
+            "prompt": "How does <u>take in</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to absorb or pull inside",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: absorb"
+          }
+        ]
+      },
+      {
+        "num": 16,
+        "id": "u16",
+        "logVol": "BR100NF-L3 U16",
+        "title": "Animals in the Arctic",
+        "theme": "lavender",
+        "intro": "Explore Animals in the Arctic in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "the Arctic",
+            "pos": "n.",
+            "meaning": "the freezing region around the North Pole",
+            "example": "Polar bears live in the Arctic.",
+            "hint": "Also: North Pole area"
+          },
+          {
+            "num": 2,
+            "word": "frozen",
+            "pos": "adj.",
+            "meaning": "turned into ice by extreme cold",
+            "example": "Seals rest on frozen sea ice.",
+            "hint": "Syn: icy"
+          },
+          {
+            "num": 3,
+            "word": "absorb",
+            "pos": "v.",
+            "meaning": "to soak up heat, light, or liquid",
+            "example": "Dark noses absorb sunlight.",
+            "hint": "Syn: take in"
+          },
+          {
+            "num": 4,
+            "word": "fur",
+            "pos": "n.",
+            "meaning": "thick hair covering an animal",
+            "example": "Dense fur traps warm air.",
+            "hint": "Also: coat"
+          },
+          {
+            "num": 5,
+            "word": "outer",
+            "pos": "adj.",
+            "meaning": "on the outside surface",
+            "example": "An outer coat blocks icy wind.",
+            "hint": "Opp: inner"
+          },
+          {
+            "num": 6,
+            "word": "inner",
+            "pos": "adj.",
+            "meaning": "on the inside part",
+            "example": "Soft inner fur keeps warmth close.",
+            "hint": "Opp: outer"
+          },
+          {
+            "num": 7,
+            "word": "trap",
+            "pos": "v.",
+            "meaning": "to hold in place so it cannot escape",
+            "example": "Fat layers trap body heat.",
+            "hint": "Also: hold in"
+          },
+          {
+            "num": 8,
+            "word": "tunnel",
+            "pos": "n.",
+            "meaning": "a passage dug under snow or ground",
+            "example": "Foxes dig tunnels for shelter.",
+            "hint": "Also: passage"
+          },
+          {
+            "num": 9,
+            "word": "area",
+            "pos": "n.",
+            "meaning": "a part or region of land or water",
+            "example": "Each area has different ice.",
+            "hint": "Also: region"
+          },
+          {
+            "num": 10,
+            "word": "heat",
+            "pos": "n.",
+            "meaning": "warmth from the sun or bodies",
+            "example": "Blubber keeps heat inside.",
+            "hint": "Opp: cold"
+          },
+          {
+            "num": 11,
+            "word": "wind",
+            "pos": "n.",
+            "meaning": "moving air outside",
+            "example": "Strong wind blows snow across ice.",
+            "hint": "Also: breeze"
+          },
+          {
+            "num": 12,
+            "word": "because",
+            "pos": "pre.",
+            "meaning": "for the reason that",
+            "example": "Polar bears swim well because of paws.",
+            "hint": "Also: due to"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "the Arctic",
+            "type": "Paraphrase",
+            "context": "In Animals in the Arctic, <u>the Arctic</u> helps us understand the main idea.",
+            "prompt": "What does <u>the Arctic</u> mean?",
+            "choices": [
+              "the freezing region around the North Pole",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: North Pole area"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "frozen",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Animals in the Arctic.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "outer",
+              "frozen",
+              "tunnel",
+              "wind"
+            ],
+            "ans": "B",
+            "clue": "Syn: icy"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "absorb",
+            "type": "Synonym",
+            "context": "Readers use <u>absorb</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>absorb</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "to soak up heat, light, or liquid",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Syn: take in"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "fur",
+            "type": "Inference",
+            "context": "Notice how <u>fur</u> matters in Animals in the Arctic.",
+            "prompt": "Why is <u>fur</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "thick hair covering an animal"
+            ],
+            "ans": "D",
+            "clue": "Also: coat"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "outer",
+            "type": "Opposite",
+            "context": "Compare <u>outer</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>outer</u>?",
+            "choices": [
+              "on the outside surface",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Opp: inner"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "inner",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "the Arctic",
+              "area",
+              "because",
+              "inner"
+            ],
+            "ans": "D",
+            "clue": "Opp: outer"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "trap",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>trap</u> right away.",
+            "prompt": "What is <u>trap</u>?",
+            "choices": [
+              "to hold in place so it cannot escape",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: hold in"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "tunnel",
+            "type": "Inference",
+            "context": "Think about what happens when <u>tunnel</u> takes place.",
+            "prompt": "What does <u>tunnel</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a passage dug under snow or ground",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: passage"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "area",
+            "type": "Direct",
+            "context": "In Animals in the Arctic, <u>area</u> is a key topic.",
+            "prompt": "What is <u>area</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a part or region of land or water"
+            ],
+            "ans": "D",
+            "clue": "Also: region"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "heat",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Animals in the Arctic.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "heat",
+              "frozen",
+              "fur",
+              "trap"
+            ],
+            "ans": "A",
+            "clue": "Opp: cold"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "wind",
+            "type": "Synonym",
+            "context": "Authors connect <u>wind</u> to the unit's facts.",
+            "prompt": "Another way to say <u>wind</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "moving air outside",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: breeze"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "because",
+            "type": "Inference",
+            "context": "At the end of Animals in the Arctic, <u>because</u> makes sense.",
+            "prompt": "How does <u>because</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "for the reason that",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: due to"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "br100-l3",
+    "logPrefix": "BR100-L3",
+    "title": "Bricks Reading 100 · Level 3",
+    "shortTitle": "100 Reading L3",
+    "level": "Level 3",
+    "badgeColor": "peach",
+    "units": [
+      {
+        "num": 1,
+        "id": "u01",
+        "logVol": "BR100-L3 U01",
+        "title": "A Better Earth",
+        "theme": "mint",
+        "intro": "Explore A Better Earth in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "garbage",
+            "pos": "n.",
+            "meaning": "trash or waste thrown away",
+            "example": "Put picnic garbage in a bin.",
+            "hint": "Syn: trash"
+          },
+          {
+            "num": 2,
+            "word": "earth",
+            "pos": "n.",
+            "meaning": "the ground or our planet",
+            "example": "Clean parks help the earth.",
+            "hint": "Also: soil/planet"
+          },
+          {
+            "num": 3,
+            "word": "dirty",
+            "pos": "adj.",
+            "meaning": "covered with mud, dust, or stains",
+            "example": "Wash dirty hands with soap.",
+            "hint": "Opp: clean"
+          },
+          {
+            "num": 4,
+            "word": "family",
+            "pos": "n.",
+            "meaning": "parents, children, and relatives",
+            "example": "Our family sorts recycling together.",
+            "hint": "Also: household"
+          },
+          {
+            "num": 5,
+            "word": "collect",
+            "pos": "v.",
+            "meaning": "to gather items into one place",
+            "example": "Kids collect cans for recycling.",
+            "hint": "Syn: gather"
+          },
+          {
+            "num": 6,
+            "word": "outside",
+            "pos": "adv.",
+            "meaning": "in the open air, not indoors",
+            "example": "We clean up the yard outside.",
+            "hint": "Opp: inside"
+          },
+          {
+            "num": 7,
+            "word": "can",
+            "pos": "n.",
+            "meaning": "a metal container for food or drinks",
+            "example": "Crush empty cans before recycling.",
+            "hint": "Also: tin"
+          },
+          {
+            "num": 8,
+            "word": "bottle",
+            "pos": "n.",
+            "meaning": "a container with a narrow neck",
+            "example": "Refill a glass water bottle.",
+            "hint": "Also: flask"
+          },
+          {
+            "num": 9,
+            "word": "different",
+            "pos": "adj.",
+            "meaning": "not the same",
+            "example": "Blue bins hold different items.",
+            "hint": "Opp: same"
+          },
+          {
+            "num": 10,
+            "word": "put",
+            "pos": "v.",
+            "meaning": "to place something somewhere",
+            "example": "Put paper in the blue box.",
+            "hint": "Syn: place"
+          },
+          {
+            "num": 11,
+            "word": "plastic",
+            "pos": "n.",
+            "meaning": "a light, shaped material",
+            "example": "Reuse sturdy plastic bags.",
+            "hint": "Also: synthetic"
+          },
+          {
+            "num": 12,
+            "word": "puppy",
+            "pos": "n.",
+            "meaning": "a young dog",
+            "example": "A puppy likes a clean yard.",
+            "hint": "Also: baby dog"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "garbage",
+            "type": "Paraphrase",
+            "context": "In A Better Earth, <u>garbage</u> helps us understand the main idea.",
+            "prompt": "What does <u>garbage</u> mean?",
+            "choices": [
+              "trash or waste thrown away",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Syn: trash"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "earth",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of A Better Earth.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "collect",
+              "earth",
+              "bottle",
+              "plastic"
+            ],
+            "ans": "B",
+            "clue": "Also: soil/planet"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "dirty",
+            "type": "Synonym",
+            "context": "Readers use <u>dirty</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>dirty</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "covered with mud, dust, or stains",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Opp: clean"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "family",
+            "type": "Inference",
+            "context": "Notice how <u>family</u> matters in A Better Earth.",
+            "prompt": "Why is <u>family</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "parents, children, and relatives"
+            ],
+            "ans": "D",
+            "clue": "Also: household"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "collect",
+            "type": "Opposite",
+            "context": "Compare <u>collect</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>collect</u>?",
+            "choices": [
+              "to gather items into one place",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Syn: gather"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "outside",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "garbage",
+              "different",
+              "puppy",
+              "outside"
+            ],
+            "ans": "D",
+            "clue": "Opp: inside"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "can",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>can</u> right away.",
+            "prompt": "What is <u>can</u>?",
+            "choices": [
+              "a metal container for food or drinks",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: tin"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "bottle",
+            "type": "Inference",
+            "context": "Think about what happens when <u>bottle</u> takes place.",
+            "prompt": "What does <u>bottle</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a container with a narrow neck",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: flask"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "different",
+            "type": "Direct",
+            "context": "In A Better Earth, <u>different</u> is a key topic.",
+            "prompt": "What is <u>different</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "not the same"
+            ],
+            "ans": "D",
+            "clue": "Opp: same"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "put",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading A Better Earth.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "put",
+              "earth",
+              "family",
+              "can"
+            ],
+            "ans": "A",
+            "clue": "Syn: place"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "plastic",
+            "type": "Synonym",
+            "context": "Authors connect <u>plastic</u> to the unit's facts.",
+            "prompt": "Another way to say <u>plastic</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a light, shaped material",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: synthetic"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "puppy",
+            "type": "Inference",
+            "context": "At the end of A Better Earth, <u>puppy</u> makes sense.",
+            "prompt": "How does <u>puppy</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a young dog",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: baby dog"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "id": "u02",
+        "logVol": "BR100-L3 U02",
+        "title": "We All Like Posters!",
+        "theme": "sky",
+        "intro": "Explore We All Like Posters! in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "shop",
+            "pos": "n.",
+            "meaning": "a store where people buy things",
+            "example": "A poster shop sells art prints.",
+            "hint": "Also: store"
+          },
+          {
+            "num": 2,
+            "word": "poster",
+            "pos": "n.",
+            "meaning": "a large printed picture for a wall",
+            "example": "Hang a space poster above your desk.",
+            "hint": "Also: wall print"
+          },
+          {
+            "num": 3,
+            "word": "dollar",
+            "pos": "n.",
+            "meaning": "a unit of money in the US",
+            "example": "That bookmark costs one dollar.",
+            "hint": "Also: money unit"
+          },
+          {
+            "num": 4,
+            "word": "have",
+            "pos": "v.",
+            "meaning": "to own or hold something",
+            "example": "Do you have a favorite book?",
+            "hint": "Also: own"
+          },
+          {
+            "num": 5,
+            "word": "wear",
+            "pos": "v.",
+            "meaning": "to have clothes or hats on",
+            "example": "Wear a cap on sunny days.",
+            "hint": "Also: put on"
+          },
+          {
+            "num": 6,
+            "word": "buy",
+            "pos": "v.",
+            "meaning": "to get something by paying money",
+            "example": "They buy stickers at the fair.",
+            "hint": "Opp: sell"
+          },
+          {
+            "num": 7,
+            "word": "front",
+            "pos": "n.",
+            "meaning": "the side facing forward",
+            "example": "A bold title sits on the front.",
+            "hint": "Opp: back"
+          },
+          {
+            "num": 8,
+            "word": "sports car",
+            "pos": "n.",
+            "meaning": "a fast, sleek car",
+            "example": "A red sports car is on the poster.",
+            "hint": "Also: fast car"
+          },
+          {
+            "num": 9,
+            "word": "princess",
+            "pos": "n.",
+            "meaning": "a royal daughter in stories",
+            "example": "The storybook poster shows a princess.",
+            "hint": "Also: royal"
+          },
+          {
+            "num": 10,
+            "word": "want",
+            "pos": "v.",
+            "meaning": "to wish for something",
+            "example": "Kids want posters of animals.",
+            "hint": "Also: wish"
+          },
+          {
+            "num": 11,
+            "word": "special",
+            "pos": "adj.",
+            "meaning": "unusual and memorable",
+            "example": "A signed poster feels special.",
+            "hint": "Syn: unique"
+          },
+          {
+            "num": 12,
+            "word": "find",
+            "pos": "v.",
+            "meaning": "to spot or discover something",
+            "example": "Find a cool map at the shop.",
+            "hint": "Syn: discover"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "shop",
+            "type": "Paraphrase",
+            "context": "In We All Like Posters!, <u>shop</u> helps us understand the main idea.",
+            "prompt": "What does <u>shop</u> mean?",
+            "choices": [
+              "a store where people buy things",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: store"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "poster",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of We All Like Posters!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "wear",
+              "poster",
+              "sports car",
+              "special"
+            ],
+            "ans": "B",
+            "clue": "Also: wall print"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "dollar",
+            "type": "Synonym",
+            "context": "Readers use <u>dollar</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>dollar</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a unit of money in the US",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: money unit"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "have",
+            "type": "Inference",
+            "context": "Notice how <u>have</u> matters in We All Like Posters!.",
+            "prompt": "Why is <u>have</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to own or hold something"
+            ],
+            "ans": "D",
+            "clue": "Also: own"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "wear",
+            "type": "Opposite",
+            "context": "Compare <u>wear</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>wear</u>?",
+            "choices": [
+              "to have clothes or hats on",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: put on"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "buy",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "shop",
+              "princess",
+              "find",
+              "buy"
+            ],
+            "ans": "D",
+            "clue": "Opp: sell"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "front",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>front</u> right away.",
+            "prompt": "What is <u>front</u>?",
+            "choices": [
+              "the side facing forward",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: back"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "sports car",
+            "type": "Inference",
+            "context": "Think about what happens when <u>sports car</u> takes place.",
+            "prompt": "What does <u>sports car</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a fast, sleek car",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: fast car"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "princess",
+            "type": "Direct",
+            "context": "In We All Like Posters!, <u>princess</u> is a key topic.",
+            "prompt": "What is <u>princess</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a royal daughter in stories"
+            ],
+            "ans": "D",
+            "clue": "Also: royal"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "want",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading We All Like Posters!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "want",
+              "poster",
+              "have",
+              "front"
+            ],
+            "ans": "A",
+            "clue": "Also: wish"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "special",
+            "type": "Synonym",
+            "context": "Authors connect <u>special</u> to the unit's facts.",
+            "prompt": "Another way to say <u>special</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "unusual and memorable",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Syn: unique"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "find",
+            "type": "Inference",
+            "context": "At the end of We All Like Posters!, <u>find</u> makes sense.",
+            "prompt": "How does <u>find</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to spot or discover something",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: discover"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "id": "u03",
+        "logVol": "BR100-L3 U03",
+        "title": "Officer Jack",
+        "theme": "peach",
+        "intro": "Explore Officer Jack in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "police officer",
+            "pos": "n.",
+            "meaning": "a helper who keeps towns safe",
+            "example": "A police officer helps kids cross.",
+            "hint": "Also: officer"
+          },
+          {
+            "num": 2,
+            "word": "wear",
+            "pos": "v.",
+            "meaning": "to have a uniform on",
+            "example": "Officers wear bright vests.",
+            "hint": "Also: put on"
+          },
+          {
+            "num": 3,
+            "word": "clothes",
+            "pos": "n.",
+            "meaning": "shirts, pants, and coats",
+            "example": "Uniform clothes are easy to spot.",
+            "hint": "Also: outfit"
+          },
+          {
+            "num": 4,
+            "word": "safe",
+            "pos": "adj.",
+            "meaning": "free from harm or danger",
+            "example": "Cross at the light to stay safe.",
+            "hint": "Opp: unsafe"
+          },
+          {
+            "num": 5,
+            "word": "sunglasses",
+            "pos": "n.",
+            "meaning": "dark glasses for bright sun",
+            "example": "Sunglasses protect eyes outside.",
+            "hint": "Also: sun shades"
+          },
+          {
+            "num": 6,
+            "word": "scared",
+            "pos": "adj.",
+            "meaning": "afraid or frightened",
+            "example": "Lost kids need not feel scared.",
+            "hint": "Syn: afraid"
+          },
+          {
+            "num": 7,
+            "word": "go away",
+            "pos": "phr.",
+            "meaning": "to leave or move off",
+            "example": "Tell stray pests to go away.",
+            "hint": "Opp: come here"
+          },
+          {
+            "num": 8,
+            "word": "shout",
+            "pos": "v.",
+            "meaning": "to call out loudly",
+            "example": "Shout for help if you need it.",
+            "hint": "Syn: yell"
+          },
+          {
+            "num": 9,
+            "word": "close",
+            "pos": "v.",
+            "meaning": "to shut something",
+            "example": "Close the gate after recess.",
+            "hint": "Opp: open"
+          },
+          {
+            "num": 10,
+            "word": "busy",
+            "pos": "adj.",
+            "meaning": "having lots of tasks to do",
+            "example": "Traffic is busy at eight o'clock.",
+            "hint": "Opp: free"
+          },
+          {
+            "num": 11,
+            "word": "hard work",
+            "pos": "n.",
+            "meaning": "effort that takes energy",
+            "example": "Patrolling streets is hard work.",
+            "hint": "Also: tough job"
+          },
+          {
+            "num": 12,
+            "word": "think",
+            "pos": "v.",
+            "meaning": "to use your mind to form ideas",
+            "example": "Think before you step off curbs.",
+            "hint": "Also: consider"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "police officer",
+            "type": "Paraphrase",
+            "context": "In Officer Jack, <u>police officer</u> helps us understand the main idea.",
+            "prompt": "What does <u>police officer</u> mean?",
+            "choices": [
+              "a helper who keeps towns safe",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: officer"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "wear",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Officer Jack.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "sunglasses",
+              "wear",
+              "shout",
+              "hard work"
+            ],
+            "ans": "B",
+            "clue": "Also: put on"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "clothes",
+            "type": "Synonym",
+            "context": "Readers use <u>clothes</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>clothes</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "shirts, pants, and coats",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: outfit"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "safe",
+            "type": "Inference",
+            "context": "Notice how <u>safe</u> matters in Officer Jack.",
+            "prompt": "Why is <u>safe</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "free from harm or danger"
+            ],
+            "ans": "D",
+            "clue": "Opp: unsafe"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "sunglasses",
+            "type": "Opposite",
+            "context": "Compare <u>sunglasses</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>sunglasses</u>?",
+            "choices": [
+              "dark glasses for bright sun",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: sun shades"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "scared",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "police officer",
+              "close",
+              "think",
+              "scared"
+            ],
+            "ans": "D",
+            "clue": "Syn: afraid"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "go away",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>go away</u> right away.",
+            "prompt": "What is <u>go away</u>?",
+            "choices": [
+              "to leave or move off",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: come here"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "shout",
+            "type": "Inference",
+            "context": "Think about what happens when <u>shout</u> takes place.",
+            "prompt": "What does <u>shout</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to call out loudly",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Syn: yell"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "close",
+            "type": "Direct",
+            "context": "In Officer Jack, <u>close</u> is a key topic.",
+            "prompt": "What is <u>close</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to shut something"
+            ],
+            "ans": "D",
+            "clue": "Opp: open"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "busy",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Officer Jack.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "busy",
+              "wear",
+              "safe",
+              "go away"
+            ],
+            "ans": "A",
+            "clue": "Opp: free"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "hard work",
+            "type": "Synonym",
+            "context": "Authors connect <u>hard work</u> to the unit's facts.",
+            "prompt": "Another way to say <u>hard work</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "effort that takes energy",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: tough job"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "think",
+            "type": "Inference",
+            "context": "At the end of Officer Jack, <u>think</u> makes sense.",
+            "prompt": "How does <u>think</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to use your mind to form ideas",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: consider"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "id": "u04",
+        "logVol": "BR100-L3 U04",
+        "title": "A Desk for Me",
+        "theme": "lavender",
+        "intro": "Explore A Desk for Me in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "sand",
+            "pos": "v.",
+            "meaning": "to rub wood smooth with grit paper",
+            "example": "Sand the rough edges first.",
+            "hint": "Also: smooth wood"
+          },
+          {
+            "num": 2,
+            "word": "give",
+            "pos": "v.",
+            "meaning": "to hand something to someone",
+            "example": "Dad gives me a tape measure.",
+            "hint": "Opp: take"
+          },
+          {
+            "num": 3,
+            "word": "sandpaper",
+            "pos": "n.",
+            "meaning": "rough paper used to smooth wood",
+            "example": "Rub the board with sandpaper.",
+            "hint": "Also: grit paper"
+          },
+          {
+            "num": 4,
+            "word": "dirty",
+            "pos": "adj.",
+            "meaning": "covered with dust or marks",
+            "example": "Wipe dirty sawdust off the table.",
+            "hint": "Opp: clean"
+          },
+          {
+            "num": 5,
+            "word": "rub",
+            "pos": "v.",
+            "meaning": "to move one thing back and forth on another",
+            "example": "Rub the wood until it feels nice.",
+            "hint": "Also: scrub"
+          },
+          {
+            "num": 6,
+            "word": "paint",
+            "pos": "n.",
+            "meaning": "colored liquid for surfaces",
+            "example": "Pick bright paint for the desk.",
+            "hint": "Also: color coat"
+          },
+          {
+            "num": 7,
+            "word": "off",
+            "pos": "adv.",
+            "meaning": "away from a surface",
+            "example": "Brush dust off the shelf.",
+            "hint": "Opp: on"
+          },
+          {
+            "num": 8,
+            "word": "brush",
+            "pos": "n.",
+            "meaning": "a tool with bristles for painting",
+            "example": "Dip a wide brush in paint.",
+            "hint": "Also: paint tool"
+          },
+          {
+            "num": 9,
+            "word": "finish",
+            "pos": "v.",
+            "meaning": "to complete a task",
+            "example": "Finish gluing the drawer last.",
+            "hint": "Opp: start"
+          },
+          {
+            "num": 10,
+            "word": "two times",
+            "pos": "phr.",
+            "meaning": "twice",
+            "example": "Coat the wood two times.",
+            "hint": "Also: twice"
+          },
+          {
+            "num": 11,
+            "word": "rainbow",
+            "pos": "n.",
+            "meaning": "an arc of colors in the sky",
+            "example": "Paint a rainbow on the front.",
+            "hint": "Also: color arc"
+          },
+          {
+            "num": 12,
+            "word": "special",
+            "pos": "adj.",
+            "meaning": "made with extra care",
+            "example": "A handmade desk is special.",
+            "hint": "Syn: unique"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "sand",
+            "type": "Paraphrase",
+            "context": "In A Desk for Me, <u>sand</u> helps us understand the main idea.",
+            "prompt": "What does <u>sand</u> mean?",
+            "choices": [
+              "to rub wood smooth with grit paper",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: smooth wood"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "give",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of A Desk for Me.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "rub",
+              "give",
+              "brush",
+              "rainbow"
+            ],
+            "ans": "B",
+            "clue": "Opp: take"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "sandpaper",
+            "type": "Synonym",
+            "context": "Readers use <u>sandpaper</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>sandpaper</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "rough paper used to smooth wood",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: grit paper"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "dirty",
+            "type": "Inference",
+            "context": "Notice how <u>dirty</u> matters in A Desk for Me.",
+            "prompt": "Why is <u>dirty</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "covered with dust or marks"
+            ],
+            "ans": "D",
+            "clue": "Opp: clean"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "rub",
+            "type": "Opposite",
+            "context": "Compare <u>rub</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>rub</u>?",
+            "choices": [
+              "to move one thing back and forth on another",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: scrub"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "paint",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "sand",
+              "finish",
+              "special",
+              "paint"
+            ],
+            "ans": "D",
+            "clue": "Also: color coat"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "off",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>off</u> right away.",
+            "prompt": "What is <u>off</u>?",
+            "choices": [
+              "away from a surface",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: on"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "brush",
+            "type": "Inference",
+            "context": "Think about what happens when <u>brush</u> takes place.",
+            "prompt": "What does <u>brush</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a tool with bristles for painting",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: paint tool"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "finish",
+            "type": "Direct",
+            "context": "In A Desk for Me, <u>finish</u> is a key topic.",
+            "prompt": "What is <u>finish</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to complete a task"
+            ],
+            "ans": "D",
+            "clue": "Opp: start"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "two times",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading A Desk for Me.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "two times",
+              "give",
+              "dirty",
+              "off"
+            ],
+            "ans": "A",
+            "clue": "Also: twice"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "rainbow",
+            "type": "Synonym",
+            "context": "Authors connect <u>rainbow</u> to the unit's facts.",
+            "prompt": "Another way to say <u>rainbow</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "an arc of colors in the sky",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: color arc"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "special",
+            "type": "Inference",
+            "context": "At the end of A Desk for Me, <u>special</u> makes sense.",
+            "prompt": "How does <u>special</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "made with extra care",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: unique"
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "id": "u05",
+        "logVol": "BR100-L3 U05",
+        "title": "A Forest Meeting",
+        "theme": "mint",
+        "intro": "Explore A Forest Meeting in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "sandal",
+            "pos": "n.",
+            "meaning": "an open summer shoe",
+            "example": "Wear sandals on warm trails.",
+            "hint": "Also: open shoe"
+          },
+          {
+            "num": 2,
+            "word": "world",
+            "pos": "n.",
+            "meaning": "the Earth and all its people",
+            "example": "Forests live all over the world.",
+            "hint": "Also: globe"
+          },
+          {
+            "num": 3,
+            "word": "light",
+            "pos": "adj.",
+            "meaning": "not heavy",
+            "example": "A light pack is easy to hike.",
+            "hint": "Opp: heavy"
+          },
+          {
+            "num": 4,
+            "word": "usually",
+            "pos": "adv.",
+            "meaning": "most of the time",
+            "example": "Birds usually sing at dawn.",
+            "hint": "Syn: often"
+          },
+          {
+            "num": 5,
+            "word": "raincoat",
+            "pos": "n.",
+            "meaning": "a waterproof coat for rain",
+            "example": "Zip your raincoat in showers.",
+            "hint": "Also: wet coat"
+          },
+          {
+            "num": 6,
+            "word": "sunny",
+            "pos": "adj.",
+            "meaning": "bright with sunlight",
+            "example": "Sunny mornings warm the woods.",
+            "hint": "Opp: cloudy"
+          },
+          {
+            "num": 7,
+            "word": "shiny",
+            "pos": "adj.",
+            "meaning": "bright and reflecting light",
+            "example": "Dew looks shiny on ferns.",
+            "hint": "Also: glossy"
+          },
+          {
+            "num": 8,
+            "word": "rain",
+            "pos": "v.",
+            "meaning": "for water to fall from clouds",
+            "example": "It can rain lightly in spring.",
+            "hint": "Also: shower"
+          },
+          {
+            "num": 9,
+            "word": "heavy",
+            "pos": "adj.",
+            "meaning": "weighing a lot",
+            "example": "Wet logs are too heavy to lift.",
+            "hint": "Opp: light"
+          },
+          {
+            "num": 10,
+            "word": "snowy",
+            "pos": "adj.",
+            "meaning": "covered with snow",
+            "example": "Snowy paths crunch underfoot.",
+            "hint": "Also: icy white"
+          },
+          {
+            "num": 11,
+            "word": "sweat",
+            "pos": "v.",
+            "meaning": "to release salty drops when hot",
+            "example": "Hikers sweat on steep hills.",
+            "hint": "Also: perspire"
+          },
+          {
+            "num": 12,
+            "word": "thick",
+            "pos": "adj.",
+            "meaning": "wide or dense from side to side",
+            "example": "Thick trunks shelter small owls.",
+            "hint": "Opp: thin"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "sandal",
+            "type": "Paraphrase",
+            "context": "In A Forest Meeting, <u>sandal</u> helps us understand the main idea.",
+            "prompt": "What does <u>sandal</u> mean?",
+            "choices": [
+              "an open summer shoe",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: open shoe"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "world",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of A Forest Meeting.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "raincoat",
+              "world",
+              "rain",
+              "sweat"
+            ],
+            "ans": "B",
+            "clue": "Also: globe"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "light",
+            "type": "Synonym",
+            "context": "Readers use <u>light</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>light</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "not heavy",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Opp: heavy"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "usually",
+            "type": "Inference",
+            "context": "Notice how <u>usually</u> matters in A Forest Meeting.",
+            "prompt": "Why is <u>usually</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "most of the time"
+            ],
+            "ans": "D",
+            "clue": "Syn: often"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "raincoat",
+            "type": "Opposite",
+            "context": "Compare <u>raincoat</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>raincoat</u>?",
+            "choices": [
+              "a waterproof coat for rain",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: wet coat"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "sunny",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "sandal",
+              "heavy",
+              "thick",
+              "sunny"
+            ],
+            "ans": "D",
+            "clue": "Opp: cloudy"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "shiny",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>shiny</u> right away.",
+            "prompt": "What is <u>shiny</u>?",
+            "choices": [
+              "bright and reflecting light",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: glossy"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "rain",
+            "type": "Inference",
+            "context": "Think about what happens when <u>rain</u> takes place.",
+            "prompt": "What does <u>rain</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "for water to fall from clouds",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: shower"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "heavy",
+            "type": "Direct",
+            "context": "In A Forest Meeting, <u>heavy</u> is a key topic.",
+            "prompt": "What is <u>heavy</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "weighing a lot"
+            ],
+            "ans": "D",
+            "clue": "Opp: light"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "snowy",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading A Forest Meeting.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "snowy",
+              "world",
+              "usually",
+              "shiny"
+            ],
+            "ans": "A",
+            "clue": "Also: icy white"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "sweat",
+            "type": "Synonym",
+            "context": "Authors connect <u>sweat</u> to the unit's facts.",
+            "prompt": "Another way to say <u>sweat</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to release salty drops when hot",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: perspire"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "thick",
+            "type": "Inference",
+            "context": "At the end of A Forest Meeting, <u>thick</u> makes sense.",
+            "prompt": "How does <u>thick</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "wide or dense from side to side",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: thin"
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "id": "u06",
+        "logVol": "BR100-L3 U06",
+        "title": "Saying Hello",
+        "theme": "sky",
+        "intro": "Explore Saying Hello in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "kiss",
+            "pos": "v.",
+            "meaning": "to touch gently with lips",
+            "example": "Parents kiss cheeks goodnight.",
+            "hint": "Also: peck"
+          },
+          {
+            "num": 2,
+            "word": "live",
+            "pos": "v.",
+            "meaning": "to make a home in a place",
+            "example": "Friends live in many cities.",
+            "hint": "Also: reside"
+          },
+          {
+            "num": 3,
+            "word": "cheek",
+            "pos": "n.",
+            "meaning": "the side of your face",
+            "example": "A warm smile lifts your cheeks.",
+            "hint": "Also: face side"
+          },
+          {
+            "num": 4,
+            "word": "place",
+            "pos": "n.",
+            "meaning": "a spot or country",
+            "example": "Every place has greetings.",
+            "hint": "Also: location"
+          },
+          {
+            "num": 5,
+            "word": "press",
+            "pos": "v.",
+            "meaning": "to push firmly",
+            "example": "Press hands together to greet.",
+            "hint": "Syn: push"
+          },
+          {
+            "num": 6,
+            "word": "excited",
+            "pos": "adj.",
+            "meaning": "full of happy energy",
+            "example": "Kids feel excited to see cousins.",
+            "hint": "Syn: thrilled"
+          },
+          {
+            "num": 7,
+            "word": "shake",
+            "pos": "v.",
+            "meaning": "to move hands up and down in greeting",
+            "example": "Shake hands with a polite smile.",
+            "hint": "Also: clasp"
+          },
+          {
+            "num": 8,
+            "word": "last",
+            "pos": "adj.",
+            "meaning": "at the end of a line",
+            "example": "The last guest waves goodbye.",
+            "hint": "Opp: first"
+          },
+          {
+            "num": 9,
+            "word": "hug",
+            "pos": "v.",
+            "meaning": "to wrap arms around someone",
+            "example": "Give Grandma a big hug.",
+            "hint": "Also: embrace"
+          },
+          {
+            "num": 10,
+            "word": "love",
+            "pos": "v.",
+            "meaning": "to care deeply for someone",
+            "example": "Families love sharing stories.",
+            "hint": "Also: adore"
+          },
+          {
+            "num": 11,
+            "word": "bow",
+            "pos": "v.",
+            "meaning": "to bend the upper body forward",
+            "example": "People bow to show respect.",
+            "hint": "Also: bend forward"
+          },
+          {
+            "num": 12,
+            "word": "way",
+            "pos": "n.",
+            "meaning": "a method or custom",
+            "example": "Waving is a friendly way to say hi.",
+            "hint": "Also: custom"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "kiss",
+            "type": "Paraphrase",
+            "context": "In Saying Hello, <u>kiss</u> helps us understand the main idea.",
+            "prompt": "What does <u>kiss</u> mean?",
+            "choices": [
+              "to touch gently with lips",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: peck"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "live",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Saying Hello.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "press",
+              "live",
+              "last",
+              "bow"
+            ],
+            "ans": "B",
+            "clue": "Also: reside"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "cheek",
+            "type": "Synonym",
+            "context": "Readers use <u>cheek</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>cheek</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "the side of your face",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: face side"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "place",
+            "type": "Inference",
+            "context": "Notice how <u>place</u> matters in Saying Hello.",
+            "prompt": "Why is <u>place</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a spot or country"
+            ],
+            "ans": "D",
+            "clue": "Also: location"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "press",
+            "type": "Opposite",
+            "context": "Compare <u>press</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>press</u>?",
+            "choices": [
+              "to push firmly",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Syn: push"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "excited",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "kiss",
+              "hug",
+              "way",
+              "excited"
+            ],
+            "ans": "D",
+            "clue": "Syn: thrilled"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "shake",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>shake</u> right away.",
+            "prompt": "What is <u>shake</u>?",
+            "choices": [
+              "to move hands up and down in greeting",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: clasp"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "last",
+            "type": "Inference",
+            "context": "Think about what happens when <u>last</u> takes place.",
+            "prompt": "What does <u>last</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "at the end of a line",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: first"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "hug",
+            "type": "Direct",
+            "context": "In Saying Hello, <u>hug</u> is a key topic.",
+            "prompt": "What is <u>hug</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to wrap arms around someone"
+            ],
+            "ans": "D",
+            "clue": "Also: embrace"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "love",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Saying Hello.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "love",
+              "live",
+              "place",
+              "shake"
+            ],
+            "ans": "A",
+            "clue": "Also: adore"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "bow",
+            "type": "Synonym",
+            "context": "Authors connect <u>bow</u> to the unit's facts.",
+            "prompt": "Another way to say <u>bow</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to bend the upper body forward",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: bend forward"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "way",
+            "type": "Inference",
+            "context": "At the end of Saying Hello, <u>way</u> makes sense.",
+            "prompt": "How does <u>way</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a method or custom",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: custom"
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "id": "u07",
+        "logVol": "BR100-L3 U07",
+        "title": "New Painting",
+        "theme": "peach",
+        "intro": "Explore New Painting in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "favorite",
+            "pos": "adj.",
+            "meaning": "liked most of all",
+            "example": "Blue is my favorite watercolor.",
+            "hint": "Also: top choice"
+          },
+          {
+            "num": 2,
+            "word": "special",
+            "pos": "adj.",
+            "meaning": "meaningful or unusual",
+            "example": "This painting is a special gift.",
+            "hint": "Syn: unique"
+          },
+          {
+            "num": 3,
+            "word": "painting",
+            "pos": "n.",
+            "meaning": "a picture made with paint",
+            "example": "Hang the painting on the wall.",
+            "hint": "Also: artwork"
+          },
+          {
+            "num": 4,
+            "word": "paper",
+            "pos": "n.",
+            "meaning": "thin sheets for drawing",
+            "example": "Tape thick paper to the board.",
+            "hint": "Also: sheet"
+          },
+          {
+            "num": 5,
+            "word": "brush",
+            "pos": "n.",
+            "meaning": "a tool with bristles",
+            "example": "Rinse the brush in clean water.",
+            "hint": "Also: paint tool"
+          },
+          {
+            "num": 6,
+            "word": "wet",
+            "pos": "adj.",
+            "meaning": "covered with water",
+            "example": "Wait until wet paint dries.",
+            "hint": "Opp: dry"
+          },
+          {
+            "num": 7,
+            "word": "glass",
+            "pos": "n.",
+            "meaning": "clear hard material",
+            "example": "Water sits in a glass jar.",
+            "hint": "Also: clear jar"
+          },
+          {
+            "num": 8,
+            "word": "mountain",
+            "pos": "n.",
+            "meaning": "a very high rocky peak",
+            "example": "Sketch a snowy mountain first.",
+            "hint": "Also: peak"
+          },
+          {
+            "num": 9,
+            "word": "push",
+            "pos": "v.",
+            "meaning": "to press away from you",
+            "example": "Push the drawer open gently.",
+            "hint": "Opp: pull"
+          },
+          {
+            "num": 10,
+            "word": "a piece of",
+            "pos": "phr.",
+            "meaning": "one part or slice of something",
+            "example": "Cut a piece of card stock.",
+            "hint": "Also: part of"
+          },
+          {
+            "num": 11,
+            "word": "pull",
+            "pos": "v.",
+            "meaning": "to draw toward you",
+            "example": "Pull the tape off slowly.",
+            "hint": "Opp: push"
+          },
+          {
+            "num": 12,
+            "word": "look at",
+            "pos": "phr.",
+            "meaning": "to direct your eyes toward",
+            "example": "Look at the colors together.",
+            "hint": "Also: view"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "favorite",
+            "type": "Paraphrase",
+            "context": "In New Painting, <u>favorite</u> helps us understand the main idea.",
+            "prompt": "What does <u>favorite</u> mean?",
+            "choices": [
+              "liked most of all",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: top choice"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "special",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of New Painting.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "brush",
+              "special",
+              "mountain",
+              "pull"
+            ],
+            "ans": "B",
+            "clue": "Syn: unique"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "painting",
+            "type": "Synonym",
+            "context": "Readers use <u>painting</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>painting</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a picture made with paint",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: artwork"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "paper",
+            "type": "Inference",
+            "context": "Notice how <u>paper</u> matters in New Painting.",
+            "prompt": "Why is <u>paper</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "thin sheets for drawing"
+            ],
+            "ans": "D",
+            "clue": "Also: sheet"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "brush",
+            "type": "Opposite",
+            "context": "Compare <u>brush</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>brush</u>?",
+            "choices": [
+              "a tool with bristles",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: paint tool"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "wet",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "favorite",
+              "push",
+              "look at",
+              "wet"
+            ],
+            "ans": "D",
+            "clue": "Opp: dry"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "glass",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>glass</u> right away.",
+            "prompt": "What is <u>glass</u>?",
+            "choices": [
+              "clear hard material",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: clear jar"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "mountain",
+            "type": "Inference",
+            "context": "Think about what happens when <u>mountain</u> takes place.",
+            "prompt": "What does <u>mountain</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a very high rocky peak",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: peak"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "push",
+            "type": "Direct",
+            "context": "In New Painting, <u>push</u> is a key topic.",
+            "prompt": "What is <u>push</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to press away from you"
+            ],
+            "ans": "D",
+            "clue": "Opp: pull"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "a piece of",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading New Painting.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "a piece of",
+              "special",
+              "paper",
+              "glass"
+            ],
+            "ans": "A",
+            "clue": "Also: part of"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "pull",
+            "type": "Synonym",
+            "context": "Authors connect <u>pull</u> to the unit's facts.",
+            "prompt": "Another way to say <u>pull</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to draw toward you",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Opp: push"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "look at",
+            "type": "Inference",
+            "context": "At the end of New Painting, <u>look at</u> makes sense.",
+            "prompt": "How does <u>look at</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to direct your eyes toward",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: view"
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "id": "u08",
+        "logVol": "BR100-L3 U08",
+        "title": "Fun Party",
+        "theme": "lavender",
+        "intro": "Explore Fun Party in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "lock",
+            "pos": "v.",
+            "meaning": "to fasten with a key or latch",
+            "example": "Don't lock kids out of the room.",
+            "hint": "Opp: unlock"
+          },
+          {
+            "num": 2,
+            "word": "pajama party",
+            "pos": "n.",
+            "meaning": "a sleepover wearing pajamas",
+            "example": "We brought pillows to the pajama party.",
+            "hint": "Also: sleepover"
+          },
+          {
+            "num": 3,
+            "word": "giggle",
+            "pos": "v.",
+            "meaning": "to laugh in light quick bursts",
+            "example": "Friends giggle during silly games.",
+            "hint": "Also: titter"
+          },
+          {
+            "num": 4,
+            "word": "happen",
+            "pos": "v.",
+            "meaning": "to take place",
+            "example": "Fun surprises happen all night.",
+            "hint": "Syn: occur"
+          },
+          {
+            "num": 5,
+            "word": "popcorn",
+            "pos": "n.",
+            "meaning": "puffed corn kernels as a snack",
+            "example": "Share warm popcorn in a bowl.",
+            "hint": "Also: snack"
+          },
+          {
+            "num": 6,
+            "word": "jump up",
+            "pos": "phr.",
+            "meaning": "to leap onto your feet fast",
+            "example": "Kids jump up when music starts.",
+            "hint": "Also: leap up"
+          },
+          {
+            "num": 7,
+            "word": "cartoon",
+            "pos": "n.",
+            "meaning": "an animated show or comic",
+            "example": "Watch one funny cartoon together.",
+            "hint": "Also: animation"
+          },
+          {
+            "num": 8,
+            "word": "hungry",
+            "pos": "adj.",
+            "meaning": "needing food",
+            "example": "Games make everyone hungry.",
+            "hint": "Opp: full"
+          },
+          {
+            "num": 9,
+            "word": "pillow",
+            "pos": "n.",
+            "meaning": "a soft cushion for resting heads",
+            "example": "Toss a pillow for a cushion fort.",
+            "hint": "Also: cushion"
+          },
+          {
+            "num": 10,
+            "word": "soft",
+            "pos": "adj.",
+            "meaning": "fluffy and gentle to touch",
+            "example": "Soft blankets keep us warm.",
+            "hint": "Opp: hard"
+          },
+          {
+            "num": 11,
+            "word": "watch",
+            "pos": "v.",
+            "meaning": "to look at for a time",
+            "example": "Watch the movie with blankets.",
+            "hint": "Also: view"
+          },
+          {
+            "num": 12,
+            "word": "hurt",
+            "pos": "v.",
+            "meaning": "to cause pain or upset feelings",
+            "example": "Play gently so no one gets hurt.",
+            "hint": "Syn: injure"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "lock",
+            "type": "Paraphrase",
+            "context": "In Fun Party, <u>lock</u> helps us understand the main idea.",
+            "prompt": "What does <u>lock</u> mean?",
+            "choices": [
+              "to fasten with a key or latch",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Opp: unlock"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "pajama party",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Fun Party.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "popcorn",
+              "pajama party",
+              "hungry",
+              "watch"
+            ],
+            "ans": "B",
+            "clue": "Also: sleepover"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "giggle",
+            "type": "Synonym",
+            "context": "Readers use <u>giggle</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>giggle</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "to laugh in light quick bursts",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: titter"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "happen",
+            "type": "Inference",
+            "context": "Notice how <u>happen</u> matters in Fun Party.",
+            "prompt": "Why is <u>happen</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to take place"
+            ],
+            "ans": "D",
+            "clue": "Syn: occur"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "popcorn",
+            "type": "Opposite",
+            "context": "Compare <u>popcorn</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>popcorn</u>?",
+            "choices": [
+              "puffed corn kernels as a snack",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: snack"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "jump up",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "lock",
+              "pillow",
+              "hurt",
+              "jump up"
+            ],
+            "ans": "D",
+            "clue": "Also: leap up"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "cartoon",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>cartoon</u> right away.",
+            "prompt": "What is <u>cartoon</u>?",
+            "choices": [
+              "an animated show or comic",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: animation"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "hungry",
+            "type": "Inference",
+            "context": "Think about what happens when <u>hungry</u> takes place.",
+            "prompt": "What does <u>hungry</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "needing food",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: full"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "pillow",
+            "type": "Direct",
+            "context": "In Fun Party, <u>pillow</u> is a key topic.",
+            "prompt": "What is <u>pillow</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a soft cushion for resting heads"
+            ],
+            "ans": "D",
+            "clue": "Also: cushion"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "soft",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Fun Party.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "soft",
+              "pajama party",
+              "happen",
+              "cartoon"
+            ],
+            "ans": "A",
+            "clue": "Opp: hard"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "watch",
+            "type": "Synonym",
+            "context": "Authors connect <u>watch</u> to the unit's facts.",
+            "prompt": "Another way to say <u>watch</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to look at for a time",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: view"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "hurt",
+            "type": "Inference",
+            "context": "At the end of Fun Party, <u>hurt</u> makes sense.",
+            "prompt": "How does <u>hurt</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to cause pain or upset feelings",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: injure"
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "id": "u09",
+        "logVol": "BR100-L3 U09",
+        "title": "What Do You See?",
+        "theme": "mint",
+        "intro": "Explore What Do You See? in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "star",
+            "pos": "n.",
+            "meaning": "a shining light in the night sky",
+            "example": "Count stars above the camp.",
+            "hint": "Also: sky light"
+          },
+          {
+            "num": 2,
+            "word": "season",
+            "pos": "n.",
+            "meaning": "one of four parts of the year",
+            "example": "Summer nights feel warm.",
+            "hint": "Also: time of year"
+          },
+          {
+            "num": 3,
+            "word": "hunter",
+            "pos": "n.",
+            "meaning": "a person who tracks animals",
+            "example": "A story hunter looks for clues.",
+            "hint": "Also: tracker"
+          },
+          {
+            "num": 4,
+            "word": "winter",
+            "pos": "n.",
+            "meaning": "the coldest season",
+            "example": "Frost sparkles in winter.",
+            "hint": "Also: cold season"
+          },
+          {
+            "num": 5,
+            "word": "sword",
+            "pos": "n.",
+            "meaning": "a long blade in tales",
+            "example": "A knight holds a shiny sword.",
+            "hint": "Also: blade"
+          },
+          {
+            "num": 6,
+            "word": "large",
+            "pos": "adj.",
+            "meaning": "big in size",
+            "example": "A large tent fits four kids.",
+            "hint": "Syn: big"
+          },
+          {
+            "num": 7,
+            "word": "bow",
+            "pos": "n.",
+            "meaning": "a curved tool that shoots arrows",
+            "example": "The archer carries a wooden bow.",
+            "hint": "Also: archery tool"
+          },
+          {
+            "num": 8,
+            "word": "strange",
+            "pos": "adj.",
+            "meaning": "unusual or mysterious",
+            "example": "A strange glow lit the ridge.",
+            "hint": "Syn: odd"
+          },
+          {
+            "num": 9,
+            "word": "arrow",
+            "pos": "n.",
+            "meaning": "a pointed shaft shot from a bow",
+            "example": "Keep arrows safely in a case.",
+            "hint": "Also: shaft"
+          },
+          {
+            "num": 10,
+            "word": "summer",
+            "pos": "n.",
+            "meaning": "the warmest season",
+            "example": "Campfires glow in summer.",
+            "hint": "Opp: winter"
+          },
+          {
+            "num": 11,
+            "word": "look up",
+            "pos": "phr.",
+            "meaning": "to raise eyes toward the sky",
+            "example": "Look up to spot birds.",
+            "hint": "Also: gaze up"
+          },
+          {
+            "num": 12,
+            "word": "wing",
+            "pos": "n.",
+            "meaning": "a limb used for flying",
+            "example": "Owls spread wide wings.",
+            "hint": "Also: flyer limb"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "star",
+            "type": "Paraphrase",
+            "context": "In What Do You See?, <u>star</u> helps us understand the main idea.",
+            "prompt": "What does <u>star</u> mean?",
+            "choices": [
+              "a shining light in the night sky",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: sky light"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "season",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of What Do You See?.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "sword",
+              "season",
+              "strange",
+              "look up"
+            ],
+            "ans": "B",
+            "clue": "Also: time of year"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "hunter",
+            "type": "Synonym",
+            "context": "Readers use <u>hunter</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>hunter</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a person who tracks animals",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: tracker"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "winter",
+            "type": "Inference",
+            "context": "Notice how <u>winter</u> matters in What Do You See?.",
+            "prompt": "Why is <u>winter</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "the coldest season"
+            ],
+            "ans": "D",
+            "clue": "Also: cold season"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "sword",
+            "type": "Opposite",
+            "context": "Compare <u>sword</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>sword</u>?",
+            "choices": [
+              "a long blade in tales",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: blade"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "large",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "star",
+              "arrow",
+              "wing",
+              "large"
+            ],
+            "ans": "D",
+            "clue": "Syn: big"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "bow",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>bow</u> right away.",
+            "prompt": "What is <u>bow</u>?",
+            "choices": [
+              "a curved tool that shoots arrows",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: archery tool"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "strange",
+            "type": "Inference",
+            "context": "Think about what happens when <u>strange</u> takes place.",
+            "prompt": "What does <u>strange</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "unusual or mysterious",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Syn: odd"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "arrow",
+            "type": "Direct",
+            "context": "In What Do You See?, <u>arrow</u> is a key topic.",
+            "prompt": "What is <u>arrow</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a pointed shaft shot from a bow"
+            ],
+            "ans": "D",
+            "clue": "Also: shaft"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "summer",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading What Do You See?.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "summer",
+              "season",
+              "winter",
+              "bow"
+            ],
+            "ans": "A",
+            "clue": "Opp: winter"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "look up",
+            "type": "Synonym",
+            "context": "Authors connect <u>look up</u> to the unit's facts.",
+            "prompt": "Another way to say <u>look up</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to raise eyes toward the sky",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: gaze up"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "wing",
+            "type": "Inference",
+            "context": "At the end of What Do You See?, <u>wing</u> makes sense.",
+            "prompt": "How does <u>wing</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "a limb used for flying",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: flyer limb"
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "id": "u10",
+        "logVol": "BR100-L3 U10",
+        "title": "To Family Flying",
+        "theme": "sky",
+        "intro": "Explore To Family Flying in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "oval",
+            "pos": "adj.",
+            "meaning": "shaped like an egg",
+            "example": "An oval balloon floats upward.",
+            "hint": "Also: egg-shaped"
+          },
+          {
+            "num": 2,
+            "word": "fly",
+            "pos": "v.",
+            "meaning": "to move through the air",
+            "example": "Kites fly high in the breeze.",
+            "hint": "Also: soar"
+          },
+          {
+            "num": 3,
+            "word": "rectangle",
+            "pos": "n.",
+            "meaning": "a four-sided shape with right corners",
+            "example": "A flag is a rectangle.",
+            "hint": "Also: 4-side shape"
+          },
+          {
+            "num": 4,
+            "word": "high",
+            "pos": "adj.",
+            "meaning": "far above the ground",
+            "example": "Clouds drift high above.",
+            "hint": "Opp: low"
+          },
+          {
+            "num": 5,
+            "word": "side",
+            "pos": "n.",
+            "meaning": "an edge or surface of a shape",
+            "example": "Count each side of the box.",
+            "hint": "Also: edge"
+          },
+          {
+            "num": 6,
+            "word": "bee",
+            "pos": "n.",
+            "meaning": "a buzzing flying insect",
+            "example": "A bee visits clover flowers.",
+            "hint": "Group: insect"
+          },
+          {
+            "num": 7,
+            "word": "bottom",
+            "pos": "n.",
+            "meaning": "the lowest part",
+            "example": "Tie the string at the bottom.",
+            "hint": "Opp: top"
+          },
+          {
+            "num": 8,
+            "word": "pyramid",
+            "pos": "n.",
+            "meaning": "a pointed shape with flat sides",
+            "example": "Draw a pyramid in your book.",
+            "hint": "Also: 3D shape"
+          },
+          {
+            "num": 9,
+            "word": "wheel",
+            "pos": "n.",
+            "meaning": "a round rolling part",
+            "example": "Toy gliders have tiny wheels.",
+            "hint": "Also: disc"
+          },
+          {
+            "num": 10,
+            "word": "triangle",
+            "pos": "n.",
+            "meaning": "a three-sided shape",
+            "example": "Fold a paper triangle.",
+            "hint": "Also: 3-side shape"
+          },
+          {
+            "num": 11,
+            "word": "crash",
+            "pos": "v.",
+            "meaning": "to hit something with a bang",
+            "example": "Soft foam stops toy crashes.",
+            "hint": "Also: collide"
+          },
+          {
+            "num": 12,
+            "word": "fall down",
+            "pos": "phr.",
+            "meaning": "to drop to the ground",
+            "example": "Paper planes fall down gently.",
+            "hint": "Also: drop"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "oval",
+            "type": "Paraphrase",
+            "context": "In To Family Flying, <u>oval</u> helps us understand the main idea.",
+            "prompt": "What does <u>oval</u> mean?",
+            "choices": [
+              "shaped like an egg",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: egg-shaped"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "fly",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of To Family Flying.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "side",
+              "fly",
+              "pyramid",
+              "crash"
+            ],
+            "ans": "B",
+            "clue": "Also: soar"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "rectangle",
+            "type": "Synonym",
+            "context": "Readers use <u>rectangle</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>rectangle</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a four-sided shape with right corners",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: 4-side shape"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "high",
+            "type": "Inference",
+            "context": "Notice how <u>high</u> matters in To Family Flying.",
+            "prompt": "Why is <u>high</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "far above the ground"
+            ],
+            "ans": "D",
+            "clue": "Opp: low"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "side",
+            "type": "Opposite",
+            "context": "Compare <u>side</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>side</u>?",
+            "choices": [
+              "an edge or surface of a shape",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: edge"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "bee",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "oval",
+              "wheel",
+              "fall down",
+              "bee"
+            ],
+            "ans": "D",
+            "clue": "Group: insect"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "bottom",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>bottom</u> right away.",
+            "prompt": "What is <u>bottom</u>?",
+            "choices": [
+              "the lowest part",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: top"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "pyramid",
+            "type": "Inference",
+            "context": "Think about what happens when <u>pyramid</u> takes place.",
+            "prompt": "What does <u>pyramid</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a pointed shape with flat sides",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: 3D shape"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "wheel",
+            "type": "Direct",
+            "context": "In To Family Flying, <u>wheel</u> is a key topic.",
+            "prompt": "What is <u>wheel</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a round rolling part"
+            ],
+            "ans": "D",
+            "clue": "Also: disc"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "triangle",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading To Family Flying.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "triangle",
+              "fly",
+              "high",
+              "bottom"
+            ],
+            "ans": "A",
+            "clue": "Also: 3-side shape"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "crash",
+            "type": "Synonym",
+            "context": "Authors connect <u>crash</u> to the unit's facts.",
+            "prompt": "Another way to say <u>crash</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to hit something with a bang",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: collide"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "fall down",
+            "type": "Inference",
+            "context": "At the end of To Family Flying, <u>fall down</u> makes sense.",
+            "prompt": "How does <u>fall down</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "to drop to the ground",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Also: drop"
+          }
+        ]
+      },
+      {
+        "num": 11,
+        "id": "u11",
+        "logVol": "BR100-L3 U11",
+        "title": "Click, Click, Snap!",
+        "theme": "peach",
+        "intro": "Explore Click, Click, Snap! in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "take a picture",
+            "pos": "phr.",
+            "meaning": "to capture a photo with a camera",
+            "example": "Take a picture by the statue.",
+            "hint": "Also: snap photo"
+          },
+          {
+            "num": 2,
+            "word": "travel",
+            "pos": "v.",
+            "meaning": "to go on trips to new places",
+            "example": "Families travel to see landmarks.",
+            "hint": "Also: journey"
+          },
+          {
+            "num": 3,
+            "word": "torch",
+            "pos": "n.",
+            "meaning": "a glowing flame held aloft",
+            "example": "The statue holds a torch.",
+            "hint": "Also: flame"
+          },
+          {
+            "num": 4,
+            "word": "Sphinx",
+            "pos": "n.",
+            "meaning": "a stone statue with lion body and human head",
+            "example": "Photos show the Sphinx in Egypt.",
+            "hint": "Also: monument"
+          },
+          {
+            "num": 5,
+            "word": "crown",
+            "pos": "n.",
+            "meaning": "a royal headpiece with spikes",
+            "example": "Lady Liberty wears a crown.",
+            "hint": "Also: royal hat"
+          },
+          {
+            "num": 6,
+            "word": "click",
+            "pos": "v.",
+            "meaning": "to press a shutter button",
+            "example": "Click the camera to save memories.",
+            "hint": "Also: snap"
+          },
+          {
+            "num": 7,
+            "word": "pose",
+            "pos": "v.",
+            "meaning": "to hold a position for a photo",
+            "example": "Pose together on the steps.",
+            "hint": "Also: strike pose"
+          },
+          {
+            "num": 8,
+            "word": "Statue of Liberty",
+            "pos": "n.",
+            "meaning": "a famous green statue in New York",
+            "example": "Boats pass the Statue of Liberty.",
+            "hint": "Also: landmark"
+          },
+          {
+            "num": 9,
+            "word": "sharp",
+            "pos": "adj.",
+            "meaning": "having a fine edge or point",
+            "example": "Carved lines look sharp in light.",
+            "hint": "Opp: dull"
+          },
+          {
+            "num": 10,
+            "word": "in front of",
+            "pos": "phr.",
+            "meaning": "ahead of or facing",
+            "example": "Stand in front of the gate.",
+            "hint": "Opp: behind"
+          },
+          {
+            "num": 11,
+            "word": "action",
+            "pos": "n.",
+            "meaning": "movement or deeds",
+            "example": "Action shots show people walking.",
+            "hint": "Also: movement"
+          },
+          {
+            "num": 12,
+            "word": "together",
+            "pos": "adv.",
+            "meaning": "with each other in one group",
+            "example": "Smile together for the album.",
+            "hint": "Opp: apart"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "take a picture",
+            "type": "Paraphrase",
+            "context": "In Click, Click, Snap!, <u>take a picture</u> helps us understand the main idea.",
+            "prompt": "What does <u>take a picture</u> mean?",
+            "choices": [
+              "to capture a photo with a camera",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: snap photo"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "travel",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Click, Click, Snap!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "crown",
+              "travel",
+              "Statue of Liberty",
+              "action"
+            ],
+            "ans": "B",
+            "clue": "Also: journey"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "torch",
+            "type": "Synonym",
+            "context": "Readers use <u>torch</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>torch</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a glowing flame held aloft",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: flame"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "Sphinx",
+            "type": "Inference",
+            "context": "Notice how <u>Sphinx</u> matters in Click, Click, Snap!.",
+            "prompt": "Why is <u>Sphinx</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a stone statue with lion body and human head"
+            ],
+            "ans": "D",
+            "clue": "Also: monument"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "crown",
+            "type": "Opposite",
+            "context": "Compare <u>crown</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>crown</u>?",
+            "choices": [
+              "a royal headpiece with spikes",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: royal hat"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "click",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "take a picture",
+              "sharp",
+              "together",
+              "click"
+            ],
+            "ans": "D",
+            "clue": "Also: snap"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "pose",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>pose</u> right away.",
+            "prompt": "What is <u>pose</u>?",
+            "choices": [
+              "to hold a position for a photo",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: strike pose"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "Statue of Liberty",
+            "type": "Inference",
+            "context": "Think about what happens when <u>Statue of Liberty</u> takes place.",
+            "prompt": "What does <u>Statue of Liberty</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "a famous green statue in New York",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: landmark"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "sharp",
+            "type": "Direct",
+            "context": "In Click, Click, Snap!, <u>sharp</u> is a key topic.",
+            "prompt": "What is <u>sharp</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "having a fine edge or point"
+            ],
+            "ans": "D",
+            "clue": "Opp: dull"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "in front of",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Click, Click, Snap!.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "in front of",
+              "travel",
+              "Sphinx",
+              "pose"
+            ],
+            "ans": "A",
+            "clue": "Opp: behind"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "action",
+            "type": "Synonym",
+            "context": "Authors connect <u>action</u> to the unit's facts.",
+            "prompt": "Another way to say <u>action</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "movement or deeds",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: movement"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "together",
+            "type": "Inference",
+            "context": "At the end of Click, Click, Snap!, <u>together</u> makes sense.",
+            "prompt": "How does <u>together</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "with each other in one group",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: apart"
+          }
+        ]
+      },
+      {
+        "num": 12,
+        "id": "u12",
+        "logVol": "BR100-L3 U12",
+        "title": "In the Year...",
+        "theme": "lavender",
+        "intro": "Explore In the Year... in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "homework",
+            "pos": "n.",
+            "meaning": "schoolwork done at home",
+            "example": "Finish homework before space games.",
+            "hint": "Also: assignments"
+          },
+          {
+            "num": 2,
+            "word": "first",
+            "pos": "adj.",
+            "meaning": "number one in order",
+            "example": "The first rover landed safely.",
+            "hint": "Opp: last"
+          },
+          {
+            "num": 3,
+            "word": "future",
+            "pos": "n.",
+            "meaning": "time ahead of us",
+            "example": "Future trips may visit Mars.",
+            "hint": "Opp: past"
+          },
+          {
+            "num": 4,
+            "word": "live",
+            "pos": "v.",
+            "meaning": "to stay in a home or place",
+            "example": "Will people live in space domes?",
+            "hint": "Also: reside"
+          },
+          {
+            "num": 5,
+            "word": "January",
+            "pos": "n.",
+            "meaning": "the first month of the year",
+            "example": "Winter skies are clear in January.",
+            "hint": "Also: month 1"
+          },
+          {
+            "num": 6,
+            "word": "under",
+            "pos": "pre.",
+            "meaning": "below something",
+            "example": "Labs can sit under ice.",
+            "hint": "Opp: over"
+          },
+          {
+            "num": 7,
+            "word": "space",
+            "pos": "n.",
+            "meaning": "the area beyond Earth's air",
+            "example": "Rockets zoom into space.",
+            "hint": "Also: cosmos"
+          },
+          {
+            "num": 8,
+            "word": "same",
+            "pos": "adj.",
+            "meaning": "alike in every way",
+            "example": "Both twins wore the same suit.",
+            "hint": "Opp: different"
+          },
+          {
+            "num": 9,
+            "word": "end",
+            "pos": "v.",
+            "meaning": "to come to a finish",
+            "example": "The story ends with a star.",
+            "hint": "Opp: start"
+          },
+          {
+            "num": 10,
+            "word": "last",
+            "pos": "adj.",
+            "meaning": "final in order",
+            "example": "Turn to the last page.",
+            "hint": "Opp: first"
+          },
+          {
+            "num": 11,
+            "word": "alien",
+            "pos": "n.",
+            "meaning": "a pretend creature from space",
+            "example": "Cartoons draw friendly aliens.",
+            "hint": "Also: sci-fi being"
+          },
+          {
+            "num": 12,
+            "word": "interesting",
+            "pos": "adj.",
+            "meaning": "holding your attention",
+            "example": "Space facts are interesting.",
+            "hint": "Syn: fascinating"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "homework",
+            "type": "Paraphrase",
+            "context": "In In the Year..., <u>homework</u> helps us understand the main idea.",
+            "prompt": "What does <u>homework</u> mean?",
+            "choices": [
+              "schoolwork done at home",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: assignments"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "first",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of In the Year....",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "January",
+              "first",
+              "same",
+              "alien"
+            ],
+            "ans": "B",
+            "clue": "Opp: last"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "future",
+            "type": "Synonym",
+            "context": "Readers use <u>future</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>future</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "time ahead of us",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Opp: past"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "live",
+            "type": "Inference",
+            "context": "Notice how <u>live</u> matters in In the Year....",
+            "prompt": "Why is <u>live</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to stay in a home or place"
+            ],
+            "ans": "D",
+            "clue": "Also: reside"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "January",
+            "type": "Opposite",
+            "context": "Compare <u>January</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>January</u>?",
+            "choices": [
+              "the first month of the year",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: month 1"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "under",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "homework",
+              "end",
+              "interesting",
+              "under"
+            ],
+            "ans": "D",
+            "clue": "Opp: over"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "space",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>space</u> right away.",
+            "prompt": "What is <u>space</u>?",
+            "choices": [
+              "the area beyond Earth's air",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: cosmos"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "same",
+            "type": "Inference",
+            "context": "Think about what happens when <u>same</u> takes place.",
+            "prompt": "What does <u>same</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "alike in every way",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: different"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "end",
+            "type": "Direct",
+            "context": "In In the Year..., <u>end</u> is a key topic.",
+            "prompt": "What is <u>end</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to come to a finish"
+            ],
+            "ans": "D",
+            "clue": "Opp: start"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "last",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading In the Year....",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "last",
+              "first",
+              "live",
+              "space"
+            ],
+            "ans": "A",
+            "clue": "Opp: first"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "alien",
+            "type": "Synonym",
+            "context": "Authors connect <u>alien</u> to the unit's facts.",
+            "prompt": "Another way to say <u>alien</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a pretend creature from space",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: sci-fi being"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "interesting",
+            "type": "Inference",
+            "context": "At the end of In the Year..., <u>interesting</u> makes sense.",
+            "prompt": "How does <u>interesting</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "holding your attention",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: fascinating"
+          }
+        ]
+      },
+      {
+        "num": 13,
+        "id": "u13",
+        "logVol": "BR100-L3 U13",
+        "title": "A Paper Dog",
+        "theme": "mint",
+        "intro": "Explore A Paper Dog in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "square",
+            "pos": "adj.",
+            "meaning": "having four equal sides and corners",
+            "example": "Start with a square sheet.",
+            "hint": "Also: 4-equal shape"
+          },
+          {
+            "num": 2,
+            "word": "spot",
+            "pos": "n.",
+            "meaning": "a small round mark",
+            "example": "Glue black spots on the ears.",
+            "hint": "Also: dot"
+          },
+          {
+            "num": 3,
+            "word": "need",
+            "pos": "v.",
+            "meaning": "to require something",
+            "example": "You need scissors and glue.",
+            "hint": "Also: require"
+          },
+          {
+            "num": 4,
+            "word": "finger",
+            "pos": "n.",
+            "meaning": "a digit on your hand",
+            "example": "Crease folds with your finger.",
+            "hint": "Also: hand digit"
+          },
+          {
+            "num": 5,
+            "word": "fold",
+            "pos": "v.",
+            "meaning": "to bend paper over itself",
+            "example": "Fold the square into a triangle.",
+            "hint": "Opp: unfold"
+          },
+          {
+            "num": 6,
+            "word": "again",
+            "pos": "adv.",
+            "meaning": "one more time",
+            "example": "Fold the flap again neatly.",
+            "hint": "Also: once more"
+          },
+          {
+            "num": 7,
+            "word": "corner",
+            "pos": "n.",
+            "meaning": "where two edges meet",
+            "example": "Bring the top corner down.",
+            "hint": "Also: tip"
+          },
+          {
+            "num": 8,
+            "word": "unfold",
+            "pos": "v.",
+            "meaning": "to open something that was folded",
+            "example": "Unfold to check the crease.",
+            "hint": "Opp: fold"
+          },
+          {
+            "num": 9,
+            "word": "bottom",
+            "pos": "n.",
+            "meaning": "the lowest edge",
+            "example": "Draw a nose near the bottom.",
+            "hint": "Opp: top"
+          },
+          {
+            "num": 10,
+            "word": "half",
+            "pos": "n.",
+            "meaning": "one of two equal parts",
+            "example": "Cut a strip in half.",
+            "hint": "Also: 1/2"
+          },
+          {
+            "num": 11,
+            "word": "marker",
+            "pos": "n.",
+            "meaning": "a felt-tip pen for drawing",
+            "example": "Use a marker for eyes.",
+            "hint": "Also: felt pen"
+          },
+          {
+            "num": 12,
+            "word": "super",
+            "pos": "adj.",
+            "meaning": "extra good or great",
+            "example": "Your paper pup looks super!",
+            "hint": "Syn: awesome"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "square",
+            "type": "Paraphrase",
+            "context": "In A Paper Dog, <u>square</u> helps us understand the main idea.",
+            "prompt": "What does <u>square</u> mean?",
+            "choices": [
+              "having four equal sides and corners",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: 4-equal shape"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "spot",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of A Paper Dog.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "fold",
+              "spot",
+              "unfold",
+              "marker"
+            ],
+            "ans": "B",
+            "clue": "Also: dot"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "need",
+            "type": "Synonym",
+            "context": "Readers use <u>need</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>need</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "to require something",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: require"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "finger",
+            "type": "Inference",
+            "context": "Notice how <u>finger</u> matters in A Paper Dog.",
+            "prompt": "Why is <u>finger</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "a digit on your hand"
+            ],
+            "ans": "D",
+            "clue": "Also: hand digit"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "fold",
+            "type": "Opposite",
+            "context": "Compare <u>fold</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>fold</u>?",
+            "choices": [
+              "to bend paper over itself",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Opp: unfold"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "again",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "square",
+              "bottom",
+              "super",
+              "again"
+            ],
+            "ans": "D",
+            "clue": "Also: once more"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "corner",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>corner</u> right away.",
+            "prompt": "What is <u>corner</u>?",
+            "choices": [
+              "where two edges meet",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: tip"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "unfold",
+            "type": "Inference",
+            "context": "Think about what happens when <u>unfold</u> takes place.",
+            "prompt": "What does <u>unfold</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "to open something that was folded",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: fold"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "bottom",
+            "type": "Direct",
+            "context": "In A Paper Dog, <u>bottom</u> is a key topic.",
+            "prompt": "What is <u>bottom</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "the lowest edge"
+            ],
+            "ans": "D",
+            "clue": "Opp: top"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "half",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading A Paper Dog.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "half",
+              "spot",
+              "finger",
+              "corner"
+            ],
+            "ans": "A",
+            "clue": "Also: 1/2"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "marker",
+            "type": "Synonym",
+            "context": "Authors connect <u>marker</u> to the unit's facts.",
+            "prompt": "Another way to say <u>marker</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a felt-tip pen for drawing",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: felt pen"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "super",
+            "type": "Inference",
+            "context": "At the end of A Paper Dog, <u>super</u> makes sense.",
+            "prompt": "How does <u>super</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "extra good or great",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: awesome"
+          }
+        ]
+      },
+      {
+        "num": 14,
+        "id": "u14",
+        "logVol": "BR100-L3 U14",
+        "title": "Fright Night",
+        "theme": "sky",
+        "intro": "Explore Fright Night in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "bored",
+            "pos": "adj.",
+            "meaning": "feeling restless with nothing to do",
+            "example": "Stories chase boredom away.",
+            "hint": "Opp: interested"
+          },
+          {
+            "num": 2,
+            "word": "scary",
+            "pos": "adj.",
+            "meaning": "causing fear",
+            "example": "Spooky sounds feel scary.",
+            "hint": "Syn: frightening"
+          },
+          {
+            "num": 3,
+            "word": "cemetery",
+            "pos": "n.",
+            "meaning": "a graveyard with markers",
+            "example": "Lanterns glow near the gate.",
+            "hint": "Also: graveyard"
+          },
+          {
+            "num": 4,
+            "word": "brave",
+            "pos": "adj.",
+            "meaning": "ready to face fear",
+            "example": "Brave kids walk with friends.",
+            "hint": "Opp: cowardly"
+          },
+          {
+            "num": 5,
+            "word": "fright",
+            "pos": "n.",
+            "meaning": "a sudden scare",
+            "example": "A creak gave us a fright.",
+            "hint": "Also: scare"
+          },
+          {
+            "num": 6,
+            "word": "bark",
+            "pos": "v.",
+            "meaning": "to make a dog's sharp sound",
+            "example": "The pup barks at shadows.",
+            "hint": "Also: woof"
+          },
+          {
+            "num": 7,
+            "word": "quiet",
+            "pos": "adj.",
+            "meaning": "making little or no sound",
+            "example": "Keep voices quiet in the dark.",
+            "hint": "Opp: loud"
+          },
+          {
+            "num": 8,
+            "word": "dark",
+            "pos": "adj.",
+            "meaning": "with very little light",
+            "example": "Carry a flashlight in the dark.",
+            "hint": "Opp: bright"
+          },
+          {
+            "num": 9,
+            "word": "whisper",
+            "pos": "v.",
+            "meaning": "to speak very softly",
+            "example": "Whisper ghost tales around the lamp.",
+            "hint": "Opp: shout"
+          },
+          {
+            "num": 10,
+            "word": "bite",
+            "pos": "v.",
+            "meaning": "to close teeth on something",
+            "example": "Mosquitoes bite if uncovered.",
+            "hint": "Also: nip"
+          },
+          {
+            "num": 11,
+            "word": "mosquito",
+            "pos": "n.",
+            "meaning": "a tiny biting flying insect",
+            "example": "Use spray to block mosquitoes.",
+            "hint": "Also: bug"
+          },
+          {
+            "num": 12,
+            "word": "scared",
+            "pos": "adj.",
+            "meaning": "afraid",
+            "example": "Hold a friend's hand if scared.",
+            "hint": "Syn: afraid"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "bored",
+            "type": "Paraphrase",
+            "context": "In Fright Night, <u>bored</u> helps us understand the main idea.",
+            "prompt": "What does <u>bored</u> mean?",
+            "choices": [
+              "feeling restless with nothing to do",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Opp: interested"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "scary",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Fright Night.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "fright",
+              "scary",
+              "dark",
+              "mosquito"
+            ],
+            "ans": "B",
+            "clue": "Syn: frightening"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "cemetery",
+            "type": "Synonym",
+            "context": "Readers use <u>cemetery</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>cemetery</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "a graveyard with markers",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: graveyard"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "brave",
+            "type": "Inference",
+            "context": "Notice how <u>brave</u> matters in Fright Night.",
+            "prompt": "Why is <u>brave</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "ready to face fear"
+            ],
+            "ans": "D",
+            "clue": "Opp: cowardly"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "fright",
+            "type": "Opposite",
+            "context": "Compare <u>fright</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>fright</u>?",
+            "choices": [
+              "a sudden scare",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: scare"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "bark",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "bored",
+              "whisper",
+              "scared",
+              "bark"
+            ],
+            "ans": "D",
+            "clue": "Also: woof"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "quiet",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>quiet</u> right away.",
+            "prompt": "What is <u>quiet</u>?",
+            "choices": [
+              "making little or no sound",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Opp: loud"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "dark",
+            "type": "Inference",
+            "context": "Think about what happens when <u>dark</u> takes place.",
+            "prompt": "What does <u>dark</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "with very little light",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Opp: bright"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "whisper",
+            "type": "Direct",
+            "context": "In Fright Night, <u>whisper</u> is a key topic.",
+            "prompt": "What is <u>whisper</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "to speak very softly"
+            ],
+            "ans": "D",
+            "clue": "Opp: shout"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "bite",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Fright Night.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "bite",
+              "scary",
+              "brave",
+              "quiet"
+            ],
+            "ans": "A",
+            "clue": "Also: nip"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "mosquito",
+            "type": "Synonym",
+            "context": "Authors connect <u>mosquito</u> to the unit's facts.",
+            "prompt": "Another way to say <u>mosquito</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "a tiny biting flying insect",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: bug"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "scared",
+            "type": "Inference",
+            "context": "At the end of Fright Night, <u>scared</u> makes sense.",
+            "prompt": "How does <u>scared</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "afraid",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: afraid"
+          }
+        ]
+      },
+      {
+        "num": 15,
+        "id": "u15",
+        "logVol": "BR100-L3 U15",
+        "title": "Fun and Money",
+        "theme": "peach",
+        "intro": "Explore Fun and Money in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "ticket",
+            "pos": "n.",
+            "meaning": "a pass to enter an event",
+            "example": "Show your ticket at the gate.",
+            "hint": "Also: pass"
+          },
+          {
+            "num": 2,
+            "word": "vacation",
+            "pos": "n.",
+            "meaning": "a break from school or work",
+            "example": "Fairs are fun on vacation.",
+            "hint": "Also: holiday"
+          },
+          {
+            "num": 3,
+            "word": "money",
+            "pos": "n.",
+            "meaning": "coins and bills used to buy",
+            "example": "Count coins before shopping.",
+            "hint": "Also: cash"
+          },
+          {
+            "num": 4,
+            "word": "ready",
+            "pos": "adj.",
+            "meaning": "prepared to start",
+            "example": "Ready to pick a ride?",
+            "hint": "Opp: unready"
+          },
+          {
+            "num": 5,
+            "word": "count",
+            "pos": "v.",
+            "meaning": "to say numbers in order",
+            "example": "Count tickets one by one.",
+            "hint": "Also: tally"
+          },
+          {
+            "num": 6,
+            "word": "fun",
+            "pos": "n.",
+            "meaning": "enjoyment and play",
+            "example": "Spinning wheels bring fun.",
+            "hint": "Also: enjoyment"
+          },
+          {
+            "num": 7,
+            "word": "dollar",
+            "pos": "n.",
+            "meaning": "a paper or coin money unit",
+            "example": "One dollar buys a snack.",
+            "hint": "Also: bill"
+          },
+          {
+            "num": 8,
+            "word": "person",
+            "pos": "n.",
+            "meaning": "one human being",
+            "example": "Each person needs one ticket.",
+            "hint": "Also: individual"
+          },
+          {
+            "num": 9,
+            "word": "cent",
+            "pos": "n.",
+            "meaning": "a small coin worth 1/100 dollar",
+            "example": "Five cents is a nickel.",
+            "hint": "Also: coin"
+          },
+          {
+            "num": 10,
+            "word": "place",
+            "pos": "n.",
+            "meaning": "a location",
+            "example": "The carnival is a lively place.",
+            "hint": "Also: spot"
+          },
+          {
+            "num": 11,
+            "word": "expensive",
+            "pos": "adj.",
+            "meaning": "costing a lot of money",
+            "example": "Big prizes can be expensive.",
+            "hint": "Opp: cheap"
+          },
+          {
+            "num": 12,
+            "word": "exciting",
+            "pos": "adj.",
+            "meaning": "full of thrills",
+            "example": "Roller coasters are exciting.",
+            "hint": "Syn: thrilling"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "ticket",
+            "type": "Paraphrase",
+            "context": "In Fun and Money, <u>ticket</u> helps us understand the main idea.",
+            "prompt": "What does <u>ticket</u> mean?",
+            "choices": [
+              "a pass to enter an event",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: pass"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "vacation",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Fun and Money.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "count",
+              "vacation",
+              "person",
+              "expensive"
+            ],
+            "ans": "B",
+            "clue": "Also: holiday"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "money",
+            "type": "Synonym",
+            "context": "Readers use <u>money</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>money</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "coins and bills used to buy",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: cash"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "ready",
+            "type": "Inference",
+            "context": "Notice how <u>ready</u> matters in Fun and Money.",
+            "prompt": "Why is <u>ready</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "prepared to start"
+            ],
+            "ans": "D",
+            "clue": "Opp: unready"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "count",
+            "type": "Opposite",
+            "context": "Compare <u>count</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>count</u>?",
+            "choices": [
+              "to say numbers in order",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: tally"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "fun",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "ticket",
+              "cent",
+              "exciting",
+              "fun"
+            ],
+            "ans": "D",
+            "clue": "Also: enjoyment"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "dollar",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>dollar</u> right away.",
+            "prompt": "What is <u>dollar</u>?",
+            "choices": [
+              "a paper or coin money unit",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: bill"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "person",
+            "type": "Inference",
+            "context": "Think about what happens when <u>person</u> takes place.",
+            "prompt": "What does <u>person</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "one human being",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: individual"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "cent",
+            "type": "Direct",
+            "context": "In Fun and Money, <u>cent</u> is a key topic.",
+            "prompt": "What is <u>cent</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "a small coin worth 1/100 dollar"
+            ],
+            "ans": "D",
+            "clue": "Also: coin"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "place",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Fun and Money.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "place",
+              "vacation",
+              "ready",
+              "dollar"
+            ],
+            "ans": "A",
+            "clue": "Also: spot"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "expensive",
+            "type": "Synonym",
+            "context": "Authors connect <u>expensive</u> to the unit's facts.",
+            "prompt": "Another way to say <u>expensive</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "costing a lot of money",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Opp: cheap"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "exciting",
+            "type": "Inference",
+            "context": "At the end of Fun and Money, <u>exciting</u> makes sense.",
+            "prompt": "How does <u>exciting</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "full of thrills",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Syn: thrilling"
+          }
+        ]
+      },
+      {
+        "num": 16,
+        "id": "u16",
+        "logVol": "BR100-L3 U16",
+        "title": "Meet Letty Letter",
+        "theme": "lavender",
+        "intro": "Explore Meet Letty Letter in English and rescue all 12 words!",
+        "words": [
+          {
+            "num": 1,
+            "word": "letter",
+            "pos": "n.",
+            "meaning": "a written message sent to someone",
+            "example": "Write a letter to Grandma.",
+            "hint": "Also: note"
+          },
+          {
+            "num": 2,
+            "word": "sometimes",
+            "pos": "adv.",
+            "meaning": "now and then",
+            "example": "Sometimes letters take two days.",
+            "hint": "Also: occasionally"
+          },
+          {
+            "num": 3,
+            "word": "date",
+            "pos": "n.",
+            "meaning": "the day, month, and year",
+            "example": "Write today's date at the top.",
+            "hint": "Also: calendar day"
+          },
+          {
+            "num": 4,
+            "word": "write",
+            "pos": "v.",
+            "meaning": "to form words on paper",
+            "example": "Write neat lines with a pencil.",
+            "hint": "Also: compose"
+          },
+          {
+            "num": 5,
+            "word": "greeting",
+            "pos": "n.",
+            "meaning": "opening friendly words",
+            "example": "Start with a warm greeting.",
+            "hint": "Also: salutation"
+          },
+          {
+            "num": 6,
+            "word": "side",
+            "pos": "n.",
+            "meaning": "left or right part",
+            "example": "Sign on the right side.",
+            "hint": "Also: edge"
+          },
+          {
+            "num": 7,
+            "word": "body",
+            "pos": "n.",
+            "meaning": "the main part of a letter",
+            "example": "Tell news in the body.",
+            "hint": "Also: main text"
+          },
+          {
+            "num": 8,
+            "word": "message",
+            "pos": "n.",
+            "meaning": "the idea you want to share",
+            "example": "Send a kind message.",
+            "hint": "Also: note"
+          },
+          {
+            "num": 9,
+            "word": "closing",
+            "pos": "n.",
+            "meaning": "ending words like 'Love'",
+            "example": "End with a friendly closing.",
+            "hint": "Also: sign-off"
+          },
+          {
+            "num": 10,
+            "word": "under",
+            "pos": "pre.",
+            "meaning": "below",
+            "example": "Write your name under the line.",
+            "hint": "Opp: over"
+          },
+          {
+            "num": 11,
+            "word": "send",
+            "pos": "v.",
+            "meaning": "to mail or deliver",
+            "example": "Send the envelope in the box.",
+            "hint": "Also: mail"
+          },
+          {
+            "num": 12,
+            "word": "right",
+            "pos": "adj.",
+            "meaning": "on the side opposite left",
+            "example": "Stamp the right corner.",
+            "hint": "Opp: left"
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q1",
+            "q": 1,
+            "word": "letter",
+            "type": "Paraphrase",
+            "context": "In Meet Letty Letter, <u>letter</u> helps us understand the main idea.",
+            "prompt": "What does <u>letter</u> mean?",
+            "choices": [
+              "a written message sent to someone",
+              "a rainy day",
+              "a tall building",
+              "a warm soup"
+            ],
+            "ans": "A",
+            "clue": "Also: note"
+          },
+          {
+            "id": "Q2",
+            "q": 2,
+            "word": "sometimes",
+            "type": "Blank",
+            "context": "Look closely at the _____ in this part of Meet Letty Letter.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "greeting",
+              "sometimes",
+              "message",
+              "send"
+            ],
+            "ans": "B",
+            "clue": "Also: occasionally"
+          },
+          {
+            "id": "Q3",
+            "q": 3,
+            "word": "date",
+            "type": "Synonym",
+            "context": "Readers use <u>date</u> to describe this part.",
+            "prompt": "Which choice is closest to <u>date</u>?",
+            "choices": [
+              "a loud whistle",
+              "a frozen lake",
+              "the day, month, and year",
+              "a wooden chair"
+            ],
+            "ans": "C",
+            "clue": "Also: calendar day"
+          },
+          {
+            "id": "Q4",
+            "q": 4,
+            "word": "write",
+            "type": "Inference",
+            "context": "Notice how <u>write</u> matters in Meet Letty Letter.",
+            "prompt": "Why is <u>write</u> important here?",
+            "choices": [
+              "to paint a fence",
+              "to bake a cake",
+              "to ring a bell",
+              "to form words on paper"
+            ],
+            "ans": "D",
+            "clue": "Also: compose"
+          },
+          {
+            "id": "Q5",
+            "q": 5,
+            "word": "greeting",
+            "type": "Opposite",
+            "context": "Compare <u>greeting</u> with its opposite idea.",
+            "prompt": "Which idea is the OPPOSITE of <u>greeting</u>?",
+            "choices": [
+              "opening friendly words",
+              "the opposite or missing action",
+              "a bright lamp",
+              "a paper map"
+            ],
+            "ans": "B",
+            "clue": "Also: salutation"
+          },
+          {
+            "id": "Q6",
+            "q": 6,
+            "word": "side",
+            "type": "Blank",
+            "context": "The text explains how _____ works in this story.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "letter",
+              "closing",
+              "right",
+              "side"
+            ],
+            "ans": "D",
+            "clue": "Also: edge"
+          },
+          {
+            "id": "Q7",
+            "q": 7,
+            "word": "body",
+            "type": "Paraphrase",
+            "context": "A reader spots <u>body</u> right away.",
+            "prompt": "What is <u>body</u>?",
+            "choices": [
+              "the main part of a letter",
+              "a snowy mountain",
+              "a busy train",
+              "a glass bowl"
+            ],
+            "ans": "A",
+            "clue": "Also: main text"
+          },
+          {
+            "id": "Q8",
+            "q": 8,
+            "word": "message",
+            "type": "Inference",
+            "context": "Think about what happens when <u>message</u> takes place.",
+            "prompt": "What does <u>message</u> show?",
+            "choices": [
+              "a quiet nap",
+              "a folded shirt",
+              "the idea you want to share",
+              "a closed book"
+            ],
+            "ans": "C",
+            "clue": "Also: note"
+          },
+          {
+            "id": "Q9",
+            "q": 9,
+            "word": "closing",
+            "type": "Direct",
+            "context": "In Meet Letty Letter, <u>closing</u> is a key topic.",
+            "prompt": "What is <u>closing</u>?",
+            "choices": [
+              "a metal spoon",
+              "a paper kite",
+              "a sandy road",
+              "ending words like 'Love'"
+            ],
+            "ans": "D",
+            "clue": "Also: sign-off"
+          },
+          {
+            "id": "Q10",
+            "q": 10,
+            "word": "under",
+            "type": "Blank",
+            "context": "Remember to check _____ when reading Meet Letty Letter.",
+            "prompt": "Choose the best word to fill in the blank.",
+            "choices": [
+              "under",
+              "sometimes",
+              "write",
+              "body"
+            ],
+            "ans": "A",
+            "clue": "Opp: over"
+          },
+          {
+            "id": "Q11",
+            "q": 11,
+            "word": "send",
+            "type": "Synonym",
+            "context": "Authors connect <u>send</u> to the unit's facts.",
+            "prompt": "Another way to say <u>send</u> is ---.",
+            "choices": [
+              "a fast rocket",
+              "a cold drink",
+              "to mail or deliver",
+              "a rubber ball"
+            ],
+            "ans": "C",
+            "clue": "Also: mail"
+          },
+          {
+            "id": "Q12",
+            "q": 12,
+            "word": "right",
+            "type": "Inference",
+            "context": "At the end of Meet Letty Letter, <u>right</u> makes sense.",
+            "prompt": "How does <u>right</u> fit this unit?",
+            "choices": [
+              "a wooden desk",
+              "on the side opposite left",
+              "a loud horn",
+              "a tiny coin"
+            ],
+            "ans": "B",
+            "clue": "Opp: left"
+          }
+        ]
       }
     ]
   }
