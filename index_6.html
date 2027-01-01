@@ -1,0 +1,2199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Bricks Vocab" />
+<title>Lucas's Bricks Reading Vocab</title>
+<style>
+:root {
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --ink: #0F172A;
+  --text: #1E293B;
+  --muted: #64748B;
+  --border: #E2E8F0;
+  --accent: #059669;
+  --accent-dark: #065F46;
+  --accent-soft: #ECFDF5;
+  --accent-mid: #D1FAE5;
+  --accent-border: #6EE7B7;
+  --amber: #D97706;
+  --amber-soft: #FFFBEB;
+  --amber-border: #FCD34D;
+  --green: #059669;
+  --green-soft: #ECFDF5;
+  --green-border: #6EE7B7;
+  --sky: #0284C7;
+  --sky-soft: #F0F9FF;
+  --sky-border: #7DD3FC;
+  --radius: 20px;
+  --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+.t-mint { --bg: #F2FBF7; --accent: #059669; --accent-dark: #065F46; --accent-soft: #ECFDF5; --accent-mid: #D1FAE5; --accent-border: #6EE7B7; }
+.t-peach { --bg: #FFF9F4; --accent: #EA580C; --accent-dark: #9A3412; --accent-soft: #FFF7ED; --accent-mid: #FFEDD5; --accent-border: #FDBA74; }
+.t-sky { --bg: #F2F9FF; --accent: #0284C7; --accent-dark: #075985; --accent-soft: #F0F9FF; --accent-mid: #E0F2FE; --accent-border: #7DD3FC; }
+.t-lavender { --bg: #F8F5FF; --accent: #7C3AED; --accent-dark: #5B21B6; --accent-soft: #F5F3FF; --accent-mid: #EDE9FE; --accent-border: #C4B5FD; }
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.48;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-touch-callout: none;
+}
+button, input, select, textarea { font-family: inherit; }
+button { cursor: pointer; border: none; background: none; touch-action: manipulation; color: inherit; }
+.touch-btn { min-height: 48px; touch-action: manipulation; user-select: none; transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease; }
+.touch-btn:active { transform: scale(0.98); }
+.is-hidden { display: none !important; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1.5px solid var(--border);
+  padding: 10px 16px;
+}
+.topbar-inner {
+  max-width: 1040px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 11px; cursor: pointer; text-align: left; }
+.brand-icon {
+  width: 44px; height: 44px; border-radius: 14px;
+  background: linear-gradient(135deg, #059669, #0284C7);
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: 900; font-size: 20px;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.24); flex-shrink: 0;
+}
+.brand-title { font-size: 18px; font-weight: 900; color: var(--ink); line-height: 1.15; letter-spacing: -0.2px; }
+.brand-sub { font-size: 12px; font-weight: 700; color: var(--muted); }
+.top-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pill-star {
+  padding: 8px 13px; border-radius: 13px;
+  background: #FFFBEB; border: 1.5px solid #FDE68A;
+  font-size: 13.5px; font-weight: 800; color: #92400E; white-space: nowrap;
+}
+.pill-sync {
+  padding: 8px 11px; border-radius: 13px;
+  background: #F1F5F9; border: 1.5px solid #E2E8F0;
+  font-size: 12px; font-weight: 800; color: #475569; white-space: nowrap;
+}
+.pill-sync.pending { background: #FEF3C7; border-color: #FCD34D; color: #92400E; }
+.pill-sync.synced { background: #ECFDF5; border-color: #A7F3D0; color: #065F46; }
+.parent-gear-btn {
+  width: 44px; height: 44px; border-radius: 13px;
+  background: #F8FAFC; border: 1.5px solid var(--border);
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #475569; transition: background 0.15s ease;
+}
+.parent-gear-btn:hover { background: #E2E8F0; color: #0F172A; }
+
+/* Main container */
+.container { max-width: 1040px; margin: 0 auto; padding: 20px 16px 76px 16px; }
+
+/* Book switcher */
+.book-tabs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 16px; }
+.book-tab {
+  flex: 1; min-width: 240px;
+  background: var(--surface); border: 2px solid var(--border);
+  border-radius: 18px; padding: 14px 16px; text-align: left;
+  box-shadow: var(--shadow);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.book-tab.active {
+  border-color: var(--accent); background: var(--accent-soft);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+.book-tab-title { font-size: 16px; font-weight: 900; color: var(--ink); line-height: 1.25; }
+.book-tab-meta { font-size: 12.5px; font-weight: 700; color: var(--muted); margin-top: 3px; }
+.book-tab-badge {
+  padding: 6px 10px; border-radius: 11px;
+  background: #FFFFFF; border: 1.5px solid var(--border);
+  font-size: 12.5px; font-weight: 800; color: var(--ink); white-space: nowrap;
+}
+.book-tab.active .book-tab-badge { border-color: var(--accent-border); color: var(--accent-dark); }
+
+/* Book summary bar */
+.book-banner {
+  background: var(--surface); border: 2px solid var(--border);
+  border-radius: 22px; padding: 18px 20px; margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+}
+.book-banner h1 { margin: 0; font-size: 22px; font-weight: 900; color: var(--ink); }
+.book-banner p { margin: 4px 0 0 0; font-size: 14px; font-weight: 600; color: var(--muted); }
+.progress-wrap { min-width: 220px; flex: 0 1 280px; }
+.progress-label { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 800; color: var(--muted); margin-bottom: 6px; }
+.progress-track { height: 11px; background: #E2E8F0; border-radius: 999px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #059669, #0284C7); border-radius: 999px; transition: width 0.3s ease; }
+
+/* Group filter pills */
+.group-bar { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 16px; }
+.filter-pill {
+  padding: 9px 15px; border-radius: 13px;
+  background: var(--surface); border: 1.5px solid var(--border);
+  font-size: 13.5px; font-weight: 800; color: #475569; white-space: nowrap;
+}
+.filter-pill.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+
+/* Unit grid */
+.unit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.unit-card {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 20px; padding: 16px; text-align: left;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.unit-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(15, 23, 42, 0.09); }
+.unit-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.unit-chip {
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent-dark);
+  font-size: 12px; font-weight: 900; letter-spacing: 0.3px;
+}
+.unit-done-tag {
+  padding: 4px 9px; border-radius: 999px;
+  background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0;
+  font-size: 11.5px; font-weight: 800;
+}
+.unit-title { font-size: 17px; font-weight: 900; color: var(--ink); line-height: 1.25; margin: 4px 0 0 0; }
+.unit-card-foot {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 10px; border-top: 1.5px solid #F1F5F9;
+  font-size: 13px; font-weight: 800; color: var(--muted);
+}
+.unit-stars { color: #B45309; }
+
+/* Unit workspace header */
+.unit-header {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 22px; padding: 16px 18px; margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.back-btn {
+  padding: 10px 14px; border-radius: 13px;
+  background: #F1F5F9; color: #0F172A; font-size: 14px; font-weight: 800;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.unit-head-info { flex: 1; min-width: 210px; }
+.unit-head-eyebrow { font-size: 12px; font-weight: 900; color: var(--accent-dark); text-transform: uppercase; letter-spacing: 0.4px; }
+.unit-head-title { font-size: 21px; font-weight: 900; color: var(--ink); margin: 2px 0; line-height: 1.2; }
+.unit-head-sub { font-size: 13.5px; font-weight: 600; color: var(--muted); margin: 0; }
+
+.mode-tabs {
+  display: inline-flex; gap: 6px; background: #F1F5F9; padding: 5px; border-radius: 15px;
+}
+.mode-tab {
+  padding: 10px 18px; border-radius: 11px; font-size: 14.5px; font-weight: 900; color: #475569;
+  display: inline-flex; align-items: center; gap: 7px;
+}
+.mode-tab.active { background: var(--accent); color: #FFFFFF; box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12); }
+
+
+.audio-bar {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 18px; padding: 12px 16px; margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+.audio-bar-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.audio-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.audio-btn {
+  min-height: 44px; padding: 8px 14px; border-radius: 13px;
+  background: var(--accent-soft); border: 1.5px solid var(--accent-border);
+  color: var(--accent-dark); font-size: 13.5px; font-weight: 800;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.audio-btn.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+.audio-player-box { margin-top: 10px; }
+.audio-player-box iframe { width: 100%; height: 68px; border: 1px solid var(--border); border-radius: 12px; background: #F8FAFC; }
+.audio-player-box audio { width: 100%; height: 44px; }
+
+/* Word Book */
+.wb-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  margin-bottom: 14px;
+}
+.wb-filters { display: flex; gap: 7px; flex-wrap: wrap; }
+.wb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.word-card {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 20px; padding: 16px 18px; box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+}
+.word-card.is-know { border-color: #6EE7B7; background: #F7FEFA; }
+.word-card.is-new { border-color: #FCD34D; background: #FFFDF5; }
+.word-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.word-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.word-num {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-weight: 900; font-size: 13.5px;
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.word-main { font-size: 24px; font-weight: 900; color: var(--ink); letter-spacing: -0.3px; }
+.pos-pill {
+  padding: 3px 9px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent-dark);
+  font-size: 12px; font-weight: 800;
+}
+.tts-btn {
+  width: 44px; height: 44px; border-radius: 13px;
+  background: var(--accent-soft); border: 1.5px solid var(--accent-border);
+  color: var(--accent-dark); display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.tts-btn:active { background: var(--accent-mid); }
+.word-meaning { font-size: 16px; font-weight: 700; color: #1E293B; line-height: 1.4; }
+.word-example {
+  background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 13px;
+  padding: 10px 12px; font-size: 14px; font-weight: 600; color: #334155;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+}
+.mini-speak {
+  width: 32px; height: 32px; border-radius: 9px; background: #FFFFFF; border: 1px solid #CBD5E1;
+  color: #475569; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.word-hint {
+  display: inline-block; align-self: flex-start;
+  padding: 4px 10px; border-radius: 999px;
+  background: #F1F5F9; color: #475569; font-size: 12px; font-weight: 800;
+}
+.self-check-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding-top: 4px; }
+.check-btn {
+  min-height: 44px; border-radius: 13px; border: 2px solid var(--border);
+  background: #FFFFFF; color: #475569; font-size: 13.5px; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 10px;
+}
+.check-btn.know-active { background: #ECFDF5; border-color: #10B981; color: #047857; }
+.check-btn.new-active { background: #FFFBEB; border-color: #F59E0B; color: #B45309; }
+
+.primary-cta {
+  padding: 14px 24px; border-radius: 16px;
+  background: var(--accent); color: #FFFFFF;
+  font-size: 16px; font-weight: 900;
+  box-shadow: 0 5px 16px rgba(15, 23, 42, 0.14);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+.secondary-cta {
+  padding: 13px 20px; border-radius: 16px;
+  background: #FFFFFF; border: 2px solid var(--border); color: var(--ink);
+  font-size: 15px; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+
+/* AR Quiz */
+.quiz-shell { max-width: 760px; margin: 0 auto; }
+.quiz-top-bar {
+  background: var(--surface); border: 2px solid var(--border); border-radius: 18px;
+  padding: 13px 16px; margin-bottom: 14px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.round-badge {
+  padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 900;
+  background: var(--accent-soft); color: var(--accent-dark);
+}
+.round-badge.retry { background: #FFFBEB; color: #B45309; border: 1.5px solid #FCD34D; }
+.quiz-dots { display: flex; gap: 5px; flex-wrap: wrap; }
+.q-dot {
+  width: 13px; height: 13px; border-radius: 50%; background: #E2E8F0; transition: all 0.2s ease;
+}
+.q-dot.current { background: var(--accent); transform: scale(1.22); }
+.q-dot.right { background: #10B981; }
+.q-dot.saved { background: #F59E0B; }
+
+.quiz-card {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 24px; padding: 24px 22px; box-shadow: var(--shadow);
+}
+.opp-alert {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 14px; border-radius: 999px; margin-bottom: 14px;
+  background: #FFFBEB; border: 2px solid #F59E0B; color: #B45309;
+  font-size: 13.5px; font-weight: 900; letter-spacing: 0.3px;
+}
+.quiz-context {
+  font-size: 21px; font-weight: 700; color: var(--ink); line-height: 1.48;
+  background: #F8FAFC; border: 1.5px solid #E2E8F0; border-radius: 16px;
+  padding: 16px 18px; margin-bottom: 14px;
+}
+.quiz-context u, .quiz-prompt u {
+  text-decoration: underline; text-decoration-thickness: 3px;
+  text-underline-offset: 4px; text-decoration-color: var(--accent);
+  font-weight: 900; color: var(--accent-dark);
+}
+.quiz-prompt { font-size: 19px; font-weight: 900; color: var(--ink); margin: 0 0 16px 0; }
+
+.clue-box {
+  background: #F0F9FF; border: 1.5px solid #7DD3FC; border-radius: 14px;
+  padding: 11px 14px; margin-bottom: 14px;
+  font-size: 14.5px; font-weight: 700; color: #075985;
+}
+.clue-toggle-btn {
+  padding: 8px 14px; border-radius: 12px; margin-bottom: 14px;
+  background: #F0F9FF; border: 1.5px solid #7DD3FC; color: #0369A1;
+  font-size: 13.5px; font-weight: 800; display: inline-flex; align-items: center; gap: 6px;
+}
+
+.choices-list { display: grid; grid-template-columns: 1fr; gap: 11px; }
+.choice-btn {
+  min-height: 58px; width: 100%; text-align: left;
+  background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 16px;
+  padding: 12px 16px; display: flex; align-items: center; gap: 14px;
+  font-size: 17px; font-weight: 700; color: var(--ink);
+  transition: all 0.14s ease;
+}
+.choice-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+.choice-btn:disabled { cursor: default; }
+.choice-letter {
+  width: 36px; height: 36px; border-radius: 11px;
+  background: #F1F5F9; color: #334155; font-size: 15px; font-weight: 900;
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.choice-btn.is-correct {
+  background: #ECFDF5; border-color: #10B981; color: #065F46;
+  box-shadow: 0 5px 16px rgba(16, 185, 129, 0.18);
+}
+.choice-btn.is-correct .choice-letter { background: #10B981; color: #FFFFFF; }
+.choice-btn.is-saved-wrong {
+  background: #FFFBEB; border-color: #F59E0B; color: #92400E;
+  box-shadow: 0 5px 16px rgba(245, 158, 11, 0.16);
+}
+.choice-btn.is-saved-wrong .choice-letter { background: #F59E0B; color: #FFFFFF; }
+.choice-btn.is-dimmed { opacity: 0.52; }
+
+.feedback-bar {
+  margin-top: 18px; border-radius: 16px; padding: 14px 16px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.feedback-bar.ok { background: #ECFDF5; border: 2px solid #6EE7B7; color: #065F46; }
+.feedback-bar.retry-saved { background: #FFFBEB; border: 2px solid #FCD34D; color: #92400E; }
+.feedback-msg { font-size: 16px; font-weight: 800; }
+
+/* Summary / Rescue Screen */
+.result-card {
+  background: var(--surface); border: 2px solid var(--accent-border);
+  border-radius: 24px; padding: 28px 24px; text-align: center; box-shadow: var(--shadow);
+}
+.result-emoji { font-size: 52px; line-height: 1; margin-bottom: 10px; }
+.result-title { font-size: 26px; font-weight: 900; color: var(--ink); margin: 0 0 8px 0; }
+.result-sub { font-size: 16px; font-weight: 700; color: var(--muted); margin: 0 0 20px 0; }
+.score-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.score-box {
+  min-width: 135px; padding: 14px 16px; border-radius: 16px;
+  background: #F8FAFC; border: 1.5px solid var(--border);
+}
+.score-box-val { font-size: 24px; font-weight: 900; color: var(--ink); }
+.score-box-lbl { font-size: 12px; font-weight: 800; color: var(--muted); margin-top: 2px; }
+.result-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+
+/* Modals (Parent Log & PIN & Reset) */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 60;
+  background: rgba(15, 23, 42, 0.56);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center; padding: 14px;
+}
+.modal-box {
+  background: #FFFFFF; width: 100%; max-width: 860px; max-height: 90vh;
+  border-radius: 24px; box-shadow: 0 22px 50px rgba(15, 23, 42, 0.28);
+  display: flex; flex-direction: column; overflow: hidden; border: 1.5px solid var(--border);
+}
+.modal-box.sm { max-width: 420px; }
+.modal-head {
+  padding: 16px 20px; background: #F8FAFC; border-bottom: 1.5px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.modal-head h2 { margin: 0; font-size: 18px; font-weight: 900; color: var(--ink); }
+.modal-head p { margin: 2px 0 0 0; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.modal-close {
+  padding: 9px 15px; border-radius: 12px; background: #E2E8F0; color: #0F172A; font-size: 14px; font-weight: 800;
+}
+.modal-tabs {
+  display: flex; gap: 6px; padding: 10px 18px; background: #FFFFFF; border-bottom: 1.5px solid var(--border); overflow-x: auto;
+}
+.mtab {
+  padding: 9px 14px; border-radius: 11px; font-size: 13.5px; font-weight: 800; color: #475569;
+  background: #F1F5F9; white-space: nowrap;
+}
+.mtab.active { background: #0F172A; color: #FFFFFF; }
+.modal-body { padding: 18px 20px; overflow-y: auto; flex: 1; }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.kpi-card {
+  background: #F8FAFC; border: 1.5px solid var(--border); border-radius: 15px; padding: 12px 14px;
+}
+.kpi-lbl { font-size: 12px; font-weight: 800; color: var(--muted); }
+.kpi-val { font-size: 22px; font-weight: 900; color: var(--ink); margin-top: 3px; }
+
+.p-section { margin-bottom: 20px; }
+.p-section h3 { margin: 0 0 10px 0; font-size: 15px; font-weight: 900; color: var(--ink); }
+.p-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.p-table th, .p-table td { padding: 8px 10px; border-bottom: 1px solid #E2E8F0; text-align: left; }
+.p-table th { background: #F8FAFC; font-weight: 800; color: #475569; }
+.chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+.word-chip {
+  padding: 5px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+  background: #FFFBEB; border: 1px solid #FCD34D; color: #92400E;
+}
+.word-chip.miss { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+
+.form-box {
+  background: #F8FAFC; border: 1.5px solid var(--border); border-radius: 16px; padding: 14px 16px; margin-bottom: 14px;
+}
+.form-label { display: block; font-size: 13px; font-weight: 800; color: #334155; margin-bottom: 6px; }
+.form-input, .form-textarea {
+  width: 100%; border: 1.5px solid #CBD5E1; border-radius: 12px;
+  padding: 10px 12px; font-size: 14px; background: #FFFFFF; color: var(--ink); outline: none;
+}
+.form-input:focus, .form-textarea:focus { border-color: #0284C7; }
+.form-textarea { min-height: 130px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.btn-dark { padding: 10px 15px; border-radius: 12px; background: #0F172A; color: #FFFFFF; font-size: 13.5px; font-weight: 800; }
+.btn-blue { padding: 10px 15px; border-radius: 12px; background: #0284C7; color: #FFFFFF; font-size: 13.5px; font-weight: 800; }
+.btn-green { padding: 10px 15px; border-radius: 12px; background: #059669; color: #FFFFFF; font-size: 13.5px; font-weight: 800; }
+.btn-light { padding: 10px 15px; border-radius: 12px; background: #FFFFFF; border: 1.5px solid #CBD5E1; color: #1E293B; font-size: 13.5px; font-weight: 800; }
+.btn-amber { padding: 10px 15px; border-radius: 12px; background: #D97706; color: #FFFFFF; font-size: 13.5px; font-weight: 800; }
+.btn-danger { padding: 10px 15px; border-radius: 12px; background: #DC2626; color: #FFFFFF; font-size: 13.5px; font-weight: 800; }
+
+.toast {
+  position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%);
+  z-index: 90; padding: 11px 18px; border-radius: 14px;
+  background: #0F172A; color: #FFFFFF; font-size: 14px; font-weight: 800;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.25);
+  opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+}
+.toast.show { opacity: 1; }
+
+@media (max-width: 640px) {
+  .brand-title { font-size: 16px; }
+  .quiz-context { font-size: 18px; }
+  .quiz-prompt { font-size: 17px; }
+  .choice-btn { font-size: 15.5px; }
+}
+</style>
+<script src="./app-config.js"></script>
+<script src="./bricks-data.js"></script>
+</head>
+<body class="t-mint">
+<div id="app"></div>
+
+<!-- PIN Modal -->
+<div id="pin-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true">
+  <div class="modal-box sm">
+    <div class="modal-head">
+      <div>
+        <h2>어머님용 기록장 잠금</h2>
+        <p>4자리 PIN을 입력해 주세요 (기본값: 1234)</p>
+      </div>
+      <button type="button" class="modal-close touch-btn" id="pin-close-btn">닫기</button>
+    </div>
+    <div class="modal-body">
+      <input type="password" inputmode="numeric" maxlength="6" id="pin-input" class="form-input" placeholder="PIN 4자리 입력" style="font-size:20px; text-align:center; letter-spacing:6px;" />
+      <div id="pin-error" style="color:#DC2626; font-size:13px; font-weight:800; margin-top:8px; min-height:18px;"></div>
+      <div class="btn-row" style="justify-content:flex-end;">
+        <button type="button" class="btn-dark touch-btn" id="pin-submit-btn" style="width:100%;">열기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Parent Log Modal -->
+<div id="parent-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h2>어머님용 학습 기록장 · Google Sheets · 책 관리</h2>
+        <p>Lucas's Bricks Reading Vocab · 10열 표준 로그 · 확장 가능한 JSON/JS 구조</p>
+      </div>
+      <button type="button" class="modal-close touch-btn" id="parent-close-btn">닫기</button>
+    </div>
+    <div class="modal-tabs no-scrollbar" id="parent-tabs">
+      <button type="button" class="mtab active" data-ptab="summary">📊 학습 요약</button>
+      <button type="button" class="mtab" data-ptab="sheets">☁️ Google Sheets 연동</button>
+      <button type="button" class="mtab" data-ptab="books">➕ 책 · 유닛 추가</button>
+      <button type="button" class="mtab" data-ptab="settings">⚙️ 초기화</button>
+    </div>
+    <div class="modal-body" id="parent-modal-body"></div>
+  </div>
+</div>
+
+<!-- 2-step Reset Confirmation Modal -->
+<div id="reset-modal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true">
+  <div class="modal-box sm">
+    <div class="modal-head">
+      <div>
+        <h2>로컬 학습 기록을 초기화할까요?</h2>
+        <p>이 기기에 저장된 별, 단어 체크, 퀴즈 기록이 삭제됩니다.</p>
+      </div>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:13.5px; color:#475569; margin:0 0 14px 0;">Google Sheets에 이미 전송된 기록은 삭제되지 않으며, 필요하면 다시 불러올 수 있습니다.</p>
+      <div class="btn-row">
+        <button type="button" class="btn-light touch-btn" id="reset-cancel-btn" style="flex:1;">취소</button>
+        <button type="button" class="btn-danger touch-btn" id="reset-confirm-btn" style="flex:1;">초기화 실행</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  const STATE_KEY = "lucas_bricks_reading_vocab_v1";
+  const CUSTOM_BOOKS_KEY = "lucas_bricks_custom_books_v1";
+  const QUEUE_KEY = "lucas_bricks_sheet_queue_v1";
+  const CONFIG_KEY = "lucas_bricks_local_config_v1";
+  const SKILL_TYPES = ["Direct", "Blank", "Paraphrase", "Inference", "Synonym", "Opposite"];
+
+  const SVG = {
+    speaker: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>',
+    miniSpeaker: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>',
+    checkCircle: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9 12l2 2 4-4"></path></svg>',
+    questionCircle: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 0 1 4.9.8c0 1.6-2.4 2-2.4 3.2"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>',
+    gear: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06-.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>'
+  };
+
+  function safeParse(str, fallback) {
+    try { return JSON.parse(str); } catch (e) { return fallback; }
+  }
+
+  function escHtml(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function loadLocalConfig() {
+    const ext = window.APP_CONFIG || {};
+    const saved = safeParse(localStorage.getItem(CONFIG_KEY) || "{}", {});
+    return {
+      webhookUrl: saved.webhookUrl || ext.webhookUrl || "",
+      parentPin: saved.parentPin || ext.parentPin || "1234"
+    };
+  }
+
+  function saveLocalConfig(cfg) {
+    localStorage.setItem(CONFIG_KEY, JSON.stringify(cfg));
+  }
+
+  function loadCustomBooks() {
+    const arr = safeParse(localStorage.getItem(CUSTOM_BOOKS_KEY) || "[]", []);
+    return Array.isArray(arr) ? arr : [];
+  }
+
+  function saveCustomBooks(arr) {
+    localStorage.setItem(CUSTOM_BOOKS_KEY, JSON.stringify(arr));
+  }
+
+  function getAllBooks() {
+    const base = Array.isArray(window.BRICKS_BOOKS) ? window.BRICKS_BOOKS : [];
+    const custom = loadCustomBooks();
+    const map = new Map();
+    base.forEach((b) => map.set(b.id, Object.assign({ _source: "builtin" }, b)));
+    custom.forEach((cb) => {
+      if (map.has(cb.id)) {
+        const existing = Object.assign({}, map.get(cb.id));
+        const unitMap = new Map();
+        (existing.units || []).forEach((u) => unitMap.set(u.num, u));
+        (cb.units || []).forEach((u) => unitMap.set(u.num, u));
+        existing.units = Array.from(unitMap.values()).sort((a, b) => a.num - b.num);
+        existing._hasCustomUnits = true;
+        map.set(cb.id, existing);
+      } else {
+        map.set(cb.id, Object.assign({ _source: "custom" }, cb));
+      }
+    });
+    return Array.from(map.values());
+  }
+
+  function loadState() {
+    const raw = safeParse(localStorage.getItem(STATE_KEY) || "{}", {});
+    return {
+      units: raw.units && typeof raw.units === "object" ? raw.units : {},
+      logs: Array.isArray(raw.logs) ? raw.logs : []
+    };
+  }
+
+  function saveState() {
+    localStorage.setItem(STATE_KEY, JSON.stringify(appState));
+  }
+
+  function getUnitKey(bookId, unitId) {
+    return bookId + "::" + unitId;
+  }
+
+  function ensureUnitState(bookId, unitId) {
+    const key = getUnitKey(bookId, unitId);
+    if (!appState.units[key]) {
+      appState.units[key] = {
+        wordStatus: {},
+        bestStars: 0,
+        firstTryBest: 0,
+        completed: false,
+        lastPlayed: null
+      };
+    }
+    return appState.units[key];
+  }
+
+  function loadQueue() {
+    const q = safeParse(localStorage.getItem(QUEUE_KEY) || "[]", []);
+    return Array.isArray(q) ? q : [];
+  }
+
+  function saveQueue(q) {
+    localStorage.setItem(QUEUE_KEY, JSON.stringify(q));
+  }
+
+  // Exact 1.0x iOS-Safari-safe TTS
+  let cachedVoices = [];
+  function refreshVoices() {
+    if (!("speechSynthesis" in window)) return;
+    cachedVoices = window.speechSynthesis.getVoices() || [];
+  }
+  if ("speechSynthesis" in window) {
+    refreshVoices();
+    window.speechSynthesis.onvoiceschanged = refreshVoices;
+  }
+
+  function speakText(text) {
+    if (!("speechSynthesis" in window) || !text) return;
+    try {
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(String(text));
+      utter.lang = "en-US";
+      utter.rate = 1.0;
+      utter.pitch = 1.0;
+      if (!cachedVoices.length) refreshVoices();
+      const preferred =
+        cachedVoices.find((v) => v.lang === "en-US" && /Samantha|Alex|Ava|Allison|Google US English/i.test(v.name)) ||
+        cachedVoices.find((v) => v.lang === "en-US") ||
+        cachedVoices.find((v) => /^en/i.test(v.lang));
+      if (preferred) utter.voice = preferred;
+      setTimeout(() => {
+        try { window.speechSynthesis.speak(utter); } catch (e) {}
+      }, 40);
+    } catch (e) {}
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  function isValidWebhook(url) {
+    return typeof url === "string" && url.startsWith("https://script.google.com/") && !url.includes("REPLACE_WITH");
+  }
+
+  async function flushSheetQueue(silent) {
+    const cfg = loadLocalConfig();
+    if (!isValidWebhook(cfg.webhookUrl)) return { ok: false, reason: "no-url" };
+    const q = loadQueue();
+    if (!q.length) return { ok: true, sent: 0 };
+    try {
+      await fetch(cfg.webhookUrl, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(q)
+      });
+      saveQueue([]);
+      render();
+      if (!silent) showToast("Google Sheets에 " + q.length + "건 전송 완료!");
+      return { ok: true, sent: q.length };
+    } catch (err) {
+      if (!silent) showToast("전송 실패 — 오프라인 대기 큐에 보관됨");
+      return { ok: false, error: err.message };
+    }
+  }
+
+  function recordLogRow(row) {
+    const entry = {
+      timestamp: row.timestamp || new Date().toISOString(),
+      vol: row.vol || "",
+      question: row.question || "",
+      word: row.word || "",
+      type: row.type || "",
+      firstTryCorrect: row.firstTryCorrect === true,
+      retries: Number(row.retries || 0),
+      chosenAnswer: row.chosenAnswer || "",
+      correctAnswer: row.correctAnswer || "",
+      durationSec: Number(row.durationSec || 0)
+    };
+    appState.logs.push(entry);
+    if (appState.logs.length > 5000) appState.logs = appState.logs.slice(-5000);
+    saveState();
+
+    const q = loadQueue();
+    q.push(entry);
+    saveQueue(q);
+    flushSheetQueue(true);
+  }
+
+  async function pullLogsFromSheet() {
+    const cfg = loadLocalConfig();
+    if (!isValidWebhook(cfg.webhookUrl)) {
+      showToast("먼저 Apps Script 웹 앱 URL을 저장해 주세요.");
+      return;
+    }
+    try {
+      const sep = cfg.webhookUrl.includes("?") ? "&" : "?";
+      const res = await fetch(cfg.webhookUrl + sep + "limit=2000", { method: "GET", redirect: "follow" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      if (!data || !data.ok || !Array.isArray(data.logs)) throw new Error("Invalid response");
+      mergeRemoteLogs(data.logs);
+      showToast("시트 기록 " + data.logs.length + "행 동기화 완료!");
+      render();
+      if (!document.getElementById("parent-modal").classList.contains("is-hidden")) {
+        renderParentModalBody();
+      }
+    } catch (err) {
+      showToast("시트 불러오기 실패: Apps Script doGet 배포/권한 확인");
+    }
+  }
+
+  function mergeRemoteLogs(remoteRows) {
+    const books = getAllBooks();
+    const volLookup = new Map();
+    books.forEach((b) => {
+      (b.units || []).forEach((u) => {
+        const lv = u.logVol || (b.logPrefix + " U" + String(u.num).padStart(2, "0"));
+        volLookup.set(lv, { bookId: b.id, unitId: u.id, unit: u });
+      });
+    });
+
+    const existingKeys = new Set(
+      appState.logs.map((l) => [l.timestamp, l.vol, l.question, l.chosenAnswer].join("|"))
+    );
+
+    const solvedByUnit = {};
+    const firstTryByUnit = {};
+
+    remoteRows.forEach((r) => {
+      const vol = String(r.Vol || r.vol || "").trim();
+      const target = volLookup.get(vol);
+      if (!target) return;
+
+      const ts = String(r.Timestamp || r.timestamp || "");
+      const q = String(r.Question || r.question || "").trim();
+      const word = String(r.Word || r.word || "").trim();
+      const type = String(r.Type || r.type || "").trim();
+      const ftcRaw = r.FirstTryCorrect !== undefined ? r.FirstTryCorrect : r.firstTryCorrect;
+      const ftc = ftcRaw === true || String(ftcRaw).toUpperCase() === "TRUE";
+      const retries = Number(r.Retries !== undefined ? r.Retries : (r.retries || 0));
+      const chosen = String(r.ChosenAnswer || r.chosenAnswer || "").trim();
+      const correct = String(r.CorrectAnswer || r.correctAnswer || "").trim();
+      const dur = Number(r.DurationSec !== undefined ? r.DurationSec : (r.durationSec || 0));
+
+      const k = [ts, vol, q, chosen].join("|");
+      if (!existingKeys.has(k)) {
+        existingKeys.add(k);
+        appState.logs.push({
+          timestamp: ts, vol: vol, question: q, word: word, type: type,
+          firstTryCorrect: ftc, retries: retries, chosenAnswer: chosen,
+          correctAnswer: correct, durationSec: dur
+        });
+      }
+
+      const us = ensureUnitState(target.bookId, target.unitId);
+      if (type === "WordCheck" && word) {
+        if (chosen === "know" || chosen === "new") us.wordStatus[word] = chosen;
+      } else if (/^Q\d+$/i.test(q)) {
+        const uk = getUnitKey(target.bookId, target.unitId);
+        if (!solvedByUnit[uk]) solvedByUnit[uk] = new Set();
+        if (!firstTryByUnit[uk]) firstTryByUnit[uk] = new Set();
+        if (chosen && correct && chosen === correct) {
+          solvedByUnit[uk].add(q.toUpperCase());
+          if (ftc) firstTryByUnit[uk].add(q.toUpperCase());
+        }
+      }
+    });
+
+    Object.keys(solvedByUnit).forEach((uk) => {
+      const [bookId, unitId] = uk.split("::");
+      const us = ensureUnitState(bookId, unitId);
+      const stars = solvedByUnit[uk].size;
+      const ft = firstTryByUnit[uk] ? firstTryByUnit[uk].size : 0;
+      if (stars > us.bestStars) us.bestStars = stars;
+      if (ft > us.firstTryBest) us.firstTryBest = ft;
+      if (stars >= 12) us.completed = true;
+    });
+
+    saveState();
+  }
+
+  function exportCsvBackup() {
+    const headers = ["Timestamp", "Vol", "Question", "Word", "Type", "FirstTryCorrect", "Retries", "ChosenAnswer", "CorrectAnswer", "DurationSec"];
+    const lines = [headers.join(",")];
+    appState.logs.forEach((l) => {
+      const vals = [
+        l.timestamp, l.vol, l.question, l.word, l.type,
+        l.firstTryCorrect ? "TRUE" : "FALSE",
+        l.retries, l.chosenAnswer, l.correctAnswer, l.durationSec
+      ].map((v) => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"');
+      lines.push(vals.join(","));
+    });
+    const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+    downloadBlob(blob, "Bricks_Reading_Quiz_Log_Backup.csv");
+    showToast("CSV 백업 파일을 내려받았습니다!");
+  }
+
+  function exportBricksDataJs() {
+    const cleanBooks = getAllBooks().map((b) => {
+      const copy = Object.assign({}, b);
+      delete copy._source;
+      delete copy._hasCustomUnits;
+      return copy;
+    });
+    const content =
+      "// Lucas's Bricks Reading Vocab — Modular Books Data Catalog (GitHub Pages)\n" +
+      "// Exported from Parent Log (" + new Date().toISOString() + ")\n\n" +
+      "window.BRICKS_BOOKS = " + JSON.stringify(cleanBooks, null, 2) + ";\n";
+    const blob = new Blob([content], { type: "application/javascript;charset=utf-8;" });
+    downloadBlob(blob, "bricks-data.js");
+    showToast("bricks-data.js 내보내기 완료! GitHub에 덮어쓰세요.");
+  }
+
+  function downloadBlob(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }, 150);
+  }
+
+
+  const AUDIO_MAP_KEY = "lucas_bricks_audio_map_v1";
+  let activeAudioSlot = null; // null | "words" | "story"
+
+
+  const DEFAULT_AUDIO_MAP = {
+  "br100nf-l2::u01": {
+    "words": "14ejgyMZ4LjoBW8laRJArFE7DCtdzpLVP",
+    "story": "1a5FSRbx4OcG7xHlZMmWC7Q_vLlGVx9XW"
+  },
+  "br100nf-l2::u02": {
+    "words": "1QyWs-3_fnZS2c_MrtxHug7J6PRjuHbbQ",
+    "story": "1bDfgn4BbwCHvqmF5U-jh9np4OUPkDuYa"
+  },
+  "br100nf-l2::u03": {
+    "words": "1FcH-ggzjEDzxf-5uiSyGnUPhCCrhi8Uf",
+    "story": "1PkYjSuFeD4gTou3hi2VWVT6lGueGK8rx"
+  },
+  "br100nf-l2::u04": {
+    "words": "161DAf8SYNVA1LzNVCO6-JbwxxE9SWAuc",
+    "story": "1Qe5QQk5-8Su7t5g0HgPi160CYOi1W0Uv"
+  },
+  "br100nf-l2::u05": {
+    "words": "157vOAlj_n5LBTDZVHyYK22WEZt_ebXbB",
+    "story": "1S0FMgcyDf7r9eCbt-FlvHLxZZRExL8H-"
+  },
+  "br100nf-l2::u06": {
+    "words": "1PxrZM8mD_I87HVJnpxfnuMAqFCd1R0us",
+    "story": "1JpbmCPKp0bfTkpWmKTRecK8NuEBFQ2BD"
+  },
+  "br100nf-l2::u07": {
+    "words": "113BQKVGobNsSb0GSsb31Fvl5jOUaUjLb",
+    "story": "1sj02M0c1SzhPxh4wEwQbc6UibUjXOCrh"
+  },
+  "br100nf-l2::u08": {
+    "words": "1hE7cNqPYpSwQWqF9R4I-f-ES1vBnPw_K",
+    "story": "1GZ5zK1o63URyyZZJKO_GaftA5s2fO9Gs"
+  },
+  "br100nf-l2::u09": {
+    "words": "1hgdfnuT2fKYfd5g0eoJ1AvWRHP1zWg_h",
+    "story": "1_H55S7M74hLAr0hxkchqm25_ry2-PIYs"
+  },
+  "br100nf-l2::u10": {
+    "words": "1xOKyU2HkQowsceVswrluYSuKvnny1rcT",
+    "story": "1LbnrnwJZt8L8Yzgxd-PFWs866s3y5vYk"
+  },
+  "br100nf-l2::u11": {
+    "words": "1r9hezocxjmrZItw6J6LyWC--iOjSYsUt",
+    "story": "1Gsc8hGtZzwrI6tZTpS-5cN55E1ZTDfoQ"
+  },
+  "br100nf-l2::u12": {
+    "words": "1of3tMemHUs3-Un3LxhoHzUZS_50vWmnZ",
+    "story": "1Ke5UVGGQMzBulUmv0az78rN_u7Ib9ujy"
+  },
+  "br100nf-l2::u13": {
+    "words": "1eTwKpEQweiiG1vCFXiEsTYDFkYZjjyEj",
+    "story": "1uKUzPzhJoiNL3fyi6fr7byr1AyfUX0Uc"
+  },
+  "br100nf-l2::u14": {
+    "words": "1n0IkjNaOJmOujJyuh9ZYQT7PS5M9ZFr4",
+    "story": "1kwLBQ0UQ7Gxn9Jg_LI6NRh8LUXWYEgVd"
+  },
+  "br100nf-l2::u15": {
+    "words": "11YbbPCBvZ2aeRQbQJol72pCcUI4OSKWi",
+    "story": "1AfI6Hq5tCW8xjJmzJUOPCN0dPPg4ltn9"
+  },
+  "br100nf-l2::u16": {
+    "words": "1B7KP_vpNDZGUx5nJkOWtfw8ITp_dpUAH",
+    "story": "1SLnKw_IiuU_R9uLMuYBXRlkOKKQdY50X"
+  },
+  "br100-l2::u01": {
+    "words": "16GWpRRu-OKjPNNmTaBcxOskL7Ju_QyHZ",
+    "story": "1Ooh8v5EWRBAm8hloa-SRMP60Clqbw-Kk"
+  },
+  "br100-l2::u02": {
+    "words": "16wkiOSvY_jqu1BKxKVVWwP3Pt-mM7FG0",
+    "story": "1qZO3RVROTIqbF54n2kYB24mAkGCgZAZl"
+  },
+  "br100-l2::u03": {
+    "words": "1HQMCyCrVCkwM4ka0GDRkdJ7TSe3N2DGr",
+    "story": "1aTPjyjdybstDKBs7TUpV-0F9xDWAj8jT"
+  },
+  "br100-l2::u04": {
+    "words": "1fGLgak8RnDPtf-Hjrs7G6hGDHCsFshj5",
+    "story": "1kh98V-UCjV2K0kMpWochtm4seuTATnZ6"
+  },
+  "br100-l2::u05": {
+    "words": "1DbZAjHN1wEG5jm5h19goZp6_Euv89NOL",
+    "story": "1WPp2AajlIVo9ge3IPDZNkOgmUDYp6nmD"
+  },
+  "br100-l2::u06": {
+    "words": "16Ub1YiDqtM5E4SU60cewXFgZBlcEXqP5",
+    "story": "1uw4rF5-563hxlVl-YeUc7QSoQrTMVr3n"
+  },
+  "br100-l2::u07": {
+    "words": "1-eVjhvG4fIcXTIIHqjvm2A_akxZNVEoG",
+    "story": "1y6TDBlZ-g4wJuOCebN4Gb_U24rIX5Ez_"
+  },
+  "br100-l2::u08": {
+    "words": "13O0gHeGM1WNErW3KI2NGli3IsnnifpdO",
+    "story": "1PFbCykDBZX7__t_Bz-OQkiMOBuvMOjzp"
+  },
+  "br100-l2::u09": {
+    "words": "1iO3VWR80LGRw8ITh-1ZE40E-coOCOJT4",
+    "story": "1tWQXWgSIm4f0opNKd5xCPQmOwdJTO--5"
+  },
+  "br100-l2::u10": {
+    "words": "1xai34isWRSyMRvi-_NvqMNnysUAOTp-T",
+    "story": "1LC9Y9na4G5sZaDlvENijG32FW8S6iRrT"
+  },
+  "br100-l2::u11": {
+    "words": "1Ztkq9Px-BhWsaN46XR5P_qMPDrJ6vpW-",
+    "story": "1mTnt_NBWPKOMqZPMUzhlTDwxtqaovONO"
+  },
+  "br100-l2::u12": {
+    "words": "1Y4rQFrtWkEeRUxtE5Ja1BOW7QAGnLUCR",
+    "story": "1TNXyXsJhGCb111l_uPFXTnfjpuYqOQ0d"
+  },
+  "br100-l2::u13": {
+    "words": "1Ve-ZS2lBl4twaAdaZnDvFXdQYXtKpORg",
+    "story": "1Ur9gjOtz--bPzE1MLNHoKrw6qYGdwfuQ"
+  },
+  "br100-l2::u14": {
+    "words": "1Ew5hHKFdkZTmqkBqwoCHUIDMwr-I8roW",
+    "story": "1FTYPcQx4qnpvZjwnsuLBqM1-9l2ZpxGE"
+  },
+  "br100-l2::u15": {
+    "words": "1GC3f_rs5gjkJDEQt71dN7kn6yGowqJLb",
+    "story": "1dgqsh6BODc7jYssMwkma0MIrSTWeyYBj"
+  },
+  "br100-l2::u16": {
+    "words": "1K2zmPxNjQr47x0BnIuXuVpd1tjm_FXMe",
+    "story": "1bXboo1Dr8oDEp_UuXBRJmEJCjJjmt7kp"
+  },
+  "br100nf-l3::u01": {
+    "words": "1G3g4wfxDuDi2Zse46f2nTdURS-xgHjbF",
+    "story": "1U-MK5F61TVYJhRykpqANnEIBVHxLEOiO"
+  },
+  "br100nf-l3::u02": {
+    "words": "1ND_Ld72hQRDhhfKHL7INrSHhIQtqPSxJ",
+    "story": "1xPEwj4iJUtwMvl0K5LSKRDucT8yDMDjM"
+  },
+  "br100nf-l3::u03": {
+    "words": "1Nnbm2nWE0woP4yPrrqZpegADNkRsdyh8",
+    "story": "1AP6dpD6Gb5ZDumdLmgrHi3dyNHDqgjTK"
+  },
+  "br100nf-l3::u04": {
+    "words": "1udKVQhMzmQHi78LhCiQN9hNwzl5jI5kl",
+    "story": "1kHk3LWJWC0_X-HNvd8P6_cACPVEM78lx"
+  },
+  "br100nf-l3::u05": {
+    "words": "1-ZLdrp1lQIm0DK7w1YEMXcgh-xUz_CMQ",
+    "story": "1e8P1PmOmMJ58f6dSOfp9S5jR8JgeHGIn"
+  },
+  "br100nf-l3::u06": {
+    "words": "1EVsTDEOzCzIbt0EIhVz1ZYvDvXdnpBVM",
+    "story": "1YnxDahxvD9Qv3oxhhUDVK3D5W5NJgiwO"
+  },
+  "br100nf-l3::u07": {
+    "words": "1Twyikksuvy-TIhppIntOJ9-tzUFCmRlg",
+    "story": "1wMsPaKkZ8itS1GdMcx3FA0OMXMrkZXl0"
+  },
+  "br100nf-l3::u08": {
+    "words": "1-350q_K1y9bfsljP2SrI4Qz0iJXPiiR5",
+    "story": "1YdZNRITV7-EyUz6MZAO3Y2hPz-TU7Qey"
+  },
+  "br100nf-l3::u09": {
+    "words": "1zWwc1XEGuc_rbiDC4RKAyoOJrGaBckU4",
+    "story": "1cRTXMUHxqYJHdApl28ClOz2uGsbu3n3B"
+  },
+  "br100nf-l3::u10": {
+    "words": "1a5UCvUXRl_bSi4n3gCTdlUSL_I2joxXi",
+    "story": "1VKw9hInSPCUsJ10vNIV5px5I48dN2nCn"
+  },
+  "br100nf-l3::u11": {
+    "words": "11wlUEZKfGX23Xmd8J5aPjULIet4ngQCt",
+    "story": "1n0mMDrAq6KS90PEjsdqzxxTKCRqbO35Y"
+  },
+  "br100nf-l3::u12": {
+    "words": "17h6ch4yx0JnfmG6iR29KCCpn3qaJsnIw",
+    "story": "16e8c8W6zCoXnns1a6kby19Krc_ElX1do"
+  },
+  "br100nf-l3::u13": {
+    "words": "1qlPsQZQzSc2ZjUEG4Ok-qUyigbB1qmnw",
+    "story": "1wACbIvdug-wTxMDQM6c7yECXJcJ5gK4_"
+  },
+  "br100nf-l3::u14": {
+    "words": "15BKGDlbvPyNnJBXx-6ipmIeKlxUeql8k",
+    "story": "1OOzHw0msTEAGeMBCEEKiuXoMMZxU8Ktl"
+  },
+  "br100nf-l3::u15": {
+    "words": "1AYKAyhxt7KatFvyJeM6b7r_tbOTLHAM2",
+    "story": "1gE0ktsobwNpFWugF4Mc-UvfQpICZJTIy"
+  },
+  "br100nf-l3::u16": {
+    "words": "1jmPFxTdqwBbyhI8BDeSWG1IYPfOT30U9",
+    "story": "1g1WaDOTv0pk2IC2FXJU3uJwyjmYuK72T"
+  },
+  "br100-l3::u01": {
+    "words": "11-tjuyaXZH2QBpPpZgaA5N9TO1MQqhXS",
+    "story": "1NuiNZhUWOSFVRuDy4jEAF4dF0MP1dEZi"
+  },
+  "br100-l3::u02": {
+    "words": "1GNts_Pg2i7PRnOp2e1J5vVqs0ypGqj1m",
+    "story": "1YGuUbZ8GX6FAeUKBchLv_hA4GX8Qfyl3"
+  },
+  "br100-l3::u03": {
+    "words": "1UQU0Epjkt4EYujD5205puitsYYFmVFzr",
+    "story": "1VcV6nhCQZZCQ8DFRpAyA0q-4wmQV6I8y"
+  },
+  "br100-l3::u04": {
+    "words": "14rV_g2qGKGhGBDKFmx7xa2tEEmrfHvdo",
+    "story": "1DV98tqeJZ6HzMejgGX_rAXFrVlN0nKaP"
+  },
+  "br100-l3::u05": {
+    "words": "1Oalk6VbAOSQm0fgLu3j9Ee6mjcn3xkRg",
+    "story": "1Yz1hN14Wo87Xauhz-WAg-xyLleylzPGE"
+  },
+  "br100-l3::u06": {
+    "words": "19_3wxaB0-tXMymmFIXO9AwwRE5CZ4cg2",
+    "story": "1ewjpABS_zxHtvOJaVLtabYF9Pnwfz82F"
+  },
+  "br100-l3::u07": {
+    "words": "1nHFVTteSSZ8cFWvSu27G3v5wQPhXd9d3",
+    "story": "16n4dKnG4ImzX8gKsKBIp06l8RuBlhdpR"
+  },
+  "br100-l3::u08": {
+    "words": "1_88s3ZyM4WzQZ1PDvOXVMxEz_Rf9Wptw",
+    "story": "1lBOq2OHOrvrcT5lQMXQ8CFpB4iNV8poo"
+  },
+  "br100-l3::u09": {
+    "words": "1J9_j-nvnnTRClGogVB7mKVaEiuwOdSVh",
+    "story": "1plyOf__QZDh6wWMCKBwcFUw8kFMf_MpS"
+  },
+  "br100-l3::u10": {
+    "words": "1iyNNCPwE0gVi0viZRYW2Dzy3-25_qTQG",
+    "story": "1HxK0RwfheiEgR7VKKW9Kq6rmsaDRYnAC"
+  },
+  "br100-l3::u11": {
+    "words": "1RYgtDlFHgUwuFgvs1mUEKE25EhgeS7GZ",
+    "story": "12VyVR3CydE_Fed5VRf5c3e520brdUtac"
+  },
+  "br100-l3::u12": {
+    "words": "1-AlK-EsA1Af_E6E4rzCnhxAmEfklyEtm",
+    "story": "1Vad6SqEk4BeI0De5cqxYCNn7wCozxdB_"
+  },
+  "br100-l3::u13": {
+    "words": "1fjyfPvTWybyfBmi5favPtCJ23WhDgdqI",
+    "story": "1FjRzZQFgIRLqufFNPSS918hcExlF47Ax"
+  },
+  "br100-l3::u14": {
+    "words": "1BI7II4TDq9TzXwm4Fo1c4PTuUG9RcvpT",
+    "story": "1fNhScDRllQskHJfkttan-_iiXtae4X2W"
+  },
+  "br100-l3::u15": {
+    "words": "1k_XJi5PEzpzhgpggvC5y1X0Bp-7x21yd",
+    "story": "1xTvHcpxz6_WVJNxbkwVn-fFT-kN970Zd"
+  },
+  "br100-l3::u16": {
+    "words": "1qctU64MhbEQknrC6LkbHxWTU3NPaaMbr",
+    "story": "1YVk8xphmd9qwuz94hVNzn2j9C8uiJK34"
+  }
+};
+
+  function normalizeAudioKey(rawKey) {
+    const s = String(rawKey || "").trim().toLowerCase().replace(/\s+/g, "");
+    const m = s.match(/^(br100nf-l[23]|br100-l[23])(?:::|:|_|-)?u?0?(\d{1,2})$/);
+    if (m) {
+      return m[1] + "::u" + String(Number(m[2])).padStart(2, "0");
+    }
+    return String(rawKey || "").trim();
+  }
+
+  function parseLooseAudioMap(rawText) {
+    let s = String(rawText || "").trim();
+    if (!s) return null;
+    s = s.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "");
+    s = s.replace(/[\u201C\u201D]/g, '"').replace(/[\u2018\u2019]/g, "'");
+    let parsed = safeParse(s, null);
+    if (!parsed) {
+      const cleaned = s.replace(/,\s*([\}\]])/g, "$1");
+      parsed = safeParse(cleaned, null);
+    }
+    if (!parsed) return null;
+    if (parsed.audio && typeof parsed.audio === "object") parsed = parsed.audio;
+    if (Array.isArray(parsed)) {
+      const obj = {};
+      parsed.forEach((item) => {
+        if (item && item.key) obj[item.key] = { words: item.words || "", story: item.story || "" };
+      });
+      return obj;
+    }
+    return typeof parsed === "object" ? parsed : null;
+  }
+
+  function applyAudioMapEntries(parsedObj) {
+    const map = Object.assign({}, DEFAULT_AUDIO_MAP, loadAudioMap());
+    let applied = 0;
+    Object.keys(parsedObj).forEach((rawKey) => {
+      const val = parsedObj[rawKey];
+      if (!val || typeof val !== "object") return;
+      const normKey = normalizeAudioKey(rawKey);
+      const words = extractDriveFileId(val.words) || String(val.words || "").trim();
+      const story = extractDriveFileId(val.story) || String(val.story || "").trim();
+      map[normKey] = Object.assign({}, map[normKey] || {}, { words: words, story: story });
+      applied += 1;
+    });
+    saveAudioMap(map);
+    return applied;
+  }
+
+  function loadAudioMap() {
+    const m = safeParse(localStorage.getItem(AUDIO_MAP_KEY) || "{}", {});
+    return m && typeof m === "object" ? m : {};
+  }
+
+  function saveAudioMap(m) {
+    localStorage.setItem(AUDIO_MAP_KEY, JSON.stringify(m));
+  }
+
+  function extractDriveFileId(input) {
+    const s = String(input || "").trim();
+    if (!s) return "";
+    if (/^[a-zA-Z0-9_-]{20,}$/.test(s)) return s;
+    const m = s.match(/\/d\/([a-zA-Z0-9_-]{20,})/) || s.match(/[?&]id=([a-zA-Z0-9_-]{20,})/);
+    return m ? m[1] : "";
+  }
+
+  function getUnitAudio(book, unit) {
+    const map = loadAudioMap();
+    const key = getUnitKey(book.id, unit.id);
+    const localCfg = map[key] || {};
+    const defaultCfg = DEFAULT_AUDIO_MAP[key] || {};
+    const unitCfg = unit.audio || {};
+    return {
+      words: localCfg.words || unitCfg.words || defaultCfg.words || "",
+      story: localCfg.story || unitCfg.story || defaultCfg.story || ""
+    };
+  }
+
+  function renderAudioPlayerEmbed(srcVal) {
+    const raw = String(srcVal || "").trim();
+    if (!raw) return '<div style="font-size:13px; color:#64748B;">이 유닛에 연결된 MP3가 없습니다. Parent Log → 책 · 유닛 추가에서 Drive 파일 ID를 등록해 주세요.</div>';
+    const driveId = extractDriveFileId(raw);
+    if (driveId) {
+      const previewUrl = "https://drive.google.com/file/d/" + encodeURIComponent(driveId) + "/preview";
+      return '<iframe src="' + previewUrl + '" allow="autoplay" loading="lazy"></iframe>';
+    }
+    return '<audio controls preload="none" src="' + escHtml(raw) + '"></audio>';
+  }
+
+  function renderUnitAudioBar(book, unit) {
+    const aud = getUnitAudio(book, unit);
+    const wordsActive = activeAudioSlot === "words" ? " active" : "";
+    const storyActive = activeAudioSlot === "story" ? " active" : "";
+    const playerHtml = activeAudioSlot
+      ? '<div class="audio-player-box">' + renderAudioPlayerEmbed(aud[activeAudioSlot]) + '</div>'
+      : "";
+    return `
+      <section class="audio-bar">
+        <div class="audio-bar-top">
+          <div style="font-size:13.5px; font-weight:800; color:#334155;">🎧 Unit MP3 Audio (Google Drive)</div>
+          <div class="audio-btns">
+            <button type="button" class="audio-btn touch-btn${wordsActive}" data-toggle-audio="words">🔊 New Words MP3${aud.words ? "" : " (미등록)"}</button>
+            <button type="button" class="audio-btn touch-btn${storyActive}" data-toggle-audio="story">📖 Story Audio MP3${aud.story ? "" : " (미등록)"}</button>
+            ${activeAudioSlot ? '<button type="button" class="audio-btn touch-btn" data-toggle-audio="close">✕ 닫기</button>' : ""}
+          </div>
+        </div>
+        ${playerHtml}
+      </section>
+    `;
+  }
+
+  let appState = loadState();
+  let booksList = getAllBooks();
+  let ui = {
+    view: "home",
+    bookId: booksList[0] ? booksList[0].id : "",
+    unitGroup: "all",
+    unitId: null,
+    unitTab: "wordbook",
+    wbFilter: "all",
+    parentTab: "summary",
+    quiz: null
+  };
+
+  function getCurrentBook() {
+    booksList = getAllBooks();
+    return booksList.find((b) => b.id === ui.bookId) || booksList[0] || null;
+  }
+
+  function getCurrentUnit() {
+    const book = getCurrentBook();
+    if (!book || !ui.unitId) return null;
+    return (book.units || []).find((u) => u.id === ui.unitId) || null;
+  }
+
+  function setBodyTheme(theme) {
+    document.body.className = "t-" + (theme || "mint");
+  }
+
+  function startNewQuiz(book, unit) {
+    ui.quiz = {
+      bookId: book.id,
+      unitId: unit.id,
+      logVol: unit.logVol || (book.logPrefix + " U" + String(unit.num).padStart(2, "0")),
+      round: 1,
+      queue: unit.questions.map((q) => q.q),
+      index: 0,
+      firstTryRight: 0,
+      rescuedSet: new Set(),
+      missedThisRound: [],
+      answeredChoice: null,
+      answeredRight: null,
+      clueShown: false,
+      roundDone: false,
+      qStartTime: Date.now(),
+      roundOutcomes: {}
+    };
+  }
+
+  function startNextRetryRound() {
+    if (!ui.quiz || !ui.quiz.missedThisRound.length) return;
+    ui.quiz.round += 1;
+    ui.quiz.queue = ui.quiz.missedThisRound.slice();
+    ui.quiz.missedThisRound = [];
+    ui.quiz.index = 0;
+    ui.quiz.answeredChoice = null;
+    ui.quiz.answeredRight = null;
+    ui.quiz.clueShown = ui.quiz.round >= 3;
+    ui.quiz.roundDone = false;
+    ui.quiz.qStartTime = Date.now();
+    ui.quiz.roundOutcomes = {};
+    render();
+  }
+
+  function handleAnswerPick(letter) {
+    const book = getCurrentBook();
+    const unit = getCurrentUnit();
+    const qz = ui.quiz;
+    if (!book || !unit || !qz || qz.answeredChoice !== null || qz.roundDone) return;
+
+    const qNum = qz.queue[qz.index];
+    const qObj = unit.questions.find((x) => x.q === qNum);
+    if (!qObj) return;
+
+    const isRight = letter === qObj.ans;
+    const elapsedSec = Math.max(1, Math.round((Date.now() - qz.qStartTime) / 1000));
+    const isFirstRound = qz.round === 1;
+
+    qz.answeredChoice = letter;
+    qz.answeredRight = isRight;
+
+    if (isRight) {
+      qz.rescuedSet.add(qNum);
+      if (isFirstRound) qz.firstTryRight += 1;
+      qz.roundOutcomes[qNum] = "right";
+    } else {
+      qz.missedThisRound.push(qNum);
+      qz.roundOutcomes[qNum] = "saved";
+    }
+
+    recordLogRow({
+      vol: qz.logVol,
+      question: qObj.id || ("Q" + qObj.q),
+      word: qObj.word,
+      type: qObj.type,
+      firstTryCorrect: isFirstRound && isRight,
+      retries: qz.round - 1,
+      chosenAnswer: letter,
+      correctAnswer: qObj.ans,
+      durationSec: elapsedSec
+    });
+
+    const us = ensureUnitState(book.id, unit.id);
+    if (qz.rescuedSet.size > us.bestStars) us.bestStars = qz.rescuedSet.size;
+    if (qz.firstTryRight > us.firstTryBest) us.firstTryBest = qz.firstTryRight;
+    if (qz.rescuedSet.size >= unit.questions.length) us.completed = true;
+    us.lastPlayed = new Date().toISOString();
+    saveState();
+
+    render();
+  }
+
+  function handleNextQuestion() {
+    const qz = ui.quiz;
+    if (!qz) return;
+    if (qz.index + 1 < qz.queue.length) {
+      qz.index += 1;
+      qz.answeredChoice = null;
+      qz.answeredRight = null;
+      qz.clueShown = qz.round >= 3;
+      qz.qStartTime = Date.now();
+    } else {
+      qz.roundDone = true;
+    }
+    render();
+  }
+
+  function calcTotalStars() {
+    let earned = 0, max = 0;
+    booksList.forEach((b) => {
+      (b.units || []).forEach((u) => {
+        max += (u.questions || []).length;
+        const us = appState.units[getUnitKey(b.id, u.id)];
+        if (us) earned += Math.min((u.questions || []).length, us.bestStars || 0);
+      });
+    });
+    return { earned, max };
+  }
+
+  function renderTopbar() {
+    const totals = calcTotalStars();
+    const pending = loadQueue().length;
+    const cfg = loadLocalConfig();
+    const hasWebhook = isValidWebhook(cfg.webhookUrl);
+    let syncBadge = "";
+    if (pending > 0 && hasWebhook) {
+      syncBadge = '<button type="button" class="pill-sync pending touch-btn" data-action="flush-sync">⏳ ' + pending + ' pending</button>';
+    } else if (hasWebhook) {
+      syncBadge = '<span class="pill-sync synced">☁️ Synced</span>';
+    } else {
+      syncBadge = '<span class="pill-sync">💾 Local</span>';
+    }
+
+    return `
+      <header class="topbar">
+        <div class="topbar-inner">
+          <button type="button" class="brand" data-action="go-home">
+            <div class="brand-icon">B</div>
+            <div>
+              <div class="brand-title">Lucas's Bricks Reading Vocab</div>
+              <div class="brand-sub">G1–G2 Word Book &amp; AR Quiz Studio</div>
+            </div>
+          </button>
+          <div class="top-right">
+            <span class="pill-star">⭐ ${totals.earned} / ${totals.max}</span>
+            ${syncBadge}
+            <button type="button" class="parent-gear-btn touch-btn" data-action="open-parent" aria-label="Parent Log" title="어머님용 기록장">
+              ${SVG.gear}
+            </button>
+          </div>
+        </div>
+      </header>
+    `;
+  }
+
+  function renderHome() {
+    const book = getCurrentBook();
+    if (!book) return '<div class="container"><div class="result-card"><h2>No books loaded</h2><p>Make sure bricks-data.js is in the same folder.</p></div></div>';
+    setBodyTheme(book.badgeColor || "mint");
+
+    let bookStars = 0, bookMax = 0, doneUnits = 0;
+    (book.units || []).forEach((u) => {
+      bookMax += (u.questions || []).length;
+      const us = appState.units[getUnitKey(book.id, u.id)];
+      if (us) {
+        bookStars += Math.min((u.questions || []).length, us.bestStars || 0);
+        if (us.completed) doneUnits += 1;
+      }
+    });
+    const pct = bookMax ? Math.round((bookStars / bookMax) * 100) : 0;
+
+    const bookTabsHtml = booksList.map((b) => {
+      let bStars = 0, bMax = 0;
+      (b.units || []).forEach((u) => {
+        bMax += (u.questions || []).length;
+        const us = appState.units[getUnitKey(b.id, u.id)];
+        if (us) bStars += Math.min((u.questions || []).length, us.bestStars || 0);
+      });
+      const active = b.id === book.id ? " active" : "";
+      return `
+        <button type="button" class="book-tab touch-btn${active}" data-select-book="${escHtml(b.id)}">
+          <div>
+            <div class="book-tab-title">${escHtml(b.title)}</div>
+            <div class="book-tab-meta">${escHtml(b.level || "")} · ${(b.units || []).length} Units</div>
+          </div>
+          <span class="book-tab-badge">⭐ ${bStars}/${bMax}</span>
+        </button>
+      `;
+    }).join("");
+
+    const units = book.units || [];
+    const groups = [{ key: "all", label: "All Units (" + units.length + ")" }];
+    for (let i = 0; i < units.length; i += 4) {
+      const start = units[i].num;
+      const end = units[Math.min(i + 3, units.length - 1)].num;
+      groups.push({ key: start + "-" + end, label: "Units " + start + "–" + end });
+    }
+    if (!groups.some((g) => g.key === ui.unitGroup)) ui.unitGroup = "all";
+
+    const groupHtml = groups.map((g) => `
+      <button type="button" class="filter-pill touch-btn${ui.unitGroup === g.key ? " active" : ""}" data-unit-group="${escHtml(g.key)}">${escHtml(g.label)}</button>
+    `).join("");
+
+    const visibleUnits = units.filter((u) => {
+      if (ui.unitGroup === "all") return true;
+      const [s, e] = ui.unitGroup.split("-").map(Number);
+      return u.num >= s && u.num <= e;
+    });
+
+    const cardsHtml = visibleUnits.map((u) => {
+      const us = appState.units[getUnitKey(book.id, u.id)] || {};
+      const stars = us.bestStars || 0;
+      const totalQ = (u.questions || []).length;
+      const newCnt = Object.values(us.wordStatus || {}).filter((v) => v === "new").length;
+      return `
+        <button type="button" class="unit-card t-${escHtml(u.theme || "mint")} touch-btn" data-open-unit="${escHtml(u.id)}">
+          <div>
+            <div class="unit-card-top">
+              <span class="unit-chip">UNIT ${String(u.num).padStart(2, "0")}</span>
+              ${us.completed ? '<span class="unit-done-tag">✓ Complete</span>' : ''}
+            </div>
+            <div class="unit-title">${escHtml(u.title)}</div>
+          </div>
+          <div class="unit-card-foot">
+            <span class="unit-stars">⭐ ${stars} / ${totalQ}</span>
+            <span>${newCnt > 0 ? ("New: " + newCnt) : ((u.words || []).length + " words")}</span>
+          </div>
+        </button>
+      `;
+    }).join("");
+
+    return `
+      <main class="container">
+        <div class="book-tabs no-scrollbar">${bookTabsHtml}</div>
+        <section class="book-banner">
+          <div>
+            <h1>${escHtml(book.title)}</h1>
+            <p>Pick a unit to study 12 words in English, then take the AR-style quiz!</p>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label">
+              <span>${doneUnits} / ${units.length} Units Complete</span>
+              <span>${pct}%</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+          </div>
+        </section>
+        <div class="group-bar no-scrollbar">${groupHtml}</div>
+        <div class="unit-grid">${cardsHtml}</div>
+      </main>
+    `;
+  }
+
+  function renderWordBook(book, unit) {
+    const us = ensureUnitState(book.id, unit.id);
+    const words = unit.words || [];
+    const knowCnt = words.filter((w) => us.wordStatus[w.word] === "know").length;
+    const newCnt = words.filter((w) => us.wordStatus[w.word] === "new").length;
+    const unCnt = words.length - knowCnt - newCnt;
+
+    const filtered = words.filter((w) => {
+      const st = us.wordStatus[w.word] || null;
+      if (ui.wbFilter === "know") return st === "know";
+      if (ui.wbFilter === "new") return st === "new";
+      if (ui.wbFilter === "unchecked") return !st;
+      return true;
+    });
+
+    const cards = filtered.map((w) => {
+      const st = us.wordStatus[w.word] || null;
+      const cls = st === "know" ? " is-know" : (st === "new" ? " is-new" : "");
+      return `
+        <article class="word-card${cls}">
+          <div class="word-top">
+            <div class="word-left">
+              <span class="word-num">${w.num}</span>
+              <span class="word-main">${escHtml(w.word)}</span>
+              <span class="pos-pill">${escHtml(w.pos || "")}</span>
+            </div>
+            <button type="button" class="tts-btn touch-btn" data-speak="${escHtml(w.word)}" aria-label="Listen to ${escHtml(w.word)}">
+              ${SVG.speaker}
+            </button>
+          </div>
+          <div class="word-meaning">${escHtml(w.meaning)}</div>
+          <div class="word-example">
+            <span>"${escHtml(w.example)}"</span>
+            <button type="button" class="mini-speak touch-btn" data-speak="${escHtml(w.example)}" aria-label="Listen to example">
+              ${SVG.miniSpeaker}
+            </button>
+          </div>
+          ${w.hint ? `<span class="word-hint">${escHtml(w.hint)}</span>` : ""}
+          <div class="self-check-row">
+            <button type="button" class="check-btn touch-btn${st === "know" ? " know-active" : ""}" data-word-check="${escHtml(w.word)}" data-word-num="${w.num}" data-status="know">
+              ${SVG.checkCircle} I know it!
+            </button>
+            <button type="button" class="check-btn touch-btn${st === "new" ? " new-active" : ""}" data-word-check="${escHtml(w.word)}" data-word-num="${w.num}" data-status="new">
+              ${SVG.questionCircle} New word
+            </button>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    return `
+      <div class="wb-toolbar">
+        <div class="wb-filters">
+          <button type="button" class="filter-pill touch-btn${ui.wbFilter === "all" ? " active" : ""}" data-wb-filter="all">All (${words.length})</button>
+          <button type="button" class="filter-pill touch-btn${ui.wbFilter === "know" ? " active" : ""}" data-wb-filter="know">I know it! (${knowCnt})</button>
+          <button type="button" class="filter-pill touch-btn${ui.wbFilter === "new" ? " active" : ""}" data-wb-filter="new">New word (${newCnt})</button>
+          <button type="button" class="filter-pill touch-btn${ui.wbFilter === "unchecked" ? " active" : ""}" data-wb-filter="unchecked">Unchecked (${unCnt})</button>
+        </div>
+        <button type="button" class="primary-cta touch-btn" data-unit-tab="quiz">Start AR Quiz &rarr;</button>
+      </div>
+      ${filtered.length ? `<div class="wb-grid">${cards}</div>` : `<div class="result-card"><p class="result-sub" style="margin:0;">No words match this filter yet!</p></div>`}
+      <div style="text-align:center; margin-top:24px;">
+        <button type="button" class="primary-cta touch-btn" data-unit-tab="quiz">Ready for the 12-Question AR Quiz? &rarr;</button>
+      </div>
+    `;
+  }
+
+  function renderQuiz(book, unit) {
+    if (!ui.quiz || ui.quiz.bookId !== book.id || ui.quiz.unitId !== unit.id) startNewQuiz(book, unit);
+    const qz = ui.quiz;
+    const totalUnitQs = unit.questions.length;
+
+    if (qz.roundDone) {
+      const missedCount = qz.missedThisRound.length;
+      if (missedCount > 0) {
+        return `
+          <div class="quiz-shell">
+            <div class="result-card">
+              <div class="result-emoji">🎯</div>
+              <h2 class="result-title">${qz.round === 1 ? "Round 1 Complete!" : ("Retry Round " + qz.round + " Complete!")}</h2>
+              <p class="result-sub">
+                ${qz.round === 1
+                  ? ("Awesome effort, Lucas! You solved " + qz.firstTryRight + " out of " + totalUnitQs + " on your first try. Now let's rescue the " + missedCount + " saved question" + (missedCount > 1 ? "s" : "") + "!")
+                  : ("Great progress! Only " + missedCount + " question" + (missedCount > 1 ? "s" : "") + " left to rescue—you've got this!")}
+              </p>
+              <div class="score-row">
+                <div class="score-box"><div class="score-box-val">${qz.firstTryRight} / ${totalUnitQs}</div><div class="score-box-lbl">First-Try Score</div></div>
+                <div class="score-box"><div class="score-box-val">⭐ ${qz.rescuedSet.size} / ${totalUnitQs}</div><div class="score-box-lbl">Words Rescued</div></div>
+                <div class="score-box"><div class="score-box-val">${missedCount}</div><div class="score-box-lbl">Left to Try Again</div></div>
+              </div>
+              <div class="result-actions">
+                <button type="button" class="primary-cta touch-btn" data-action="start-retry">Try Missed Questions Again (${missedCount}) &rarr;</button>
+                <button type="button" class="secondary-cta touch-btn" data-unit-tab="wordbook">Check Word Book</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const nextUnit = (book.units || []).find((u) => u.num === unit.num + 1);
+      return `
+        <div class="quiz-shell">
+          <div class="result-card">
+            <div class="result-emoji">🏆</div>
+            <h2 class="result-title">Unit ${unit.num} Complete, Lucas!</h2>
+            <p class="result-sub">Every single word in "${escHtml(unit.title)}" is rescued and mastered!</p>
+            <div class="score-row">
+              <div class="score-box"><div class="score-box-val">⭐ ${qz.rescuedSet.size} / ${totalUnitQs}</div><div class="score-box-lbl">Stars Earned</div></div>
+              <div class="score-box"><div class="score-box-val">${qz.firstTryRight} / ${totalUnitQs}</div><div class="score-box-lbl">First-Try Score</div></div>
+              <div class="score-box"><div class="score-box-val">Round ${qz.round}</div><div class="score-box-lbl">Finished In</div></div>
+            </div>
+            <div class="result-actions">
+              ${nextUnit ? `<button type="button" class="primary-cta touch-btn" data-open-unit="${escHtml(nextUnit.id)}">Next: Unit ${nextUnit.num} &rarr;</button>` : ""}
+              <button type="button" class="secondary-cta touch-btn" data-action="restart-quiz">Play Quiz Again</button>
+              <button type="button" class="secondary-cta touch-btn" data-action="go-home">All Units</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    const qNum = qz.queue[qz.index];
+    const qObj = unit.questions.find((x) => x.q === qNum);
+    const letters = ["A", "B", "C", "D"];
+    const dotsHtml = qz.queue.map((num, idx) => {
+      let cls = "q-dot";
+      if (idx === qz.index) cls += " current";
+      else if (qz.roundOutcomes[num] === "right") cls += " right";
+      else if (qz.roundOutcomes[num] === "saved") cls += " saved";
+      return '<span class="' + cls + '"></span>';
+    }).join("");
+
+    const isOpp = qObj.type === "Opposite";
+    const isAnswered = qz.answeredChoice !== null;
+
+    let clueHtml = "";
+    if (qz.round >= 2 && qObj.clue) {
+      if (qz.clueShown) clueHtml = '<div class="clue-box">💡 <strong>Clue:</strong> ' + escHtml(qObj.clue) + '</div>';
+      else if (!isAnswered) clueHtml = '<button type="button" class="clue-toggle-btn touch-btn" data-action="show-clue">💡 Need a Clue?</button>';
+    }
+
+    const choicesHtml = qObj.choices.map((ch, idx) => {
+      const L = letters[idx];
+      let cls = "choice-btn touch-btn";
+      if (isAnswered) {
+        if (L === qz.answeredChoice) cls += qz.answeredRight ? " is-correct" : " is-saved-wrong";
+        else cls += " is-dimmed";
+      }
+      return `
+        <button type="button" class="${cls}" data-pick-choice="${L}" ${isAnswered ? "disabled" : ""}>
+          <span class="choice-letter">${L}</span>
+          <span>${escHtml(ch)}</span>
+        </button>
+      `;
+    }).join("");
+
+    let feedbackHtml = "";
+    if (isAnswered) {
+      const isLastInRound = qz.index + 1 >= qz.queue.length;
+      const nextLabel = isLastInRound ? "See Results &rarr;" : "Next &rarr;";
+      feedbackHtml = qz.answeredRight
+        ? `<div class="feedback-bar ok"><div class="feedback-msg">⭐ ${qz.round === 1 ? "Great job, Lucas!" : "Awesome! You rescued this word!"}</div><button type="button" class="primary-cta touch-btn" data-action="next-question">${nextLabel}</button></div>`
+        : `<div class="feedback-bar retry-saved"><div class="feedback-msg">Saved for a second try later! Let's keep going.</div><button type="button" class="primary-cta touch-btn" data-action="next-question">${nextLabel}</button></div>`;
+    }
+
+    return `
+      <div class="quiz-shell">
+        <div class="quiz-top-bar">
+          <span class="round-badge${qz.round > 1 ? " retry" : ""}">
+            ${qz.round === 1 ? ("Question " + (qz.index + 1) + " of " + qz.queue.length) : ("Retry Round " + qz.round + " · " + (qz.index + 1) + " of " + qz.queue.length)}
+          </span>
+          <div class="quiz-dots">${dotsHtml}</div>
+          <span style="font-size:13px; font-weight:800; color:#64748B;">⭐ ${qz.rescuedSet.size} / ${totalUnitQs}</span>
+        </div>
+        <section class="quiz-card">
+          ${isOpp ? '<div class="opp-alert">OPPOSITE ↔ NOT SAME!</div>' : ""}
+          <div class="quiz-context">${qObj.context}</div>
+          <h3 class="quiz-prompt">${qObj.prompt}</h3>
+          ${clueHtml}
+          <div class="choices-list">${choicesHtml}</div>
+          ${feedbackHtml}
+        </section>
+      </div>
+    `;
+  }
+
+  function renderUnitView() {
+    const book = getCurrentBook();
+    const unit = getCurrentUnit();
+    if (!book || !unit) { ui.view = "home"; return renderHome(); }
+    setBodyTheme(unit.theme || "mint");
+
+    return `
+      <main class="container">
+        <section class="unit-header">
+          <button type="button" class="back-btn touch-btn" data-action="go-home">&larr; Units</button>
+          <div class="unit-head-info">
+            <div class="unit-head-eyebrow">${escHtml(book.shortTitle || book.title)} · Unit ${unit.num}</div>
+            <div class="unit-head-title">${escHtml(unit.title)}</div>
+            <p class="unit-head-sub">${escHtml(unit.intro || "")}</p>
+          </div>
+          <div class="mode-tabs">
+            <button type="button" class="mode-tab touch-btn${ui.unitTab === "wordbook" ? " active" : ""}" data-unit-tab="wordbook">📖 Word Book</button>
+            <button type="button" class="mode-tab touch-btn${ui.unitTab === "quiz" ? " active" : ""}" data-unit-tab="quiz">✨ AR Quiz</button>
+          </div>
+        </section>
+        ${renderUnitAudioBar(book, unit)}
+        ${ui.unitTab === "wordbook" ? renderWordBook(book, unit) : renderQuiz(book, unit)}
+      </main>
+    `;
+  }
+
+  function render() {
+    const root = document.getElementById("app");
+    if (!root) return;
+    root.innerHTML = renderTopbar() + (ui.view === "unit" ? renderUnitView() : renderHome());
+  }
+
+  function renderParentModalBody() {
+    const body = document.getElementById("parent-modal-body");
+    if (!body) return;
+
+    document.querySelectorAll("#parent-tabs .mtab").forEach((btn) => {
+      btn.classList.toggle("active", btn.getAttribute("data-ptab") === ui.parentTab);
+    });
+
+    if (ui.parentTab === "summary") {
+      const quizLogs = appState.logs.filter((l) => l.type !== "WordCheck" && /^Q\d+$/i.test(l.question));
+      const firstRoundLogs = quizLogs.filter((l) => Number(l.retries) === 0);
+      const firstRight = firstRoundLogs.filter((l) => l.firstTryCorrect).length;
+      const ftAcc = firstRoundLogs.length ? Math.round((firstRight / firstRoundLogs.length) * 100) : 0;
+      const totalRetries = quizLogs.filter((l) => Number(l.retries) > 0).length;
+
+      const newWords = [];
+      booksList.forEach((b) => {
+        (b.units || []).forEach((u) => {
+          const us = appState.units[getUnitKey(b.id, u.id)];
+          if (!us || !us.wordStatus) return;
+          Object.keys(us.wordStatus).forEach((w) => {
+            if (us.wordStatus[w] === "new") newWords.push(w + " (" + b.logPrefix + " U" + String(u.num).padStart(2, "0") + ")");
+          });
+        });
+      });
+
+      const missedMap = {};
+      firstRoundLogs.forEach((l) => {
+        if (!l.firstTryCorrect && l.word) {
+          const key = l.word + " (" + l.vol + ")";
+          missedMap[key] = (missedMap[key] || 0) + 1;
+        }
+      });
+      const missedList = Object.entries(missedMap).sort((a, b) => b[1] - a[1]).slice(0, 30);
+
+      const skillRows = SKILL_TYPES.map((st) => {
+        const rows = firstRoundLogs.filter((l) => l.type === st);
+        const ok = rows.filter((l) => l.firstTryCorrect).length;
+        const acc = rows.length ? Math.round((ok / rows.length) * 100) + "%" : "—";
+        const ret = quizLogs.filter((l) => l.type === st && Number(l.retries) > 0).length;
+        return `<tr><td><strong>${st}</strong></td><td>${rows.length}</td><td>${acc}</td><td>${ret}</td></tr>`;
+      }).join("");
+
+      const unitRows = [];
+      booksList.forEach((b) => {
+        (b.units || []).forEach((u) => {
+          const us = appState.units[getUnitKey(b.id, u.id)] || {};
+          const newC = Object.values(us.wordStatus || {}).filter((v) => v === "new").length;
+          unitRows.push(`
+            <tr>
+              <td><strong>${escHtml(u.logVol || (b.logPrefix + " U" + String(u.num).padStart(2, "0")))}</strong></td>
+              <td>${escHtml(u.title)}</td>
+              <td>${us.firstTryBest || 0} / ${(u.questions || []).length}</td>
+              <td>⭐ ${us.bestStars || 0} / ${(u.questions || []).length}</td>
+              <td>${newC}</td>
+              <td>${us.completed ? "✅ 완료" : "진행 전"}</td>
+            </tr>
+          `);
+        });
+      });
+
+      body.innerHTML = `
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-lbl">첫 시도 풀이 문항</div><div class="kpi-val">${firstRoundLogs.length}</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">첫 시도 정답률</div><div class="kpi-val">${ftAcc}%</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">재시도(오답 구출) 횟수</div><div class="kpi-val">${totalRetries}</div></div>
+          <div class="kpi-card"><div class="kpi-lbl">New word (?) 체크</div><div class="kpi-val">${newWords.length}</div></div>
+        </div>
+        <div class="p-section">
+          <h3>AR/SR 유형별 첫 시도 정답률</h3>
+          <table class="p-table">
+            <thead><tr><th>유형</th><th>첫 시도 문항 수</th><th>첫 시도 정답률</th><th>재시도 횟수</th></tr></thead>
+            <tbody>${skillRows}</tbody>
+          </table>
+        </div>
+        <div class="p-section">
+          <h3>New word (?) 체크 단어 (${newWords.length})</h3>
+          <div class="chip-wrap">${newWords.length ? newWords.map((w) => '<span class="word-chip">' + escHtml(w) + '</span>').join("") : '<span style="color:#64748B; font-size:13px;">아직 체크된 새 단어가 없습니다.</span>'}</div>
+        </div>
+        <div class="p-section">
+          <h3>첫 시도에서 틀린 단어 (오답 복습 대상)</h3>
+          <div class="chip-wrap">${missedList.length ? missedList.map(([w, c]) => '<span class="word-chip miss">' + escHtml(w) + ' ×' + c + '</span>').join("") : '<span style="color:#64748B; font-size:13px;">아직 기록된 오답이 없습니다.</span>'}</div>
+        </div>
+        <div class="p-section">
+          <h3>전체 책 · 유닛별 진도 현황 (${unitRows.length} Units)</h3>
+          <div style="overflow-x:auto;">
+            <table class="p-table">
+              <thead><tr><th>코드 (Logs Vol)</th><th>유닛 제목</th><th>첫 시도 최고</th><th>구출 별점</th><th>New word</th><th>상태</th></tr></thead>
+              <tbody>${unitRows.join("")}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    } else if (ui.parentTab === "sheets") {
+      const cfg = loadLocalConfig();
+      const pending = loadQueue().length;
+      body.innerHTML = `
+        <div class="form-box">
+          <label class="form-label">Google Sheets Apps Script 웹 앱 URL (/exec)</label>
+          <input type="url" id="webhook-url-input" class="form-input" value="${escHtml(cfg.webhookUrl)}" placeholder="https://script.google.com/macros/s/.../exec" />
+          <p style="font-size:12.5px; color:#64748B; margin:8px 0 0 0;">
+            <strong>Bricks_Reading_Quiz_Log</strong> 시트의 Apps Script 웹 앱 URL을 입력하세요. <code>app-config.js</code>에 저장해 두면 모든 기기에 자동 적용됩니다.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn-dark touch-btn" id="save-webhook-btn">URL 저장</button>
+            <button type="button" class="btn-blue touch-btn" id="test-webhook-btn">테스트 행 전송</button>
+            <button type="button" class="btn-amber touch-btn" id="flush-queue-btn">대기 큐 재전송 (${pending}건)</button>
+            <button type="button" class="btn-green touch-btn" id="pull-sheet-btn">시트 기록 불러오기 (doGet)</button>
+          </div>
+        </div>
+        <div class="form-box">
+          <label class="form-label">CSV 수동 백업 (Google Sheets Logs 탭 10열 표준 형식)</label>
+          <p style="font-size:12.5px; color:#64748B; margin:0 0 8px 0;">
+            현재 이 기기에 누적된 로그: <strong>${appState.logs.length}행</strong> (퀴즈 시도 + WordCheck 자가 체크 포함)
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn-light touch-btn" id="export-csv-btn">📥 CSV 백업 다운로드</button>
+          </div>
+        </div>
+        <div class="form-box">
+          <label class="form-label">어머님용 4자리 PIN 변경 (현재 기기)</label>
+          <div style="display:flex; gap:8px; max-width:280px;">
+            <input type="text" inputmode="numeric" maxlength="6" id="new-pin-input" class="form-input" value="${escHtml(cfg.parentPin)}" />
+            <button type="button" class="btn-dark touch-btn" id="save-pin-btn" style="white-space:nowrap;">PIN 저장</button>
+          </div>
+        </div>
+      `;
+    } else if (ui.parentTab === "books") {
+      const bookItems = booksList.map((b) => `
+        <tr>
+          <td><strong>${escHtml(b.title)}</strong><div style="font-size:11.5px; color:#64748B;">ID: ${escHtml(b.id)} · LogPrefix: ${escHtml(b.logPrefix || "")}</div></td>
+          <td>${(b.units || []).length} Units (${(b.units || []).reduce((s, u) => s + (u.words || []).length, 0)}단어)</td>
+          <td>${b._source === "custom" ? '<button type="button" class="btn-light" style="padding:5px 10px; font-size:12px;" data-remove-custom-book="' + escHtml(b.id) + '">삭제</button>' : (b._hasCustomUnits ? "기본 + 추가 유닛" : "기본 탑재")}</td>
+        </tr>
+      `).join("");
+
+      body.innerHTML = `
+        <div class="form-box">
+          <label class="form-label">현재 로드된 책 목록 (${booksList.length}권)</label>
+          <table class="p-table">
+            <thead><tr><th>책 제목</th><th>규모</th><th>구분</th></tr></thead>
+            <tbody>${bookItems}</tbody>
+          </table>
+          <div class="btn-row">
+            <button type="button" class="btn-green touch-btn" id="export-data-js-btn">📦 bricks-data.js 내보내기 (GitHub 반영용)</button>
+            <button type="button" class="btn-light touch-btn" id="copy-json-template-btn">📋 새 책 추가 JSON 양식 복사</button>
+            <button type="button" class="btn-blue touch-btn" id="open-audio-mapper-btn">🎧 유닛별 Drive MP3 ID 설정</button>
+          </div>
+        </div>
+        <div class="form-box">
+          <label class="form-label">새 책 / 새 유닛 JSON 불러오기</label>
+          <div class="btn-row" style="margin-top:0; margin-bottom:10px;">
+            <label class="btn-blue touch-btn" style="display:inline-flex; align-items:center; cursor:pointer;">
+              📂 .json 파일 선택
+              <input type="file" id="json-file-input" accept=".json,application/json" style="display:none;" />
+            </label>
+          </div>
+          <textarea id="json-paste-input" class="form-textarea" placeholder='{"id":"br100-l3","logPrefix":"BR100-L3","title":"Bricks Reading 100 · Level 3","units":[...]}'></textarea>
+          <div class="btn-row">
+            <button type="button" class="btn-dark touch-btn" id="import-json-btn">➕ JSON 적용하기</button>
+          </div>
+        </div>
+      `;
+    } else if (ui.parentTab === "settings") {
+      body.innerHTML = `
+        <div class="form-box">
+          <label class="form-label">기기 학습 기록 초기화</label>
+          <p style="font-size:13px; color:#475569; margin:0 0 10px 0;">
+            localStorage에 저장된 별점, 단어 자가 체크, 오답 기록, 미전송 대기 큐를 초기화합니다.
+          </p>
+          <button type="button" class="btn-danger touch-btn" id="open-reset-modal-btn">로컬 진도 초기화...</button>
+        </div>
+      `;
+    }
+  }
+
+  function importBooksJsonText(rawText) {
+    const parsed = safeParse(rawText, null);
+    if (!parsed) { showToast("JSON 형식이 올바르지 않습니다."); return; }
+    const items = Array.isArray(parsed) ? parsed : [parsed];
+    const valid = items.filter((b) => b && typeof b.id === "string" && Array.isArray(b.units) && b.units.length > 0);
+    if (!valid.length) { showToast("유효한 책 데이터(id, units 배열)가 없습니다."); return; }
+    const currentCustom = loadCustomBooks();
+    const map = new Map();
+    currentCustom.forEach((b) => map.set(b.id, b));
+    valid.forEach((nb) => {
+      const prefix = nb.logPrefix || nb.id.toUpperCase();
+      nb.units.forEach((u) => {
+        if (!u.logVol) u.logVol = prefix + " U" + String(u.num).padStart(2, "0");
+      });
+      map.set(nb.id, nb);
+    });
+    saveCustomBooks(Array.from(map.values()));
+    booksList = getAllBooks();
+    ui.bookId = valid[0].id;
+    showToast(valid.length + "개 책 데이터가 추가되었습니다!");
+    render();
+    renderParentModalBody();
+  }
+
+  const SAMPLE_JSON_TEMPLATE = JSON.stringify({
+    id: "br100-l3", logPrefix: "BR100-L3", title: "Bricks Reading 100 · Level 3", shortTitle: "100 Reading L3", level: "Level 3", badgeColor: "peach",
+    units: [{ num: 1, id: "u01", logVol: "BR100-L3 U01", title: "Sample Unit Title", theme: "mint", intro: "Short fun English intro!",
+      words: [{ num: 1, word: "curious", pos: "adj.", meaning: "wanting to learn or know more", example: "The curious puppy sniffed every flower.", hint: "Syn: eager" }],
+      questions: [{ id: "Q1", q: 1, word: "curious", type: "Inference", context: "The <u>curious</u> boy asked five questions.", prompt: "If you are <u>curious</u>, you ---.", choices: ["want to learn more", "feel sleepy", "run away", "hide a toy"], ans: "A", clue: "He kept asking questions to learn!" }]
+    }]
+  }, null, 2);
+
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+
+    const action = btn.getAttribute("data-action");
+    if (action === "go-home") { ui.view = "home"; ui.unitId = null; render(); return; }
+    if (action === "flush-sync") { flushSheetQueue(false); return; }
+    if (action === "open-parent") {
+      document.getElementById("pin-input").value = "";
+      document.getElementById("pin-error").textContent = "";
+      document.getElementById("pin-modal").classList.remove("is-hidden");
+      setTimeout(() => document.getElementById("pin-input").focus(), 60);
+      return;
+    }
+    if (action === "show-clue") { if (ui.quiz) { ui.quiz.clueShown = true; render(); } return; }
+    if (action === "next-question") { handleNextQuestion(); return; }
+    if (action === "start-retry") { startNextRetryRound(); return; }
+    if (action === "restart-quiz") { const b = getCurrentBook(), u = getCurrentUnit(); if (b && u) { startNewQuiz(b, u); render(); } return; }
+
+    const bookId = btn.getAttribute("data-select-book");
+    if (bookId) { ui.bookId = bookId; ui.unitGroup = "all"; render(); return; }
+    const ug = btn.getAttribute("data-unit-group");
+    if (ug) { ui.unitGroup = ug; render(); return; }
+    const openUnitId = btn.getAttribute("data-open-unit");
+    if (openUnitId) {
+      ui.view = "unit"; ui.unitId = openUnitId; ui.unitTab = "wordbook"; ui.wbFilter = "all"; ui.quiz = null; activeAudioSlot = null;
+      window.scrollTo({ top: 0, behavior: "smooth" }); render(); return;
+    }
+    const utab = btn.getAttribute("data-unit-tab");
+    if (utab) {
+      ui.unitTab = utab;
+      if (utab === "quiz") {
+        const b = getCurrentBook(), u = getCurrentUnit();
+        if (b && u && (!ui.quiz || ui.quiz.unitId !== u.id || ui.quiz.bookId !== b.id)) startNewQuiz(b, u);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" }); render(); return;
+    }
+    const wbf = btn.getAttribute("data-wb-filter");
+    if (wbf) { ui.wbFilter = wbf; render(); return; }
+    const toggleAudio = btn.getAttribute("data-toggle-audio");
+    if (toggleAudio) {
+      activeAudioSlot = (toggleAudio === "close" || activeAudioSlot === toggleAudio) ? null : toggleAudio;
+      render(); return;
+    }
+    const speakVal = btn.getAttribute("data-speak");
+    if (speakVal) { speakText(speakVal); return; }
+
+    const wcWord = btn.getAttribute("data-word-check");
+    if (wcWord) {
+      const book = getCurrentBook(), unit = getCurrentUnit();
+      if (!book || !unit) return;
+      const status = btn.getAttribute("data-status");
+      const wNum = btn.getAttribute("data-word-num") || "1";
+      const us = ensureUnitState(book.id, unit.id);
+      us.wordStatus[wcWord] = status;
+      saveState();
+      if (status === "new") {
+        const wObj = (unit.words || []).find((x) => x.word === wcWord);
+        if (wObj) speakText(wObj.word + ". " + wObj.meaning);
+      }
+      const logVol = unit.logVol || (book.logPrefix + " U" + String(unit.num).padStart(2, "0"));
+      recordLogRow({ vol: logVol, question: "W" + wNum, word: wcWord, type: "WordCheck", firstTryCorrect: status === "know", retries: 0, chosenAnswer: status, correctAnswer: "know", durationSec: 0 });
+      render(); return;
+    }
+
+    const choiceL = btn.getAttribute("data-pick-choice");
+    if (choiceL) { handleAnswerPick(choiceL); return; }
+    const ptab = btn.getAttribute("data-ptab");
+    if (ptab) { ui.parentTab = ptab; renderParentModalBody(); return; }
+
+    const rmBook = btn.getAttribute("data-remove-custom-book");
+    if (rmBook) {
+      saveCustomBooks(loadCustomBooks().filter((b) => b.id !== rmBook));
+      booksList = getAllBooks();
+      if (!booksList.some((b) => b.id === ui.bookId) && booksList[0]) ui.bookId = booksList[0].id;
+      showToast("추가한 책을 목록에서 제거했습니다."); render(); renderParentModalBody(); return;
+    }
+
+    if (btn.id === "pin-close-btn") document.getElementById("pin-modal").classList.add("is-hidden");
+    else if (btn.id === "pin-submit-btn") {
+      const entered = document.getElementById("pin-input").value.trim();
+      if (entered === String(loadLocalConfig().parentPin)) {
+        document.getElementById("pin-modal").classList.add("is-hidden");
+        document.getElementById("parent-modal").classList.remove("is-hidden");
+        renderParentModalBody();
+      } else {
+        document.getElementById("pin-error").textContent = "PIN이 일치하지 않습니다.";
+      }
+    } else if (btn.id === "parent-close-btn") document.getElementById("parent-modal").classList.add("is-hidden");
+    else if (btn.id === "save-webhook-btn") {
+      const cfg = loadLocalConfig(); cfg.webhookUrl = document.getElementById("webhook-url-input").value.trim(); saveLocalConfig(cfg);
+      showToast("웹 앱 URL을 저장했습니다!"); render(); renderParentModalBody();
+    } else if (btn.id === "test-webhook-btn") {
+      const url = document.getElementById("webhook-url-input").value.trim();
+      const cfg = loadLocalConfig(); if (url) { cfg.webhookUrl = url; saveLocalConfig(cfg); }
+      if (!isValidWebhook(cfg.webhookUrl)) { showToast("올바른 https://script.google.com/.../exec 주소를 입력하세요."); return; }
+      recordLogRow({ vol: "BR100NF-L2 U01", question: "TEST", word: "connection_test", type: "Direct", firstTryCorrect: true, retries: 0, chosenAnswer: "A", correctAnswer: "A", durationSec: 1 });
+      flushSheetQueue(false);
+    } else if (btn.id === "flush-queue-btn") flushSheetQueue(false);
+    else if (btn.id === "pull-sheet-btn") pullLogsFromSheet();
+    else if (btn.id === "export-csv-btn") exportCsvBackup();
+    else if (btn.id === "save-pin-btn") {
+      const np = document.getElementById("new-pin-input").value.trim();
+      if (np.length < 4) { showToast("PIN은 4자리 이상 입력하세요."); return; }
+      const cfg = loadLocalConfig(); cfg.parentPin = np; saveLocalConfig(cfg); showToast("PIN이 변경되었습니다!");
+    } else if (btn.id === "open-audio-mapper-btn") {
+      const book = getCurrentBook();
+      const map = loadAudioMap();
+      const rows = (book && book.units ? book.units : []).map((u) => {
+        const key = getUnitKey(book.id, u.id);
+        const cur = Object.assign({}, DEFAULT_AUDIO_MAP[key] || {}, u.audio || {}, map[key] || {});
+        return `
+          <tr>
+            <td><strong>U${String(u.num).padStart(2,"0")}</strong> ${escHtml(u.title)}</td>
+            <td><input type="text" class="form-input" data-aud-key="${escHtml(key)}" data-aud-slot="words" value="${escHtml(cur.words || "")}" placeholder="Drive 파일ID 또는 공유URL" /></td>
+            <td><input type="text" class="form-input" data-aud-key="${escHtml(key)}" data-aud-slot="story" value="${escHtml(cur.story || "")}" placeholder="Drive 파일ID 또는 공유URL" /></td>
+          </tr>
+        `;
+      }).join("");
+      document.getElementById("parent-modal-body").innerHTML = `
+        <div class="form-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+            <label class="form-label" style="margin:0;">${escHtml(book ? book.title : "")} — 유닛별 MP3 일괄 연동</label>
+            <div class="btn-row" style="margin:0;">
+              <label class="btn-blue touch-btn" style="display:inline-flex; align-items:center; cursor:pointer;">
+                📂 오디오 매핑 JSON 일괄 불러오기
+                <input type="file" id="audio-json-file-input" accept=".json,application/json" style="display:none;" />
+              </label>
+              <button type="button" class="btn-light touch-btn" id="restore-default-audio-btn">기본 L2+L3 매핑 복원</button>
+              <button type="button" class="btn-green touch-btn" id="save-audio-map-btn">저장하기</button>
+            </div>
+          </div>
+          <textarea id="audio-bulk-paste" class="form-textarea" style="min-height:110px; margin-bottom:10px;" placeholder='{"br100nf-l2::u01":{"words":"FILE_ID","story":"FILE_ID"}} 또는 Track 02 / URL 목록을 붙여넣고 일괄 적용하세요.'></textarea>
+          <div class="btn-row" style="margin-top:0; margin-bottom:12px;">
+            <button type="button" class="btn-dark touch-btn" id="apply-audio-bulk-btn">⚡ 붙여넣은 JSON/목록 일괄 적용</button>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="p-table">
+              <thead><tr><th>유닛</th><th>New Words MP3</th><th>Story Audio MP3</th></tr></thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    } else if (btn.id === "apply-audio-bulk-btn") {
+      const txt = (document.getElementById("audio-bulk-paste").value || "").trim();
+      const parsed = parseLooseAudioMap(txt);
+      if (!parsed) {
+        showToast("JSON 형식을 읽을 수 없습니다. 중괄호 { }와 따옴표를 확인해 주세요.");
+        return;
+      }
+      const applied = applyAudioMapEntries(parsed);
+      if (!applied) {
+        showToast("적용할 유닛 항목이 없습니다.");
+        return;
+      }
+      showToast(applied + "개 유닛 오디오를 일괄 적용했습니다!");
+      render();
+      const mbtn = document.getElementById("open-audio-mapper-btn");
+      if (mbtn) mbtn.click();
+    } else if (btn.id === "restore-default-audio-btn") {
+      saveAudioMap(Object.assign({}, DEFAULT_AUDIO_MAP));
+      showToast("L2+L3 64개 유닛 기본 MP3 매핑을 복원했습니다!");
+      render();
+      const mbtn = document.getElementById("open-audio-mapper-btn");
+      if (mbtn) mbtn.click();
+    } else if (btn.id === "save-audio-map-btn") {
+      const map = loadAudioMap();
+      document.querySelectorAll("[data-aud-key]").forEach((inp) => {
+        const k = inp.getAttribute("data-aud-key");
+        const slot = inp.getAttribute("data-aud-slot");
+        if (!map[k]) map[k] = {};
+        map[k][slot] = inp.value.trim();
+      });
+      saveAudioMap(map);
+      showToast("유닛별 MP3 설정을 저장했습니다!");
+      render();
+      renderParentModalBody();
+    } else if (btn.id === "export-data-js-btn") exportBricksDataJs();
+    else if (btn.id === "copy-json-template-btn") {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(SAMPLE_JSON_TEMPLATE).then(() => showToast("새 책 JSON 양식을 복사했습니다!"));
+      else { document.getElementById("json-paste-input").value = SAMPLE_JSON_TEMPLATE; showToast("아래 입력창에 양식을 채워 넣었습니다!"); }
+    } else if (btn.id === "import-json-btn") importBooksJsonText(document.getElementById("json-paste-input").value.trim());
+    else if (btn.id === "open-reset-modal-btn") document.getElementById("reset-modal").classList.remove("is-hidden");
+    else if (btn.id === "reset-cancel-btn") document.getElementById("reset-modal").classList.add("is-hidden");
+    else if (btn.id === "reset-confirm-btn") {
+      appState = { units: {}, logs: [] }; saveState(); saveQueue([]); ui.quiz = null;
+      document.getElementById("reset-modal").classList.add("is-hidden");
+      showToast("이 기기의 학습 기록이 초기화되었습니다."); render(); renderParentModalBody();
+    }
+  });
+
+  document.addEventListener("change", (e) => {
+    if (e.target && e.target.id === "audio-json-file-input") {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const parsed = parseLooseAudioMap(String(reader.result || ""));
+        if (!parsed) { showToast("오디오 JSON 형식이 올바르지 않습니다."); return; }
+        const applied = applyAudioMapEntries(parsed);
+        if (!applied) { showToast("적용할 유닛 항목이 없습니다."); return; }
+        showToast("오디오 JSON 파일을 일괄 적용했습니다!");
+        render();
+        const mbtn = document.getElementById("open-audio-mapper-btn");
+        if (mbtn) mbtn.click();
+      };
+      reader.readAsText(file, "utf-8");
+      e.target.value = "";
+      return;
+    }
+    if (e.target && e.target.id === "json-file-input") {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => importBooksJsonText(String(reader.result || ""));
+      reader.readAsText(file, "utf-8");
+      e.target.value = "";
+    }
+  });
+
+  document.getElementById("pin-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") document.getElementById("pin-submit-btn").click();
+  });
+
+  window.addEventListener("online", () => flushSheetQueue(true));
+  window.addEventListener("load", () => flushSheetQueue(true));
+
+  render();
+})();
+</script>
+</body>
+</html>
